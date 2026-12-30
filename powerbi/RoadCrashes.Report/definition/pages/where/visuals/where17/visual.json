@@ -88,7 +88,7 @@
               },
               "queryRef": "fact_traffic.Traffic (billion miles)",
               "nativeQueryRef": "Traffic (billion miles)",
-              "displayName": "Billion miles"
+              "displayName": "Miles (bn)"
             },
             {
               "field": {
@@ -103,7 +103,7 @@
               },
               "queryRef": "fact_traffic.Crashes per billion miles",
               "nativeQueryRef": "Crashes per billion miles",
-              "displayName": "Crashes per billion miles"
+              "displayName": "Crashes per bn"
             },
             {
               "field": {
@@ -118,7 +118,7 @@
               },
               "queryRef": "fact_traffic.Fatal crashes per billion miles",
               "nativeQueryRef": "Fatal crashes per billion miles",
-              "displayName": "Fatal per billion miles"
+              "displayName": "Fatal per bn"
             }
           ]
         }
@@ -156,7 +156,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Every area (areas with little traffic jump around a lot)'"
+                  "Value": "'Every area, with rates per billion miles driven (small areas jump around a lot)'"
                 }
               }
             },

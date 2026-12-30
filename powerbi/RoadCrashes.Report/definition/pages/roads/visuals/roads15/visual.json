@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "dim_road.urban_rural",
-              "nativeQueryRef": "urban_rural"
+              "nativeQueryRef": "urban_rural",
+              "displayName": " "
             }
           ]
         },
@@ -70,7 +71,38 @@
       }
     },
     "objects": {
+      "grid": [
+        {
+          "properties": {
+            "rowPadding": {
+              "expr": {
+                "Literal": {
+                  "Value": "4L"
+                }
+              }
+            },
+            "textSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            }
+          }
+        }
+      ],
       "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            }
+          }
+        },
         {
           "properties": {
             "backColor": {

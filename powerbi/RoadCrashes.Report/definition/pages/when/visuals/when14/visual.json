@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "dim_date.weekday",
-              "nativeQueryRef": "weekday"
+              "nativeQueryRef": "weekday",
+              "displayName": " "
             }
           ]
         },
@@ -70,7 +71,38 @@
       }
     },
     "objects": {
+      "grid": [
+        {
+          "properties": {
+            "rowPadding": {
+              "expr": {
+                "Literal": {
+                  "Value": "4L"
+                }
+              }
+            },
+            "textSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12.5D"
+                }
+              }
+            }
+          }
+        }
+      ],
       "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12.5D"
+                }
+              }
+            }
+          }
+        },
         {
           "properties": {
             "backColor": {

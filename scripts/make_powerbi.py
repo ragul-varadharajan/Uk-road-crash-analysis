@@ -184,6 +184,7 @@ def query(roles, sort=None):
     return q
 def raw(kind, x, y, wd, ht, roles, objects, box=CLEAR, sort=None, extra=None):
     container(x, y, wd, ht, {"visualType": kind, "query": query(roles, sort), "objects": objects, "visualContainerObjects": box} | (extra or {}))
+NOTOTAL = {"total": [{"properties": {"totals": OFF}}]}
 def put(kind, c, s, y, ht, title, roles, sort=None, objects=None):
     x, wd = at(c, s); raw(kind, x, y, wd, ht, roles, objects or {}, {"title": [{"properties": {"show": ON, "text": txt(title), "fontColor": hexc(INK)}}]}, sort)
 def new_page(name, title, line, slicers=True):
@@ -215,7 +216,7 @@ def kpis(items):
 def chart(kind, c, s, y, ht, title, cat, vals, sort=None, color=BLUE, legend=None, labels=True, categorical=False, colors=None):
     vals = [vals] if isinstance(vals, (str, tuple)) else vals
     roles = {"Category": [cat], "Y": vals} | ({"Series": [legend]} if legend else {})
-    ob = {"legend": [{"properties": {"show": ON if legend or len(vals) > 1 else OFF, "position": txt("Top"), "showTitle": OFF}}], "labels": [{"properties": {"show": ON if labels else OFF, "color": hexc(INK)} | ({"fontSize": lit("8D")} if len(vals) > 1 else {})}]}
+    ob = {"legend": [{"properties": {"show": ON if legend or len(vals) > 1 else OFF, "position": txt("Top"), "showTitle": OFF}}], "labels": [{"properties": {"show": ON if labels else OFF, "color": hexc(INK), "labelDisplayUnits": lit("1D")} | ({"fontSize": lit("8D")} if len(vals) > 1 else {})}]}
     if color and not legend and len(vals) == 1: ob["dataPoint"] = [{"properties": {"defaultColor": hexc(color)}}]
     if colors: ob["dataPoint"] = [{"properties": {"fill": colors}, "selector": EVERY}]
     ax = ({"axisType": txt("Categorical")} if categorical else {}) | ({"maxMarginFactor": lit("45L"), "innerPadding": lit("25L")} if "Bar" in kind else {})
@@ -224,9 +225,10 @@ def chart(kind, c, s, y, ht, title, cat, vals, sort=None, color=BLUE, legend=Non
     put(kind, c, s, y, ht, title, roles, sort, ob)
 def donut(c, s, y, ht, title, cat, val):
     put("donutChart", c, s, y, ht, title, {"Category": [cat], "Y": [val]}, None, {"legend": [{"properties": {"show": ON, "position": txt("Top"), "showTitle": OFF}}], "labels": [{"properties": {"show": ON, "labelStyle": txt("Percent of total"), "color": hexc(INK)}}], "slices": [{"properties": {"innerRadiusRatio": lit("65L")}}]})
-def heat(c, s, y, ht, title, rows, cols, value, colour):
-    put("pivotTable", c, s, y, ht, title, {"Rows": [rows], "Columns": [cols], "Values": [value]}, objects={
-        "values": [{"properties": {"backColor": fx(colour)}, "selector": EVERY | {"metadata": value.replace("!", ".")}}], "subTotals": [{"properties": {"rowSubtotals": OFF, "columnSubtotals": OFF}}]})
+def heat(c, s, y, ht, title, rows, cols, value, colour, size=10):
+    put("pivotTable", c, s, y, ht, title, {"Rows": [rows if isinstance(rows, tuple) else (rows, " ")], "Columns": [cols], "Values": [value]}, objects={
+        "grid": [{"properties": {"rowPadding": lit("4L"), "textSize": lit(f"{size}D")}}],
+        "values": [{"properties": {"fontSize": lit(f"{size}D")}}, {"properties": {"backColor": fx(colour)}, "selector": EVERY | {"metadata": value.replace("!", ".")}}], "subTotals": [{"properties": {"rowSubtotals": OFF, "columnSubtotals": OFF}}]})
 C, K, V = "fact_collision", "fact_casualty", "fact_vehicle"
 BAR, COL, LINE, AREA = "clusteredBarChart", "clusteredColumnChart", "lineChart", "areaChart"
 FATAL = f"{C}!Fatal per 1,000 crashes"
@@ -241,9 +243,9 @@ put("tableEx", 5, 4, 538, 260, "Year by year", {"Values": [("dim_date.year", "Ye
 note(9, 3, 538, 260, "What stands out", "Pedestrians and motorcyclists are 27% of people hurt but 45% of deaths.", "Rural 60 mph roads have 12% of crashes and 31% of fatal crashes.", "Deaths rose to 1,711 in 2022 and were 1,538 in 2025, about the same as 2021.", "This box covers all years and areas.")
 
 new_page("when", "When crashes happen and when they kill", "Late afternoon is the busiest time. The hours after midnight are the deadliest.")
-heat(0, 12, 92, 296, "Fatal crashes per 1,000 crashes, by day and hour (brighter is deadlier)", "dim_date.weekday", f"{C}.crash_hour", FATAL, f"{C}!Heat colour")
-chart(COL, 0, 5, 400, 398, "Number of crashes by hour", f"{C}.crash_hour", f"{C}!Total crashes", labels=False, categorical=True)
-chart(AREA, 5, 4, 400, 398, "Fatal crashes per 1,000, by hour", f"{C}.crash_hour", FATAL, color=RED, labels=False, categorical=True)
+heat(0, 12, 92, 296, "Fatal crashes per 1,000 crashes, by day and hour (brighter is deadlier)", "dim_date.weekday", f"{C}.crash_hour", FATAL, f"{C}!Heat colour", size=12.5)
+chart(COL, 0, 5, 400, 398, "Number of crashes by hour", f"{C}.crash_hour", f"{C}!Total crashes", labels=False)
+chart(AREA, 5, 4, 400, 398, "Fatal crashes per 1,000, by hour", f"{C}.crash_hour", FATAL, color=RED, labels=False)
 chart(BAR, 9, 3, 400, 398, "Crashes by month", "dim_date.month_name", f"{C}!Total crashes", "+dim_date.month_name", color=VIOLET)
 
 new_page("where", "Where crashes happen", "Cities have the most crashes. Per mile driven, the highest fatal rates are mostly in rural areas.")
@@ -252,8 +254,8 @@ put("scatterChart", 0, 4, 92, 706, "Crashes in each 10 km square (brighter is mo
     "dataPoint": [{"properties": {"fill": fx(f"{C}!Map colour")}, "selector": EVERY}], "categoryAxis": axis(40, 680), "valueAxis": axis(0, 1220), "bubbles": [{"properties": {"bubbleSize": lit("-22L")}}], "legend": HIDE})
 chart(BAR, 4, 4, 92, 330, "Crashes per billion vehicle miles", "dim_area.region", "fact_traffic!Crashes per billion miles", "-fact_traffic!Crashes per billion miles")
 chart(BAR, 8, 4, 92, 330, "Fatal crashes per billion vehicle miles", "dim_area.region", "fact_traffic!Fatal crashes per billion miles", "-fact_traffic!Fatal crashes per billion miles", color=RED)
-put("tableEx", 4, 8, 434, 364, "Every area (areas with little traffic jump around a lot)", {"Values": [("dim_area.area", "Area"), ("dim_area.region", "Region"), (f"{C}!Total crashes", "Crashes"), (f"{C}!Fatal crashes", "Fatal"), ("fact_traffic!Traffic (billion miles)", "Billion miles"),
-    ("fact_traffic!Crashes per billion miles", "Crashes per billion miles"), ("fact_traffic!Fatal crashes per billion miles", "Fatal per billion miles")]}, f"-{C}!Total crashes")
+put("tableEx", 4, 8, 434, 364, "Every area, with rates per billion miles driven (small areas jump around a lot)", {"Values": [("dim_area.area", "Area"), ("dim_area.region", "Region"), (f"{C}!Total crashes", "Crashes"), (f"{C}!Fatal crashes", "Fatal"), ("fact_traffic!Traffic (billion miles)", "Miles (bn)"),
+    ("fact_traffic!Crashes per billion miles", "Crashes per bn"), ("fact_traffic!Fatal crashes per billion miles", "Fatal per bn")]}, f"-{C}!Total crashes")
 
 new_page("roads", "Roads and conditions", "Fast rural roads and unlit roads are the deadliest. Crashes in rain are about as deadly as in fine weather.")
 chart(COL, 0, 4, 92, 346, "Fatal crashes per 1,000, by speed limit", "dim_road.speed_limit", FATAL, color=RED, categorical=True)
@@ -291,7 +293,7 @@ new_page("risk", "What makes a crash deadly, other things equal", "A logistic re
 chart(BAR, 0, 7, 92, 706, "Odds that a crash is fatal (1 = no difference, 2 = double the odds)", "risk_factors.factor", "risk_factors!Odds compared", "-risk_factors!Odds compared", colors=fx("risk_factors!Risk colour"))
 note(7, 5, 92, 262, "How to read this", "Red raises the odds that a crash is fatal, blue lowers them, grey shows no clear difference.", "A crash on a 60 mph road has 3.8 times the odds of being fatal of one on a 30 mph road with the same light, weather, people and vehicles.",
      "Fog looks deadly on its own (28 per 1,000), but not once speed and road type are counted.", "The model can't say how likely a crash is to happen.")
-put("tableEx", 7, 5, 366, 432, "The numbers behind the chart", {"Values": [("risk_factors.factor", "Factor"), ("risk_factors.compared_with", "Compared with"), ("risk_factors!Odds compared", "Odds"), ("risk_factors!Low (95%)", "Low"), ("risk_factors!High (95%)", "High")]}, "-risk_factors!Odds compared")
+put("tableEx", 7, 5, 366, 432, "The numbers behind the chart", {"Values": [("risk_factors.factor", "Factor"), ("risk_factors.compared_with", "Compared with"), ("risk_factors!Odds compared", "Odds"), ("risk_factors!Low (95%)", "Low"), ("risk_factors!High (95%)", "High")]}, "-risk_factors!Odds compared", NOTOTAL)
 
 new_page("cleaning", "How the data was cleaned", "Gaps were filled only where other records give good evidence. Everything else stays marked as unknown.", slicers=False)
 stat(0, 3, 92, 96, "11,075", "weather and road surface gaps filled", BLUE)
@@ -299,7 +301,7 @@ stat(3, 3, 92, 96, "92%", "of weather right when tested", TEAL)
 stat(6, 3, 92, 96, "94%", "of road surfaces right when tested", AMBER)
 stat(9, 3, 92, 96, "None", "of the missing ages or sexes were guessed", RED)
 chart(BAR, 0, 5, 200, 598, "Missing values before and after cleaning (% of rows)", "cleaning_log.field", [("cleaning_log!Missing before %", "Before"), ("cleaning_log!Missing after %", "After")], "-cleaning_log!Missing before %")
-put("tableEx", 5, 7, 200, 310, "What was done to each field", {"Values": [("cleaning_log.field", "Field"), ("cleaning_log!Gaps before", "Missing before"), ("cleaning_log!Still missing", "Still missing"), ("cleaning_log.method", "How it was handled")]}, "-cleaning_log!Gaps before")
-put("tableEx", 5, 4, 522, 276, "Testing the weather and road surface rule", {"Values": [("fill_test.field", "Field"), ("fill_test.actual", "Recorded value"), ("fill_test!Crashes tested", "Tested"), ("fill_test!Correct %", "Correct %")]})
+put("tableEx", 5, 7, 200, 310, "What was done to each field", {"Values": [("cleaning_log.field", "Field"), ("cleaning_log!Gaps before", "Missing before"), ("cleaning_log!Still missing", "Still missing"), ("cleaning_log.method", "How it was handled")]}, "-cleaning_log!Gaps before", NOTOTAL)
+put("tableEx", 5, 4, 522, 276, "Testing the weather and road surface rule", {"Values": [("fill_test.field", "Field"), ("fill_test.actual", "Recorded value"), ("fill_test!Crashes tested", "Tested"), ("fill_test!Correct %", "Correct %")]}, None, NOTOTAL)
 note(9, 3, 522, 276, "How good is it?", "The rule was tested on crashes where the answer was already known.", "Most days are fine and dry, so part of that is easy. It almost never spots fog.")
 w(f"{r}/definition/pages/pages.json", {"$schema": S+"item/report/definition/pagesMetadata/1.0.0/schema.json", "pageOrder": PAGES, "activePageName": PAGES[0]})

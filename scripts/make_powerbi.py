@@ -212,7 +212,7 @@ chart(COL, 864, 84, 396, 300, "In a fatal crash, per 1,000 drivers, by age", f"{
 put("treemap", 20, 396, 832, 306, "What vehicles in fatal crashes were doing", {"Group": [f"{V}.manoeuvre"], "Values": [f"{V}!Vehicles in fatal crashes"]})
 chart(BAR, 864, 396, 396, 306, "In a fatal crash, per 1,000 vehicles, by vehicle age", f"{V}.vehicle_age_band", f"{V}!Per 1,000 (known vehicle age)", f"+{V}.vehicle_age_band", color=RED)
 
-new_page("wales", "Did 20 mph work in Wales?", "On 17 September 2023 the default limit on built-up roads in Wales went from 30 to 20 mph. England did not change.", slicers=False)
+new_page("wales", "Did 20 mph work in Wales?", "On 17 September 2023 the default limit on built-up roads in Wales went from 30 to 20 mph. England kept 30.", slicers=False)
 chart(LINE, 20, 84, 800, 300, "20 and 30 mph roads: crashes in the last 12 months (100 = just before the change)", "wales_20mph.month_start", "wales_20mph!Index, 20 and 30 mph roads", legend="wales_20mph.nation", labels=False)
 chart(LINE, 20, 396, 800, 306, "Faster roads: crashes in the last 12 months (100 = just before the change)", "wales_20mph.month_start", "wales_20mph!Index, faster roads", legend="wales_20mph.nation", labels=False)
 note(832, 84, 428, 300, "The answer", "In the first year, crashes on 20 and 30 mph roads fell 21.4% in Wales and 3.9% in England.", "After allowing for the change in England, that is about 18% fewer crashes in Wales (95% range: 12% to 24%).", "On faster roads Wales fell 2.9% and England 2.0%, so the drop is specific to the slower roads.", "This is strong evidence but not proof. Traffic or crash reporting may have changed too.")

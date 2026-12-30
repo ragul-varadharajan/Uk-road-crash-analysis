@@ -18,7 +18,7 @@ I looked at every injury crash reported to police in England, Scotland and Wales
 
 ![Who gets hurt and who dies](images/road_users.png)
 
-**Crashes in Wales fell after the default 20 mph limit.** In the first year, crashes on 20 and 30 mph roads fell 21.4% in Wales and 3.9% in England, where the limit didn't change. That is about 18% fewer crashes than England's trend would suggest (95% range: 12% to 24%). Faster roads in Wales barely changed.
+**Crashes in Wales fell after the default 20 mph limit.** In the first year, crashes on 20 and 30 mph roads fell 21.4% in Wales and 3.9% in England, where the default stayed at 30. That is about 18% fewer crashes than England's trend would suggest (95% range: 12% to 24%). Faster roads in Wales barely changed.
 
 ![Crashes in Wales and England before and after 20 mph](images/wales.png)
 

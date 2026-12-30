@@ -2,13 +2,17 @@
 
 I looked at every injury crash reported to police in England, Scotland and Wales from 2021 to 2025: **513,801 crashes, 937,265 vehicles and 652,821 people hurt, 8,033 of whom died**. The data was cleaned and modelled in SQL, and there is a nine-page Power BI dashboard on top.
 
-![Map of crashes in Great Britain](images/map.png)
+![Dashboard overview](images/dashboard_overview.png)
 
 ## What I found
 
 **Fast roads are far deadlier.** With other factors held equal, a crash on a 60 mph road has 3.8 times the odds of being fatal of one on a 30 mph road. Rural 60 mph roads have 12% of crashes but 31% of fatal crashes.
 
 ![What raises the odds that a crash is fatal](images/risk.png)
+
+**Most crashes are in and around the cities.** Per mile driven, though, the highest fatal rates are mostly in rural areas such as Powys and Lincolnshire.
+
+<img src="images/map.png" alt="Map of crashes in Great Britain" width="420">
 
 **Late afternoon is the busiest time, but the small hours are the deadliest.** At 4am, 41 in every 1,000 crashes are fatal. At 8am it is 8.
 
@@ -44,6 +48,8 @@ The raw files use codes such as -1, 9 and 99 for missing values, and the code li
 I tested the weather and surface rule on more than 113,000 crashes where the answer was already known. It got **92% of weather and 94% of surfaces right**. Part of that is easy, because 89% of those crashes were in fine weather anyway. It finds 65% of rainy crashes and almost never spots fog, so I only use it to fill gaps and never to change a recorded value.
 
 ## Power BI dashboard
+
+![Wales 20 mph page](images/dashboard_wales.png)
 
 Open [`powerbi/RoadCrashes.pbip`](powerbi) in Power BI Desktop and press **Refresh**. If it asks how to connect, choose **Anonymous**. The data loads from this repo.
 

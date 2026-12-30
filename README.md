@@ -64,7 +64,7 @@ python scripts/make_powerbi.py
 |---|---|
 | `sql/` | Load, profile, clean, model, analyse, check and log, in order |
 | `scripts/` | Download, build, risk model, charts and dashboard |
-| `data/model/` | The clean tables that Power BI loads |
+| `data/model/` | The clean tables that Power BI loads, explained in [DATA_GUIDE.md](DATA_GUIDE.md) |
 | `powerbi/` | The dashboard |
 
 The build stops if any of ten checks fails, for example if a crash is lost or the number of deaths differs from the raw file.

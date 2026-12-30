@@ -1,0 +1,18 @@
+source,field,total_rows,missing_before,still_missing,fixed,pct_missing_before,pct_missing_after,method
+casualty,Casualty age,652821,14106,14106,0,2.16,2.16,Never guessed
+casualty,Casualty sex,652821,6433,6433,0,0.99,0.99,Never guessed
+casualty,Home area deprivation,652821,73236,73236,0,11.22,11.22,Left empty
+collision,Coordinates,513801,53,53,0,0.01,0.01,"Left empty, not shown on the map"
+collision,Junction (old codes),513801,155974,21411,134563,30.36,4.17,Old and new code lists merged
+collision,Light,513801,34,0,34,0.01,0.0,Most common value for that month and hour
+collision,Local authority,513801,53,53,0,0.01,0.01,Left empty
+collision,Road surface,513801,10248,5196,5052,1.99,1.01,Matched to nearby crashes at the same time
+collision,Road type,513801,13060,13060,0,2.54,2.54,Left as Unknown
+collision,Speed limit,513801,3,0,3,0.0,0.0,Most common limit for that area and road class
+collision,Urban or rural,513801,58,0,58,0.01,0.0,Most common value for that district and speed limit
+collision,Weather,513801,14578,8555,6023,2.84,1.67,Matched to nearby crashes at the same time
+vehicle,Driver age,937265,142240,142255,-15,15.18,15.18,Never guessed. Impossible ages removed
+vehicle,Driver sex,937265,122370,122370,0,13.06,13.06,Never guessed
+vehicle,Fuel,937265,218032,214555,3477,23.26,22.89,Filled when 95% of that model use one fuel
+vehicle,Vehicle age,937265,218244,218456,-212,23.29,23.31,Left empty. Ages over 60 removed
+vehicle,Vehicle type,937265,1278,1278,0,0.14,0.14,Left as Unknown

@@ -1,0 +1,20 @@
+factor,factor_group,compared_with,crashes,odds_ratio,low_95,high_95
+Someone aged 75+ hurt,People,nobody 75+ hurt,29189,4.65,4.36,4.95
+Pedestrian hurt,People,no pedestrian hurt,90723,4.38,4.1,4.68
+Speed limit 70 mph,Speed,30 mph,28258,3.82,3.34,4.36
+Speed limit 60 mph,Speed,30 mph,62703,3.75,3.44,4.08
+Speed limit 50 mph,Speed,30 mph,22666,3.32,2.99,3.7
+Lorry involved,Vehicles,no lorry,20014,3.2,2.96,3.45
+Motorcycle involved,Vehicles,no motorcycle,85042,2.89,2.72,3.07
+Speed limit 40 mph,Speed,30 mph,44750,2.27,2.07,2.48
+Midnight to 5am,Time,other hours,24388,1.97,1.82,2.14
+"Dark, street lights on",Light,daylight,105844,1.91,1.79,2.04
+"Dark, no working lights",Light,daylight,31144,1.85,1.72,1.99
+Rural road,Place,urban road,168457,1.51,1.4,1.62
+"Single vehicle, no pedestrian",Vehicles,other crashes,65639,1.45,1.36,1.55
+Pedal cycle involved,Vehicles,no pedal cycle,79812,1.35,1.22,1.5
+Fog or mist,Weather,fine weather,2128,0.95,0.73,1.23
+Rain,Weather,fine weather,61271,0.83,0.77,0.9
+Dual carriageway,Place,single carriageway,76119,0.83,0.76,0.91
+At a junction,Place,away from junctions,280548,0.69,0.66,0.73
+Speed limit 20 mph,Speed,30 mph,88096,0.54,0.49,0.6

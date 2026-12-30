@@ -1,0 +1,1842 @@
+road_key,speed_limit,road_class,road_type,junction,urban_rural
+1,20,A road,Dual carriageway,Crossroads,Rural
+2,20,A road,Dual carriageway,Crossroads,Urban
+3,20,A road,Dual carriageway,More than 4 arms,Rural
+4,20,A road,Dual carriageway,More than 4 arms,Urban
+5,20,A road,Dual carriageway,Not at a junction,Rural
+6,20,A road,Dual carriageway,Not at a junction,Urban
+7,20,A road,Dual carriageway,Other junction,Rural
+8,20,A road,Dual carriageway,Other junction,Urban
+9,20,A road,Dual carriageway,Private drive,Urban
+10,20,A road,Dual carriageway,Roundabout,Rural
+11,20,A road,Dual carriageway,Roundabout,Urban
+12,20,A road,Dual carriageway,Slip road,Rural
+13,20,A road,Dual carriageway,Slip road,Urban
+14,20,A road,Dual carriageway,T or staggered,Rural
+15,20,A road,Dual carriageway,T or staggered,Urban
+16,20,A road,Dual carriageway,Unknown,Rural
+17,20,A road,Dual carriageway,Unknown,Urban
+18,20,A road,One way street,Crossroads,Rural
+19,20,A road,One way street,Crossroads,Urban
+20,20,A road,One way street,More than 4 arms,Rural
+21,20,A road,One way street,More than 4 arms,Urban
+22,20,A road,One way street,Not at a junction,Rural
+23,20,A road,One way street,Not at a junction,Urban
+24,20,A road,One way street,Other junction,Rural
+25,20,A road,One way street,Other junction,Urban
+26,20,A road,One way street,Private drive,Urban
+27,20,A road,One way street,Roundabout,Urban
+28,20,A road,One way street,Slip road,Urban
+29,20,A road,One way street,T or staggered,Rural
+30,20,A road,One way street,T or staggered,Urban
+31,20,A road,One way street,Unknown,Urban
+32,20,A road,Roundabout,Crossroads,Urban
+33,20,A road,Roundabout,More than 4 arms,Urban
+34,20,A road,Roundabout,Not at a junction,Rural
+35,20,A road,Roundabout,Not at a junction,Urban
+36,20,A road,Roundabout,Other junction,Rural
+37,20,A road,Roundabout,Other junction,Urban
+38,20,A road,Roundabout,Private drive,Urban
+39,20,A road,Roundabout,Roundabout,Rural
+40,20,A road,Roundabout,Roundabout,Urban
+41,20,A road,Roundabout,Slip road,Urban
+42,20,A road,Roundabout,T or staggered,Rural
+43,20,A road,Roundabout,T or staggered,Urban
+44,20,A road,Roundabout,Unknown,Rural
+45,20,A road,Roundabout,Unknown,Urban
+46,20,A road,Single carriageway,Crossroads,Rural
+47,20,A road,Single carriageway,Crossroads,Urban
+48,20,A road,Single carriageway,More than 4 arms,Rural
+49,20,A road,Single carriageway,More than 4 arms,Urban
+50,20,A road,Single carriageway,Not at a junction,Rural
+51,20,A road,Single carriageway,Not at a junction,Urban
+52,20,A road,Single carriageway,Other junction,Rural
+53,20,A road,Single carriageway,Other junction,Urban
+54,20,A road,Single carriageway,Private drive,Rural
+55,20,A road,Single carriageway,Private drive,Urban
+56,20,A road,Single carriageway,Roundabout,Rural
+57,20,A road,Single carriageway,Roundabout,Urban
+58,20,A road,Single carriageway,Slip road,Rural
+59,20,A road,Single carriageway,Slip road,Urban
+60,20,A road,Single carriageway,T or staggered,Rural
+61,20,A road,Single carriageway,T or staggered,Urban
+62,20,A road,Single carriageway,Unknown,Rural
+63,20,A road,Single carriageway,Unknown,Urban
+64,20,A road,Slip road,Crossroads,Urban
+65,20,A road,Slip road,More than 4 arms,Urban
+66,20,A road,Slip road,Not at a junction,Rural
+67,20,A road,Slip road,Not at a junction,Urban
+68,20,A road,Slip road,Other junction,Urban
+69,20,A road,Slip road,Private drive,Urban
+70,20,A road,Slip road,Roundabout,Rural
+71,20,A road,Slip road,Roundabout,Urban
+72,20,A road,Slip road,Slip road,Rural
+73,20,A road,Slip road,Slip road,Urban
+74,20,A road,Slip road,T or staggered,Urban
+75,20,A road,Slip road,Unknown,Rural
+76,20,A road,Slip road,Unknown,Urban
+77,20,A road,Unknown,Crossroads,Rural
+78,20,A road,Unknown,Crossroads,Urban
+79,20,A road,Unknown,More than 4 arms,Urban
+80,20,A road,Unknown,Not at a junction,Rural
+81,20,A road,Unknown,Not at a junction,Urban
+82,20,A road,Unknown,Other junction,Rural
+83,20,A road,Unknown,Other junction,Urban
+84,20,A road,Unknown,Private drive,Urban
+85,20,A road,Unknown,Roundabout,Rural
+86,20,A road,Unknown,Roundabout,Urban
+87,20,A road,Unknown,Slip road,Rural
+88,20,A road,Unknown,Slip road,Urban
+89,20,A road,Unknown,T or staggered,Rural
+90,20,A road,Unknown,T or staggered,Urban
+91,20,A road,Unknown,Unknown,Rural
+92,20,A road,Unknown,Unknown,Urban
+93,20,B road,Dual carriageway,Crossroads,Urban
+94,20,B road,Dual carriageway,More than 4 arms,Urban
+95,20,B road,Dual carriageway,Not at a junction,Rural
+96,20,B road,Dual carriageway,Not at a junction,Urban
+97,20,B road,Dual carriageway,Other junction,Urban
+98,20,B road,Dual carriageway,Private drive,Rural
+99,20,B road,Dual carriageway,Private drive,Urban
+100,20,B road,Dual carriageway,Roundabout,Urban
+101,20,B road,Dual carriageway,T or staggered,Rural
+102,20,B road,Dual carriageway,T or staggered,Urban
+103,20,B road,Dual carriageway,Unknown,Urban
+104,20,B road,One way street,Crossroads,Urban
+105,20,B road,One way street,More than 4 arms,Urban
+106,20,B road,One way street,Not at a junction,Rural
+107,20,B road,One way street,Not at a junction,Urban
+108,20,B road,One way street,Other junction,Urban
+109,20,B road,One way street,Private drive,Urban
+110,20,B road,One way street,Roundabout,Urban
+111,20,B road,One way street,Slip road,Urban
+112,20,B road,One way street,T or staggered,Rural
+113,20,B road,One way street,T or staggered,Urban
+114,20,B road,One way street,Unknown,Urban
+115,20,B road,Roundabout,Crossroads,Urban
+116,20,B road,Roundabout,More than 4 arms,Urban
+117,20,B road,Roundabout,Not at a junction,Urban
+118,20,B road,Roundabout,Other junction,Rural
+119,20,B road,Roundabout,Other junction,Urban
+120,20,B road,Roundabout,Roundabout,Rural
+121,20,B road,Roundabout,Roundabout,Urban
+122,20,B road,Roundabout,Slip road,Urban
+123,20,B road,Roundabout,T or staggered,Urban
+124,20,B road,Roundabout,Unknown,Rural
+125,20,B road,Roundabout,Unknown,Urban
+126,20,B road,Single carriageway,Crossroads,Rural
+127,20,B road,Single carriageway,Crossroads,Urban
+128,20,B road,Single carriageway,More than 4 arms,Rural
+129,20,B road,Single carriageway,More than 4 arms,Urban
+130,20,B road,Single carriageway,Not at a junction,Rural
+131,20,B road,Single carriageway,Not at a junction,Urban
+132,20,B road,Single carriageway,Other junction,Rural
+133,20,B road,Single carriageway,Other junction,Urban
+134,20,B road,Single carriageway,Private drive,Rural
+135,20,B road,Single carriageway,Private drive,Urban
+136,20,B road,Single carriageway,Roundabout,Rural
+137,20,B road,Single carriageway,Roundabout,Urban
+138,20,B road,Single carriageway,Slip road,Urban
+139,20,B road,Single carriageway,T or staggered,Rural
+140,20,B road,Single carriageway,T or staggered,Urban
+141,20,B road,Single carriageway,Unknown,Rural
+142,20,B road,Single carriageway,Unknown,Urban
+143,20,B road,Slip road,Crossroads,Urban
+144,20,B road,Slip road,More than 4 arms,Urban
+145,20,B road,Slip road,Not at a junction,Urban
+146,20,B road,Slip road,Other junction,Urban
+147,20,B road,Slip road,Private drive,Urban
+148,20,B road,Slip road,Roundabout,Urban
+149,20,B road,Slip road,Slip road,Urban
+150,20,B road,Slip road,T or staggered,Urban
+151,20,B road,Slip road,Unknown,Urban
+152,20,B road,Unknown,Crossroads,Urban
+153,20,B road,Unknown,More than 4 arms,Urban
+154,20,B road,Unknown,Not at a junction,Rural
+155,20,B road,Unknown,Not at a junction,Urban
+156,20,B road,Unknown,Other junction,Urban
+157,20,B road,Unknown,Private drive,Urban
+158,20,B road,Unknown,Roundabout,Urban
+159,20,B road,Unknown,Slip road,Urban
+160,20,B road,Unknown,T or staggered,Rural
+161,20,B road,Unknown,T or staggered,Urban
+162,20,B road,Unknown,Unknown,Rural
+163,20,B road,Unknown,Unknown,Urban
+164,20,C road,Dual carriageway,Crossroads,Urban
+165,20,C road,Dual carriageway,More than 4 arms,Urban
+166,20,C road,Dual carriageway,Not at a junction,Urban
+167,20,C road,Dual carriageway,Other junction,Urban
+168,20,C road,Dual carriageway,Private drive,Rural
+169,20,C road,Dual carriageway,Private drive,Urban
+170,20,C road,Dual carriageway,Roundabout,Urban
+171,20,C road,Dual carriageway,Slip road,Urban
+172,20,C road,Dual carriageway,T or staggered,Rural
+173,20,C road,Dual carriageway,T or staggered,Urban
+174,20,C road,Dual carriageway,Unknown,Urban
+175,20,C road,One way street,Crossroads,Urban
+176,20,C road,One way street,More than 4 arms,Urban
+177,20,C road,One way street,Not at a junction,Rural
+178,20,C road,One way street,Not at a junction,Urban
+179,20,C road,One way street,Other junction,Urban
+180,20,C road,One way street,Private drive,Urban
+181,20,C road,One way street,Roundabout,Urban
+182,20,C road,One way street,Slip road,Urban
+183,20,C road,One way street,T or staggered,Urban
+184,20,C road,One way street,Unknown,Urban
+185,20,C road,Roundabout,Crossroads,Urban
+186,20,C road,Roundabout,More than 4 arms,Urban
+187,20,C road,Roundabout,Not at a junction,Urban
+188,20,C road,Roundabout,Other junction,Urban
+189,20,C road,Roundabout,Roundabout,Rural
+190,20,C road,Roundabout,Roundabout,Urban
+191,20,C road,Roundabout,T or staggered,Urban
+192,20,C road,Roundabout,Unknown,Rural
+193,20,C road,Roundabout,Unknown,Urban
+194,20,C road,Single carriageway,Crossroads,Rural
+195,20,C road,Single carriageway,Crossroads,Urban
+196,20,C road,Single carriageway,More than 4 arms,Urban
+197,20,C road,Single carriageway,Not at a junction,Rural
+198,20,C road,Single carriageway,Not at a junction,Urban
+199,20,C road,Single carriageway,Other junction,Rural
+200,20,C road,Single carriageway,Other junction,Urban
+201,20,C road,Single carriageway,Private drive,Rural
+202,20,C road,Single carriageway,Private drive,Urban
+203,20,C road,Single carriageway,Roundabout,Rural
+204,20,C road,Single carriageway,Roundabout,Urban
+205,20,C road,Single carriageway,Slip road,Urban
+206,20,C road,Single carriageway,T or staggered,Rural
+207,20,C road,Single carriageway,T or staggered,Urban
+208,20,C road,Single carriageway,Unknown,Rural
+209,20,C road,Single carriageway,Unknown,Urban
+210,20,C road,Slip road,Crossroads,Urban
+211,20,C road,Slip road,Not at a junction,Urban
+212,20,C road,Slip road,Other junction,Urban
+213,20,C road,Slip road,Private drive,Urban
+214,20,C road,Slip road,Roundabout,Urban
+215,20,C road,Slip road,Slip road,Urban
+216,20,C road,Slip road,T or staggered,Rural
+217,20,C road,Slip road,T or staggered,Urban
+218,20,C road,Slip road,Unknown,Urban
+219,20,C road,Unknown,Crossroads,Urban
+220,20,C road,Unknown,More than 4 arms,Urban
+221,20,C road,Unknown,Not at a junction,Rural
+222,20,C road,Unknown,Not at a junction,Urban
+223,20,C road,Unknown,Other junction,Urban
+224,20,C road,Unknown,Private drive,Urban
+225,20,C road,Unknown,Roundabout,Urban
+226,20,C road,Unknown,Slip road,Urban
+227,20,C road,Unknown,T or staggered,Rural
+228,20,C road,Unknown,T or staggered,Urban
+229,20,C road,Unknown,Unknown,Rural
+230,20,C road,Unknown,Unknown,Urban
+231,20,Motorway,Dual carriageway,Not at a junction,Rural
+232,20,Motorway,Dual carriageway,Not at a junction,Urban
+233,20,Motorway,Dual carriageway,Unknown,Rural
+234,20,Motorway,One way street,Private drive,Urban
+235,20,Motorway,Roundabout,Roundabout,Rural
+236,20,Motorway,Roundabout,Unknown,Rural
+237,20,Motorway,Roundabout,Unknown,Urban
+238,20,Motorway,Single carriageway,Not at a junction,Rural
+239,20,Motorway,Single carriageway,Not at a junction,Urban
+240,20,Motorway,Single carriageway,Other junction,Urban
+241,20,Motorway,Slip road,Not at a junction,Rural
+242,20,Motorway,Slip road,Roundabout,Rural
+243,20,Motorway,Unknown,Not at a junction,Rural
+244,20,Unclassified,Dual carriageway,Crossroads,Rural
+245,20,Unclassified,Dual carriageway,Crossroads,Urban
+246,20,Unclassified,Dual carriageway,More than 4 arms,Rural
+247,20,Unclassified,Dual carriageway,More than 4 arms,Urban
+248,20,Unclassified,Dual carriageway,Not at a junction,Rural
+249,20,Unclassified,Dual carriageway,Not at a junction,Urban
+250,20,Unclassified,Dual carriageway,Other junction,Rural
+251,20,Unclassified,Dual carriageway,Other junction,Urban
+252,20,Unclassified,Dual carriageway,Private drive,Urban
+253,20,Unclassified,Dual carriageway,Roundabout,Rural
+254,20,Unclassified,Dual carriageway,Roundabout,Urban
+255,20,Unclassified,Dual carriageway,Slip road,Urban
+256,20,Unclassified,Dual carriageway,T or staggered,Rural
+257,20,Unclassified,Dual carriageway,T or staggered,Urban
+258,20,Unclassified,Dual carriageway,Unknown,Rural
+259,20,Unclassified,Dual carriageway,Unknown,Urban
+260,20,Unclassified,One way street,Crossroads,Rural
+261,20,Unclassified,One way street,Crossroads,Urban
+262,20,Unclassified,One way street,More than 4 arms,Urban
+263,20,Unclassified,One way street,Not at a junction,Rural
+264,20,Unclassified,One way street,Not at a junction,Urban
+265,20,Unclassified,One way street,Other junction,Rural
+266,20,Unclassified,One way street,Other junction,Urban
+267,20,Unclassified,One way street,Private drive,Rural
+268,20,Unclassified,One way street,Private drive,Urban
+269,20,Unclassified,One way street,Roundabout,Rural
+270,20,Unclassified,One way street,Roundabout,Urban
+271,20,Unclassified,One way street,Slip road,Rural
+272,20,Unclassified,One way street,Slip road,Urban
+273,20,Unclassified,One way street,T or staggered,Rural
+274,20,Unclassified,One way street,T or staggered,Urban
+275,20,Unclassified,One way street,Unknown,Rural
+276,20,Unclassified,One way street,Unknown,Urban
+277,20,Unclassified,Roundabout,Crossroads,Urban
+278,20,Unclassified,Roundabout,More than 4 arms,Rural
+279,20,Unclassified,Roundabout,More than 4 arms,Urban
+280,20,Unclassified,Roundabout,Not at a junction,Rural
+281,20,Unclassified,Roundabout,Not at a junction,Urban
+282,20,Unclassified,Roundabout,Other junction,Urban
+283,20,Unclassified,Roundabout,Private drive,Rural
+284,20,Unclassified,Roundabout,Roundabout,Rural
+285,20,Unclassified,Roundabout,Roundabout,Urban
+286,20,Unclassified,Roundabout,Slip road,Urban
+287,20,Unclassified,Roundabout,T or staggered,Urban
+288,20,Unclassified,Roundabout,Unknown,Rural
+289,20,Unclassified,Roundabout,Unknown,Urban
+290,20,Unclassified,Single carriageway,Crossroads,Rural
+291,20,Unclassified,Single carriageway,Crossroads,Urban
+292,20,Unclassified,Single carriageway,More than 4 arms,Rural
+293,20,Unclassified,Single carriageway,More than 4 arms,Urban
+294,20,Unclassified,Single carriageway,Not at a junction,Rural
+295,20,Unclassified,Single carriageway,Not at a junction,Urban
+296,20,Unclassified,Single carriageway,Other junction,Rural
+297,20,Unclassified,Single carriageway,Other junction,Urban
+298,20,Unclassified,Single carriageway,Private drive,Rural
+299,20,Unclassified,Single carriageway,Private drive,Urban
+300,20,Unclassified,Single carriageway,Roundabout,Rural
+301,20,Unclassified,Single carriageway,Roundabout,Urban
+302,20,Unclassified,Single carriageway,Slip road,Rural
+303,20,Unclassified,Single carriageway,Slip road,Urban
+304,20,Unclassified,Single carriageway,T or staggered,Rural
+305,20,Unclassified,Single carriageway,T or staggered,Urban
+306,20,Unclassified,Single carriageway,Unknown,Rural
+307,20,Unclassified,Single carriageway,Unknown,Urban
+308,20,Unclassified,Slip road,Crossroads,Urban
+309,20,Unclassified,Slip road,More than 4 arms,Urban
+310,20,Unclassified,Slip road,Not at a junction,Rural
+311,20,Unclassified,Slip road,Not at a junction,Urban
+312,20,Unclassified,Slip road,Other junction,Rural
+313,20,Unclassified,Slip road,Other junction,Urban
+314,20,Unclassified,Slip road,Private drive,Rural
+315,20,Unclassified,Slip road,Private drive,Urban
+316,20,Unclassified,Slip road,Roundabout,Urban
+317,20,Unclassified,Slip road,Slip road,Rural
+318,20,Unclassified,Slip road,Slip road,Urban
+319,20,Unclassified,Slip road,T or staggered,Rural
+320,20,Unclassified,Slip road,T or staggered,Urban
+321,20,Unclassified,Slip road,Unknown,Rural
+322,20,Unclassified,Slip road,Unknown,Urban
+323,20,Unclassified,Unknown,Crossroads,Rural
+324,20,Unclassified,Unknown,Crossroads,Urban
+325,20,Unclassified,Unknown,More than 4 arms,Urban
+326,20,Unclassified,Unknown,Not at a junction,Rural
+327,20,Unclassified,Unknown,Not at a junction,Urban
+328,20,Unclassified,Unknown,Other junction,Rural
+329,20,Unclassified,Unknown,Other junction,Urban
+330,20,Unclassified,Unknown,Private drive,Rural
+331,20,Unclassified,Unknown,Private drive,Urban
+332,20,Unclassified,Unknown,Roundabout,Rural
+333,20,Unclassified,Unknown,Roundabout,Urban
+334,20,Unclassified,Unknown,Slip road,Urban
+335,20,Unclassified,Unknown,T or staggered,Rural
+336,20,Unclassified,Unknown,T or staggered,Urban
+337,20,Unclassified,Unknown,Unknown,Rural
+338,20,Unclassified,Unknown,Unknown,Urban
+339,20,Unknown,Unknown,Not at a junction,Urban
+340,20,Unknown,Unknown,T or staggered,Urban
+341,30,A road,Dual carriageway,Crossroads,Rural
+342,30,A road,Dual carriageway,Crossroads,Urban
+343,30,A road,Dual carriageway,More than 4 arms,Rural
+344,30,A road,Dual carriageway,More than 4 arms,Urban
+345,30,A road,Dual carriageway,Not at a junction,Rural
+346,30,A road,Dual carriageway,Not at a junction,Urban
+347,30,A road,Dual carriageway,Other junction,Rural
+348,30,A road,Dual carriageway,Other junction,Urban
+349,30,A road,Dual carriageway,Private drive,Rural
+350,30,A road,Dual carriageway,Private drive,Urban
+351,30,A road,Dual carriageway,Roundabout,Rural
+352,30,A road,Dual carriageway,Roundabout,Urban
+353,30,A road,Dual carriageway,Slip road,Rural
+354,30,A road,Dual carriageway,Slip road,Urban
+355,30,A road,Dual carriageway,T or staggered,Rural
+356,30,A road,Dual carriageway,T or staggered,Urban
+357,30,A road,Dual carriageway,Unknown,Rural
+358,30,A road,Dual carriageway,Unknown,Urban
+359,30,A road,One way street,Crossroads,Rural
+360,30,A road,One way street,Crossroads,Urban
+361,30,A road,One way street,More than 4 arms,Rural
+362,30,A road,One way street,More than 4 arms,Urban
+363,30,A road,One way street,Not at a junction,Rural
+364,30,A road,One way street,Not at a junction,Urban
+365,30,A road,One way street,Other junction,Rural
+366,30,A road,One way street,Other junction,Urban
+367,30,A road,One way street,Private drive,Rural
+368,30,A road,One way street,Private drive,Urban
+369,30,A road,One way street,Roundabout,Rural
+370,30,A road,One way street,Roundabout,Urban
+371,30,A road,One way street,Slip road,Rural
+372,30,A road,One way street,Slip road,Urban
+373,30,A road,One way street,T or staggered,Rural
+374,30,A road,One way street,T or staggered,Urban
+375,30,A road,One way street,Unknown,Rural
+376,30,A road,One way street,Unknown,Urban
+377,30,A road,Roundabout,Crossroads,Rural
+378,30,A road,Roundabout,Crossroads,Urban
+379,30,A road,Roundabout,More than 4 arms,Rural
+380,30,A road,Roundabout,More than 4 arms,Urban
+381,30,A road,Roundabout,Not at a junction,Rural
+382,30,A road,Roundabout,Not at a junction,Urban
+383,30,A road,Roundabout,Other junction,Rural
+384,30,A road,Roundabout,Other junction,Urban
+385,30,A road,Roundabout,Private drive,Urban
+386,30,A road,Roundabout,Roundabout,Rural
+387,30,A road,Roundabout,Roundabout,Urban
+388,30,A road,Roundabout,Slip road,Rural
+389,30,A road,Roundabout,Slip road,Urban
+390,30,A road,Roundabout,T or staggered,Rural
+391,30,A road,Roundabout,T or staggered,Urban
+392,30,A road,Roundabout,Unknown,Rural
+393,30,A road,Roundabout,Unknown,Urban
+394,30,A road,Single carriageway,Crossroads,Rural
+395,30,A road,Single carriageway,Crossroads,Urban
+396,30,A road,Single carriageway,More than 4 arms,Rural
+397,30,A road,Single carriageway,More than 4 arms,Urban
+398,30,A road,Single carriageway,Not at a junction,Rural
+399,30,A road,Single carriageway,Not at a junction,Urban
+400,30,A road,Single carriageway,Other junction,Rural
+401,30,A road,Single carriageway,Other junction,Urban
+402,30,A road,Single carriageway,Private drive,Rural
+403,30,A road,Single carriageway,Private drive,Urban
+404,30,A road,Single carriageway,Roundabout,Rural
+405,30,A road,Single carriageway,Roundabout,Urban
+406,30,A road,Single carriageway,Slip road,Rural
+407,30,A road,Single carriageway,Slip road,Urban
+408,30,A road,Single carriageway,T or staggered,Rural
+409,30,A road,Single carriageway,T or staggered,Urban
+410,30,A road,Single carriageway,Unknown,Rural
+411,30,A road,Single carriageway,Unknown,Urban
+412,30,A road,Slip road,Crossroads,Rural
+413,30,A road,Slip road,Crossroads,Urban
+414,30,A road,Slip road,More than 4 arms,Rural
+415,30,A road,Slip road,More than 4 arms,Urban
+416,30,A road,Slip road,Not at a junction,Rural
+417,30,A road,Slip road,Not at a junction,Urban
+418,30,A road,Slip road,Other junction,Rural
+419,30,A road,Slip road,Other junction,Urban
+420,30,A road,Slip road,Private drive,Rural
+421,30,A road,Slip road,Private drive,Urban
+422,30,A road,Slip road,Roundabout,Rural
+423,30,A road,Slip road,Roundabout,Urban
+424,30,A road,Slip road,Slip road,Rural
+425,30,A road,Slip road,Slip road,Urban
+426,30,A road,Slip road,T or staggered,Rural
+427,30,A road,Slip road,T or staggered,Urban
+428,30,A road,Slip road,Unknown,Rural
+429,30,A road,Slip road,Unknown,Urban
+430,30,A road,Unknown,Crossroads,Rural
+431,30,A road,Unknown,Crossroads,Urban
+432,30,A road,Unknown,More than 4 arms,Urban
+433,30,A road,Unknown,Not at a junction,Rural
+434,30,A road,Unknown,Not at a junction,Urban
+435,30,A road,Unknown,Other junction,Rural
+436,30,A road,Unknown,Other junction,Urban
+437,30,A road,Unknown,Private drive,Rural
+438,30,A road,Unknown,Private drive,Urban
+439,30,A road,Unknown,Roundabout,Rural
+440,30,A road,Unknown,Roundabout,Urban
+441,30,A road,Unknown,Slip road,Urban
+442,30,A road,Unknown,T or staggered,Rural
+443,30,A road,Unknown,T or staggered,Urban
+444,30,A road,Unknown,Unknown,Rural
+445,30,A road,Unknown,Unknown,Urban
+446,30,B road,Dual carriageway,Crossroads,Rural
+447,30,B road,Dual carriageway,Crossroads,Urban
+448,30,B road,Dual carriageway,More than 4 arms,Rural
+449,30,B road,Dual carriageway,More than 4 arms,Urban
+450,30,B road,Dual carriageway,Not at a junction,Rural
+451,30,B road,Dual carriageway,Not at a junction,Urban
+452,30,B road,Dual carriageway,Other junction,Rural
+453,30,B road,Dual carriageway,Other junction,Urban
+454,30,B road,Dual carriageway,Private drive,Rural
+455,30,B road,Dual carriageway,Private drive,Urban
+456,30,B road,Dual carriageway,Roundabout,Rural
+457,30,B road,Dual carriageway,Roundabout,Urban
+458,30,B road,Dual carriageway,Slip road,Urban
+459,30,B road,Dual carriageway,T or staggered,Rural
+460,30,B road,Dual carriageway,T or staggered,Urban
+461,30,B road,Dual carriageway,Unknown,Rural
+462,30,B road,Dual carriageway,Unknown,Urban
+463,30,B road,One way street,Crossroads,Urban
+464,30,B road,One way street,More than 4 arms,Urban
+465,30,B road,One way street,Not at a junction,Rural
+466,30,B road,One way street,Not at a junction,Urban
+467,30,B road,One way street,Other junction,Rural
+468,30,B road,One way street,Other junction,Urban
+469,30,B road,One way street,Private drive,Rural
+470,30,B road,One way street,Private drive,Urban
+471,30,B road,One way street,Roundabout,Urban
+472,30,B road,One way street,Slip road,Urban
+473,30,B road,One way street,T or staggered,Rural
+474,30,B road,One way street,T or staggered,Urban
+475,30,B road,One way street,Unknown,Rural
+476,30,B road,One way street,Unknown,Urban
+477,30,B road,Roundabout,Crossroads,Rural
+478,30,B road,Roundabout,Crossroads,Urban
+479,30,B road,Roundabout,More than 4 arms,Rural
+480,30,B road,Roundabout,More than 4 arms,Urban
+481,30,B road,Roundabout,Not at a junction,Rural
+482,30,B road,Roundabout,Not at a junction,Urban
+483,30,B road,Roundabout,Other junction,Rural
+484,30,B road,Roundabout,Other junction,Urban
+485,30,B road,Roundabout,Roundabout,Rural
+486,30,B road,Roundabout,Roundabout,Urban
+487,30,B road,Roundabout,Slip road,Urban
+488,30,B road,Roundabout,T or staggered,Rural
+489,30,B road,Roundabout,T or staggered,Urban
+490,30,B road,Roundabout,Unknown,Rural
+491,30,B road,Roundabout,Unknown,Urban
+492,30,B road,Single carriageway,Crossroads,Rural
+493,30,B road,Single carriageway,Crossroads,Urban
+494,30,B road,Single carriageway,More than 4 arms,Rural
+495,30,B road,Single carriageway,More than 4 arms,Urban
+496,30,B road,Single carriageway,Not at a junction,Rural
+497,30,B road,Single carriageway,Not at a junction,Urban
+498,30,B road,Single carriageway,Other junction,Rural
+499,30,B road,Single carriageway,Other junction,Urban
+500,30,B road,Single carriageway,Private drive,Rural
+501,30,B road,Single carriageway,Private drive,Urban
+502,30,B road,Single carriageway,Roundabout,Rural
+503,30,B road,Single carriageway,Roundabout,Urban
+504,30,B road,Single carriageway,Slip road,Rural
+505,30,B road,Single carriageway,Slip road,Urban
+506,30,B road,Single carriageway,T or staggered,Rural
+507,30,B road,Single carriageway,T or staggered,Urban
+508,30,B road,Single carriageway,Unknown,Rural
+509,30,B road,Single carriageway,Unknown,Urban
+510,30,B road,Slip road,Crossroads,Rural
+511,30,B road,Slip road,Crossroads,Urban
+512,30,B road,Slip road,More than 4 arms,Urban
+513,30,B road,Slip road,Not at a junction,Rural
+514,30,B road,Slip road,Not at a junction,Urban
+515,30,B road,Slip road,Other junction,Rural
+516,30,B road,Slip road,Other junction,Urban
+517,30,B road,Slip road,Private drive,Urban
+518,30,B road,Slip road,Roundabout,Rural
+519,30,B road,Slip road,Roundabout,Urban
+520,30,B road,Slip road,Slip road,Rural
+521,30,B road,Slip road,Slip road,Urban
+522,30,B road,Slip road,T or staggered,Rural
+523,30,B road,Slip road,T or staggered,Urban
+524,30,B road,Slip road,Unknown,Rural
+525,30,B road,Slip road,Unknown,Urban
+526,30,B road,Unknown,Crossroads,Rural
+527,30,B road,Unknown,Crossroads,Urban
+528,30,B road,Unknown,More than 4 arms,Rural
+529,30,B road,Unknown,More than 4 arms,Urban
+530,30,B road,Unknown,Not at a junction,Rural
+531,30,B road,Unknown,Not at a junction,Urban
+532,30,B road,Unknown,Other junction,Rural
+533,30,B road,Unknown,Other junction,Urban
+534,30,B road,Unknown,Private drive,Urban
+535,30,B road,Unknown,Roundabout,Rural
+536,30,B road,Unknown,Roundabout,Urban
+537,30,B road,Unknown,Slip road,Urban
+538,30,B road,Unknown,T or staggered,Rural
+539,30,B road,Unknown,T or staggered,Urban
+540,30,B road,Unknown,Unknown,Urban
+541,30,C road,Dual carriageway,Crossroads,Rural
+542,30,C road,Dual carriageway,Crossroads,Urban
+543,30,C road,Dual carriageway,More than 4 arms,Urban
+544,30,C road,Dual carriageway,Not at a junction,Rural
+545,30,C road,Dual carriageway,Not at a junction,Urban
+546,30,C road,Dual carriageway,Other junction,Rural
+547,30,C road,Dual carriageway,Other junction,Urban
+548,30,C road,Dual carriageway,Private drive,Rural
+549,30,C road,Dual carriageway,Private drive,Urban
+550,30,C road,Dual carriageway,Roundabout,Rural
+551,30,C road,Dual carriageway,Roundabout,Urban
+552,30,C road,Dual carriageway,Slip road,Urban
+553,30,C road,Dual carriageway,T or staggered,Rural
+554,30,C road,Dual carriageway,T or staggered,Urban
+555,30,C road,Dual carriageway,Unknown,Rural
+556,30,C road,Dual carriageway,Unknown,Urban
+557,30,C road,One way street,Crossroads,Urban
+558,30,C road,One way street,More than 4 arms,Urban
+559,30,C road,One way street,Not at a junction,Rural
+560,30,C road,One way street,Not at a junction,Urban
+561,30,C road,One way street,Other junction,Urban
+562,30,C road,One way street,Private drive,Rural
+563,30,C road,One way street,Private drive,Urban
+564,30,C road,One way street,Roundabout,Rural
+565,30,C road,One way street,Roundabout,Urban
+566,30,C road,One way street,Slip road,Urban
+567,30,C road,One way street,T or staggered,Rural
+568,30,C road,One way street,T or staggered,Urban
+569,30,C road,One way street,Unknown,Urban
+570,30,C road,Roundabout,Crossroads,Rural
+571,30,C road,Roundabout,Crossroads,Urban
+572,30,C road,Roundabout,More than 4 arms,Urban
+573,30,C road,Roundabout,Not at a junction,Rural
+574,30,C road,Roundabout,Not at a junction,Urban
+575,30,C road,Roundabout,Other junction,Rural
+576,30,C road,Roundabout,Other junction,Urban
+577,30,C road,Roundabout,Private drive,Urban
+578,30,C road,Roundabout,Roundabout,Rural
+579,30,C road,Roundabout,Roundabout,Urban
+580,30,C road,Roundabout,Slip road,Urban
+581,30,C road,Roundabout,T or staggered,Rural
+582,30,C road,Roundabout,T or staggered,Urban
+583,30,C road,Roundabout,Unknown,Rural
+584,30,C road,Roundabout,Unknown,Urban
+585,30,C road,Single carriageway,Crossroads,Rural
+586,30,C road,Single carriageway,Crossroads,Urban
+587,30,C road,Single carriageway,More than 4 arms,Rural
+588,30,C road,Single carriageway,More than 4 arms,Urban
+589,30,C road,Single carriageway,Not at a junction,Rural
+590,30,C road,Single carriageway,Not at a junction,Urban
+591,30,C road,Single carriageway,Other junction,Rural
+592,30,C road,Single carriageway,Other junction,Urban
+593,30,C road,Single carriageway,Private drive,Rural
+594,30,C road,Single carriageway,Private drive,Urban
+595,30,C road,Single carriageway,Roundabout,Rural
+596,30,C road,Single carriageway,Roundabout,Urban
+597,30,C road,Single carriageway,Slip road,Rural
+598,30,C road,Single carriageway,Slip road,Urban
+599,30,C road,Single carriageway,T or staggered,Rural
+600,30,C road,Single carriageway,T or staggered,Urban
+601,30,C road,Single carriageway,Unknown,Rural
+602,30,C road,Single carriageway,Unknown,Urban
+603,30,C road,Slip road,Crossroads,Urban
+604,30,C road,Slip road,More than 4 arms,Urban
+605,30,C road,Slip road,Not at a junction,Urban
+606,30,C road,Slip road,Other junction,Rural
+607,30,C road,Slip road,Other junction,Urban
+608,30,C road,Slip road,Private drive,Urban
+609,30,C road,Slip road,Roundabout,Urban
+610,30,C road,Slip road,Slip road,Rural
+611,30,C road,Slip road,Slip road,Urban
+612,30,C road,Slip road,T or staggered,Rural
+613,30,C road,Slip road,T or staggered,Urban
+614,30,C road,Slip road,Unknown,Urban
+615,30,C road,Unknown,Crossroads,Rural
+616,30,C road,Unknown,Crossroads,Urban
+617,30,C road,Unknown,More than 4 arms,Urban
+618,30,C road,Unknown,Not at a junction,Rural
+619,30,C road,Unknown,Not at a junction,Urban
+620,30,C road,Unknown,Other junction,Urban
+621,30,C road,Unknown,Private drive,Urban
+622,30,C road,Unknown,Roundabout,Urban
+623,30,C road,Unknown,Slip road,Urban
+624,30,C road,Unknown,T or staggered,Rural
+625,30,C road,Unknown,T or staggered,Urban
+626,30,C road,Unknown,Unknown,Rural
+627,30,C road,Unknown,Unknown,Urban
+628,30,Motorway,Dual carriageway,Crossroads,Urban
+629,30,Motorway,Dual carriageway,More than 4 arms,Rural
+630,30,Motorway,Dual carriageway,More than 4 arms,Urban
+631,30,Motorway,Dual carriageway,Not at a junction,Rural
+632,30,Motorway,Dual carriageway,Not at a junction,Urban
+633,30,Motorway,Dual carriageway,Other junction,Rural
+634,30,Motorway,Dual carriageway,Other junction,Urban
+635,30,Motorway,Dual carriageway,Roundabout,Rural
+636,30,Motorway,Dual carriageway,Roundabout,Urban
+637,30,Motorway,Dual carriageway,Slip road,Urban
+638,30,Motorway,Dual carriageway,T or staggered,Rural
+639,30,Motorway,Dual carriageway,T or staggered,Urban
+640,30,Motorway,Dual carriageway,Unknown,Rural
+641,30,Motorway,Dual carriageway,Unknown,Urban
+642,30,Motorway,One way street,Crossroads,Urban
+643,30,Motorway,One way street,Not at a junction,Rural
+644,30,Motorway,One way street,T or staggered,Urban
+645,30,Motorway,Roundabout,Crossroads,Rural
+646,30,Motorway,Roundabout,More than 4 arms,Rural
+647,30,Motorway,Roundabout,Not at a junction,Rural
+648,30,Motorway,Roundabout,Not at a junction,Urban
+649,30,Motorway,Roundabout,Other junction,Rural
+650,30,Motorway,Roundabout,Other junction,Urban
+651,30,Motorway,Roundabout,Roundabout,Rural
+652,30,Motorway,Roundabout,Roundabout,Urban
+653,30,Motorway,Roundabout,Slip road,Urban
+654,30,Motorway,Roundabout,Unknown,Rural
+655,30,Motorway,Roundabout,Unknown,Urban
+656,30,Motorway,Single carriageway,Crossroads,Urban
+657,30,Motorway,Single carriageway,More than 4 arms,Urban
+658,30,Motorway,Single carriageway,Not at a junction,Rural
+659,30,Motorway,Single carriageway,Not at a junction,Urban
+660,30,Motorway,Single carriageway,Other junction,Rural
+661,30,Motorway,Single carriageway,Other junction,Urban
+662,30,Motorway,Single carriageway,Roundabout,Rural
+663,30,Motorway,Single carriageway,Roundabout,Urban
+664,30,Motorway,Single carriageway,Slip road,Rural
+665,30,Motorway,Single carriageway,Slip road,Urban
+666,30,Motorway,Single carriageway,T or staggered,Rural
+667,30,Motorway,Single carriageway,T or staggered,Urban
+668,30,Motorway,Single carriageway,Unknown,Rural
+669,30,Motorway,Single carriageway,Unknown,Urban
+670,30,Motorway,Slip road,Crossroads,Rural
+671,30,Motorway,Slip road,Crossroads,Urban
+672,30,Motorway,Slip road,More than 4 arms,Urban
+673,30,Motorway,Slip road,Not at a junction,Rural
+674,30,Motorway,Slip road,Not at a junction,Urban
+675,30,Motorway,Slip road,Other junction,Urban
+676,30,Motorway,Slip road,Roundabout,Rural
+677,30,Motorway,Slip road,Roundabout,Urban
+678,30,Motorway,Slip road,Slip road,Rural
+679,30,Motorway,Slip road,Slip road,Urban
+680,30,Motorway,Slip road,T or staggered,Rural
+681,30,Motorway,Slip road,T or staggered,Urban
+682,30,Motorway,Slip road,Unknown,Rural
+683,30,Motorway,Slip road,Unknown,Urban
+684,30,Motorway,Unknown,Crossroads,Urban
+685,30,Motorway,Unknown,Not at a junction,Rural
+686,30,Motorway,Unknown,Not at a junction,Urban
+687,30,Motorway,Unknown,Unknown,Urban
+688,30,Unclassified,Dual carriageway,Crossroads,Rural
+689,30,Unclassified,Dual carriageway,Crossroads,Urban
+690,30,Unclassified,Dual carriageway,More than 4 arms,Rural
+691,30,Unclassified,Dual carriageway,More than 4 arms,Urban
+692,30,Unclassified,Dual carriageway,Not at a junction,Rural
+693,30,Unclassified,Dual carriageway,Not at a junction,Urban
+694,30,Unclassified,Dual carriageway,Other junction,Rural
+695,30,Unclassified,Dual carriageway,Other junction,Urban
+696,30,Unclassified,Dual carriageway,Private drive,Rural
+697,30,Unclassified,Dual carriageway,Private drive,Urban
+698,30,Unclassified,Dual carriageway,Roundabout,Rural
+699,30,Unclassified,Dual carriageway,Roundabout,Urban
+700,30,Unclassified,Dual carriageway,Slip road,Rural
+701,30,Unclassified,Dual carriageway,Slip road,Urban
+702,30,Unclassified,Dual carriageway,T or staggered,Rural
+703,30,Unclassified,Dual carriageway,T or staggered,Urban
+704,30,Unclassified,Dual carriageway,Unknown,Rural
+705,30,Unclassified,Dual carriageway,Unknown,Urban
+706,30,Unclassified,One way street,Crossroads,Rural
+707,30,Unclassified,One way street,Crossroads,Urban
+708,30,Unclassified,One way street,More than 4 arms,Urban
+709,30,Unclassified,One way street,Not at a junction,Rural
+710,30,Unclassified,One way street,Not at a junction,Urban
+711,30,Unclassified,One way street,Other junction,Rural
+712,30,Unclassified,One way street,Other junction,Urban
+713,30,Unclassified,One way street,Private drive,Rural
+714,30,Unclassified,One way street,Private drive,Urban
+715,30,Unclassified,One way street,Roundabout,Rural
+716,30,Unclassified,One way street,Roundabout,Urban
+717,30,Unclassified,One way street,Slip road,Rural
+718,30,Unclassified,One way street,Slip road,Urban
+719,30,Unclassified,One way street,T or staggered,Rural
+720,30,Unclassified,One way street,T or staggered,Urban
+721,30,Unclassified,One way street,Unknown,Rural
+722,30,Unclassified,One way street,Unknown,Urban
+723,30,Unclassified,Roundabout,Crossroads,Rural
+724,30,Unclassified,Roundabout,Crossroads,Urban
+725,30,Unclassified,Roundabout,More than 4 arms,Urban
+726,30,Unclassified,Roundabout,Not at a junction,Rural
+727,30,Unclassified,Roundabout,Not at a junction,Urban
+728,30,Unclassified,Roundabout,Other junction,Rural
+729,30,Unclassified,Roundabout,Other junction,Urban
+730,30,Unclassified,Roundabout,Private drive,Urban
+731,30,Unclassified,Roundabout,Roundabout,Rural
+732,30,Unclassified,Roundabout,Roundabout,Urban
+733,30,Unclassified,Roundabout,Slip road,Urban
+734,30,Unclassified,Roundabout,T or staggered,Rural
+735,30,Unclassified,Roundabout,T or staggered,Urban
+736,30,Unclassified,Roundabout,Unknown,Rural
+737,30,Unclassified,Roundabout,Unknown,Urban
+738,30,Unclassified,Single carriageway,Crossroads,Rural
+739,30,Unclassified,Single carriageway,Crossroads,Urban
+740,30,Unclassified,Single carriageway,More than 4 arms,Rural
+741,30,Unclassified,Single carriageway,More than 4 arms,Urban
+742,30,Unclassified,Single carriageway,Not at a junction,Rural
+743,30,Unclassified,Single carriageway,Not at a junction,Urban
+744,30,Unclassified,Single carriageway,Other junction,Rural
+745,30,Unclassified,Single carriageway,Other junction,Urban
+746,30,Unclassified,Single carriageway,Private drive,Rural
+747,30,Unclassified,Single carriageway,Private drive,Urban
+748,30,Unclassified,Single carriageway,Roundabout,Rural
+749,30,Unclassified,Single carriageway,Roundabout,Urban
+750,30,Unclassified,Single carriageway,Slip road,Rural
+751,30,Unclassified,Single carriageway,Slip road,Urban
+752,30,Unclassified,Single carriageway,T or staggered,Rural
+753,30,Unclassified,Single carriageway,T or staggered,Urban
+754,30,Unclassified,Single carriageway,Unknown,Rural
+755,30,Unclassified,Single carriageway,Unknown,Urban
+756,30,Unclassified,Slip road,Crossroads,Rural
+757,30,Unclassified,Slip road,Crossroads,Urban
+758,30,Unclassified,Slip road,More than 4 arms,Urban
+759,30,Unclassified,Slip road,Not at a junction,Rural
+760,30,Unclassified,Slip road,Not at a junction,Urban
+761,30,Unclassified,Slip road,Other junction,Rural
+762,30,Unclassified,Slip road,Other junction,Urban
+763,30,Unclassified,Slip road,Private drive,Urban
+764,30,Unclassified,Slip road,Roundabout,Rural
+765,30,Unclassified,Slip road,Roundabout,Urban
+766,30,Unclassified,Slip road,Slip road,Rural
+767,30,Unclassified,Slip road,Slip road,Urban
+768,30,Unclassified,Slip road,T or staggered,Rural
+769,30,Unclassified,Slip road,T or staggered,Urban
+770,30,Unclassified,Slip road,Unknown,Rural
+771,30,Unclassified,Slip road,Unknown,Urban
+772,30,Unclassified,Unknown,Crossroads,Rural
+773,30,Unclassified,Unknown,Crossroads,Urban
+774,30,Unclassified,Unknown,More than 4 arms,Urban
+775,30,Unclassified,Unknown,Not at a junction,Rural
+776,30,Unclassified,Unknown,Not at a junction,Urban
+777,30,Unclassified,Unknown,Other junction,Rural
+778,30,Unclassified,Unknown,Other junction,Urban
+779,30,Unclassified,Unknown,Private drive,Rural
+780,30,Unclassified,Unknown,Private drive,Urban
+781,30,Unclassified,Unknown,Roundabout,Rural
+782,30,Unclassified,Unknown,Roundabout,Urban
+783,30,Unclassified,Unknown,Slip road,Urban
+784,30,Unclassified,Unknown,T or staggered,Rural
+785,30,Unclassified,Unknown,T or staggered,Urban
+786,30,Unclassified,Unknown,Unknown,Rural
+787,30,Unclassified,Unknown,Unknown,Urban
+788,30,Unknown,Dual carriageway,Not at a junction,Urban
+789,40,A road,Dual carriageway,Crossroads,Rural
+790,40,A road,Dual carriageway,Crossroads,Urban
+791,40,A road,Dual carriageway,More than 4 arms,Rural
+792,40,A road,Dual carriageway,More than 4 arms,Urban
+793,40,A road,Dual carriageway,Not at a junction,Rural
+794,40,A road,Dual carriageway,Not at a junction,Urban
+795,40,A road,Dual carriageway,Other junction,Rural
+796,40,A road,Dual carriageway,Other junction,Urban
+797,40,A road,Dual carriageway,Private drive,Rural
+798,40,A road,Dual carriageway,Private drive,Urban
+799,40,A road,Dual carriageway,Roundabout,Rural
+800,40,A road,Dual carriageway,Roundabout,Urban
+801,40,A road,Dual carriageway,Slip road,Rural
+802,40,A road,Dual carriageway,Slip road,Urban
+803,40,A road,Dual carriageway,T or staggered,Rural
+804,40,A road,Dual carriageway,T or staggered,Urban
+805,40,A road,Dual carriageway,Unknown,Rural
+806,40,A road,Dual carriageway,Unknown,Urban
+807,40,A road,One way street,Crossroads,Urban
+808,40,A road,One way street,More than 4 arms,Rural
+809,40,A road,One way street,More than 4 arms,Urban
+810,40,A road,One way street,Not at a junction,Rural
+811,40,A road,One way street,Not at a junction,Urban
+812,40,A road,One way street,Other junction,Urban
+813,40,A road,One way street,Private drive,Urban
+814,40,A road,One way street,Roundabout,Rural
+815,40,A road,One way street,Roundabout,Urban
+816,40,A road,One way street,Slip road,Urban
+817,40,A road,One way street,T or staggered,Rural
+818,40,A road,One way street,T or staggered,Urban
+819,40,A road,One way street,Unknown,Urban
+820,40,A road,Roundabout,Crossroads,Urban
+821,40,A road,Roundabout,More than 4 arms,Rural
+822,40,A road,Roundabout,More than 4 arms,Urban
+823,40,A road,Roundabout,Not at a junction,Rural
+824,40,A road,Roundabout,Not at a junction,Urban
+825,40,A road,Roundabout,Other junction,Rural
+826,40,A road,Roundabout,Other junction,Urban
+827,40,A road,Roundabout,Private drive,Urban
+828,40,A road,Roundabout,Roundabout,Rural
+829,40,A road,Roundabout,Roundabout,Urban
+830,40,A road,Roundabout,Slip road,Rural
+831,40,A road,Roundabout,Slip road,Urban
+832,40,A road,Roundabout,T or staggered,Rural
+833,40,A road,Roundabout,T or staggered,Urban
+834,40,A road,Roundabout,Unknown,Rural
+835,40,A road,Roundabout,Unknown,Urban
+836,40,A road,Single carriageway,Crossroads,Rural
+837,40,A road,Single carriageway,Crossroads,Urban
+838,40,A road,Single carriageway,More than 4 arms,Rural
+839,40,A road,Single carriageway,More than 4 arms,Urban
+840,40,A road,Single carriageway,Not at a junction,Rural
+841,40,A road,Single carriageway,Not at a junction,Urban
+842,40,A road,Single carriageway,Other junction,Rural
+843,40,A road,Single carriageway,Other junction,Urban
+844,40,A road,Single carriageway,Private drive,Rural
+845,40,A road,Single carriageway,Private drive,Urban
+846,40,A road,Single carriageway,Roundabout,Rural
+847,40,A road,Single carriageway,Roundabout,Urban
+848,40,A road,Single carriageway,Slip road,Rural
+849,40,A road,Single carriageway,Slip road,Urban
+850,40,A road,Single carriageway,T or staggered,Rural
+851,40,A road,Single carriageway,T or staggered,Urban
+852,40,A road,Single carriageway,Unknown,Rural
+853,40,A road,Single carriageway,Unknown,Urban
+854,40,A road,Slip road,Crossroads,Rural
+855,40,A road,Slip road,Crossroads,Urban
+856,40,A road,Slip road,More than 4 arms,Rural
+857,40,A road,Slip road,More than 4 arms,Urban
+858,40,A road,Slip road,Not at a junction,Rural
+859,40,A road,Slip road,Not at a junction,Urban
+860,40,A road,Slip road,Other junction,Rural
+861,40,A road,Slip road,Other junction,Urban
+862,40,A road,Slip road,Private drive,Urban
+863,40,A road,Slip road,Roundabout,Rural
+864,40,A road,Slip road,Roundabout,Urban
+865,40,A road,Slip road,Slip road,Rural
+866,40,A road,Slip road,Slip road,Urban
+867,40,A road,Slip road,T or staggered,Rural
+868,40,A road,Slip road,T or staggered,Urban
+869,40,A road,Slip road,Unknown,Rural
+870,40,A road,Slip road,Unknown,Urban
+871,40,A road,Unknown,Crossroads,Rural
+872,40,A road,Unknown,Crossroads,Urban
+873,40,A road,Unknown,More than 4 arms,Urban
+874,40,A road,Unknown,Not at a junction,Rural
+875,40,A road,Unknown,Not at a junction,Urban
+876,40,A road,Unknown,Other junction,Rural
+877,40,A road,Unknown,Other junction,Urban
+878,40,A road,Unknown,Private drive,Urban
+879,40,A road,Unknown,Roundabout,Rural
+880,40,A road,Unknown,Roundabout,Urban
+881,40,A road,Unknown,Slip road,Urban
+882,40,A road,Unknown,T or staggered,Rural
+883,40,A road,Unknown,T or staggered,Urban
+884,40,A road,Unknown,Unknown,Rural
+885,40,A road,Unknown,Unknown,Urban
+886,40,B road,Dual carriageway,Crossroads,Rural
+887,40,B road,Dual carriageway,Crossroads,Urban
+888,40,B road,Dual carriageway,More than 4 arms,Rural
+889,40,B road,Dual carriageway,More than 4 arms,Urban
+890,40,B road,Dual carriageway,Not at a junction,Rural
+891,40,B road,Dual carriageway,Not at a junction,Urban
+892,40,B road,Dual carriageway,Other junction,Rural
+893,40,B road,Dual carriageway,Other junction,Urban
+894,40,B road,Dual carriageway,Private drive,Rural
+895,40,B road,Dual carriageway,Private drive,Urban
+896,40,B road,Dual carriageway,Roundabout,Rural
+897,40,B road,Dual carriageway,Roundabout,Urban
+898,40,B road,Dual carriageway,Slip road,Rural
+899,40,B road,Dual carriageway,Slip road,Urban
+900,40,B road,Dual carriageway,T or staggered,Rural
+901,40,B road,Dual carriageway,T or staggered,Urban
+902,40,B road,Dual carriageway,Unknown,Rural
+903,40,B road,Dual carriageway,Unknown,Urban
+904,40,B road,One way street,Not at a junction,Rural
+905,40,B road,One way street,Not at a junction,Urban
+906,40,B road,One way street,T or staggered,Rural
+907,40,B road,One way street,T or staggered,Urban
+908,40,B road,One way street,Unknown,Urban
+909,40,B road,Roundabout,Not at a junction,Rural
+910,40,B road,Roundabout,Not at a junction,Urban
+911,40,B road,Roundabout,Other junction,Rural
+912,40,B road,Roundabout,Other junction,Urban
+913,40,B road,Roundabout,Roundabout,Rural
+914,40,B road,Roundabout,Roundabout,Urban
+915,40,B road,Roundabout,T or staggered,Rural
+916,40,B road,Roundabout,Unknown,Rural
+917,40,B road,Roundabout,Unknown,Urban
+918,40,B road,Single carriageway,Crossroads,Rural
+919,40,B road,Single carriageway,Crossroads,Urban
+920,40,B road,Single carriageway,More than 4 arms,Rural
+921,40,B road,Single carriageway,More than 4 arms,Urban
+922,40,B road,Single carriageway,Not at a junction,Rural
+923,40,B road,Single carriageway,Not at a junction,Urban
+924,40,B road,Single carriageway,Other junction,Rural
+925,40,B road,Single carriageway,Other junction,Urban
+926,40,B road,Single carriageway,Private drive,Rural
+927,40,B road,Single carriageway,Private drive,Urban
+928,40,B road,Single carriageway,Roundabout,Rural
+929,40,B road,Single carriageway,Roundabout,Urban
+930,40,B road,Single carriageway,Slip road,Rural
+931,40,B road,Single carriageway,Slip road,Urban
+932,40,B road,Single carriageway,T or staggered,Rural
+933,40,B road,Single carriageway,T or staggered,Urban
+934,40,B road,Single carriageway,Unknown,Rural
+935,40,B road,Single carriageway,Unknown,Urban
+936,40,B road,Slip road,Crossroads,Rural
+937,40,B road,Slip road,Crossroads,Urban
+938,40,B road,Slip road,More than 4 arms,Urban
+939,40,B road,Slip road,Not at a junction,Rural
+940,40,B road,Slip road,Not at a junction,Urban
+941,40,B road,Slip road,Other junction,Rural
+942,40,B road,Slip road,Other junction,Urban
+943,40,B road,Slip road,Roundabout,Rural
+944,40,B road,Slip road,Roundabout,Urban
+945,40,B road,Slip road,Slip road,Rural
+946,40,B road,Slip road,Slip road,Urban
+947,40,B road,Slip road,T or staggered,Rural
+948,40,B road,Slip road,T or staggered,Urban
+949,40,B road,Slip road,Unknown,Rural
+950,40,B road,Slip road,Unknown,Urban
+951,40,B road,Unknown,Crossroads,Rural
+952,40,B road,Unknown,Crossroads,Urban
+953,40,B road,Unknown,Not at a junction,Rural
+954,40,B road,Unknown,Not at a junction,Urban
+955,40,B road,Unknown,Private drive,Rural
+956,40,B road,Unknown,Roundabout,Urban
+957,40,B road,Unknown,Slip road,Rural
+958,40,B road,Unknown,T or staggered,Urban
+959,40,B road,Unknown,Unknown,Urban
+960,40,C road,Dual carriageway,Crossroads,Rural
+961,40,C road,Dual carriageway,Crossroads,Urban
+962,40,C road,Dual carriageway,More than 4 arms,Urban
+963,40,C road,Dual carriageway,Not at a junction,Rural
+964,40,C road,Dual carriageway,Not at a junction,Urban
+965,40,C road,Dual carriageway,Other junction,Rural
+966,40,C road,Dual carriageway,Other junction,Urban
+967,40,C road,Dual carriageway,Private drive,Urban
+968,40,C road,Dual carriageway,Roundabout,Rural
+969,40,C road,Dual carriageway,Roundabout,Urban
+970,40,C road,Dual carriageway,Slip road,Rural
+971,40,C road,Dual carriageway,Slip road,Urban
+972,40,C road,Dual carriageway,T or staggered,Rural
+973,40,C road,Dual carriageway,T or staggered,Urban
+974,40,C road,Dual carriageway,Unknown,Urban
+975,40,C road,One way street,Crossroads,Urban
+976,40,C road,One way street,Not at a junction,Urban
+977,40,C road,One way street,T or staggered,Rural
+978,40,C road,One way street,T or staggered,Urban
+979,40,C road,Roundabout,Crossroads,Urban
+980,40,C road,Roundabout,More than 4 arms,Urban
+981,40,C road,Roundabout,Not at a junction,Rural
+982,40,C road,Roundabout,Other junction,Urban
+983,40,C road,Roundabout,Private drive,Rural
+984,40,C road,Roundabout,Roundabout,Rural
+985,40,C road,Roundabout,Roundabout,Urban
+986,40,C road,Roundabout,T or staggered,Urban
+987,40,C road,Roundabout,Unknown,Rural
+988,40,C road,Roundabout,Unknown,Urban
+989,40,C road,Single carriageway,Crossroads,Rural
+990,40,C road,Single carriageway,Crossroads,Urban
+991,40,C road,Single carriageway,More than 4 arms,Rural
+992,40,C road,Single carriageway,More than 4 arms,Urban
+993,40,C road,Single carriageway,Not at a junction,Rural
+994,40,C road,Single carriageway,Not at a junction,Urban
+995,40,C road,Single carriageway,Other junction,Rural
+996,40,C road,Single carriageway,Other junction,Urban
+997,40,C road,Single carriageway,Private drive,Rural
+998,40,C road,Single carriageway,Private drive,Urban
+999,40,C road,Single carriageway,Roundabout,Rural
+1000,40,C road,Single carriageway,Roundabout,Urban
+1001,40,C road,Single carriageway,Slip road,Rural
+1002,40,C road,Single carriageway,T or staggered,Rural
+1003,40,C road,Single carriageway,T or staggered,Urban
+1004,40,C road,Single carriageway,Unknown,Rural
+1005,40,C road,Single carriageway,Unknown,Urban
+1006,40,C road,Slip road,More than 4 arms,Rural
+1007,40,C road,Slip road,Slip road,Urban
+1008,40,C road,Slip road,T or staggered,Urban
+1009,40,C road,Slip road,Unknown,Rural
+1010,40,C road,Unknown,Crossroads,Urban
+1011,40,C road,Unknown,Not at a junction,Rural
+1012,40,C road,Unknown,Other junction,Urban
+1013,40,C road,Unknown,Roundabout,Urban
+1014,40,C road,Unknown,T or staggered,Rural
+1015,40,Motorway,Dual carriageway,Crossroads,Rural
+1016,40,Motorway,Dual carriageway,Crossroads,Urban
+1017,40,Motorway,Dual carriageway,More than 4 arms,Rural
+1018,40,Motorway,Dual carriageway,Not at a junction,Rural
+1019,40,Motorway,Dual carriageway,Not at a junction,Urban
+1020,40,Motorway,Dual carriageway,Other junction,Rural
+1021,40,Motorway,Dual carriageway,Roundabout,Rural
+1022,40,Motorway,Dual carriageway,Roundabout,Urban
+1023,40,Motorway,Dual carriageway,Slip road,Rural
+1024,40,Motorway,Dual carriageway,Slip road,Urban
+1025,40,Motorway,Dual carriageway,T or staggered,Rural
+1026,40,Motorway,Dual carriageway,T or staggered,Urban
+1027,40,Motorway,Dual carriageway,Unknown,Rural
+1028,40,Motorway,Dual carriageway,Unknown,Urban
+1029,40,Motorway,Roundabout,Not at a junction,Rural
+1030,40,Motorway,Roundabout,Not at a junction,Urban
+1031,40,Motorway,Roundabout,Other junction,Rural
+1032,40,Motorway,Roundabout,Other junction,Urban
+1033,40,Motorway,Roundabout,Roundabout,Rural
+1034,40,Motorway,Roundabout,Roundabout,Urban
+1035,40,Motorway,Roundabout,Unknown,Rural
+1036,40,Motorway,Roundabout,Unknown,Urban
+1037,40,Motorway,Single carriageway,Crossroads,Urban
+1038,40,Motorway,Single carriageway,Not at a junction,Rural
+1039,40,Motorway,Single carriageway,Other junction,Urban
+1040,40,Motorway,Single carriageway,Roundabout,Rural
+1041,40,Motorway,Single carriageway,Roundabout,Urban
+1042,40,Motorway,Single carriageway,Slip road,Rural
+1043,40,Motorway,Single carriageway,T or staggered,Rural
+1044,40,Motorway,Single carriageway,T or staggered,Urban
+1045,40,Motorway,Slip road,Crossroads,Urban
+1046,40,Motorway,Slip road,More than 4 arms,Urban
+1047,40,Motorway,Slip road,Not at a junction,Rural
+1048,40,Motorway,Slip road,Not at a junction,Urban
+1049,40,Motorway,Slip road,Other junction,Rural
+1050,40,Motorway,Slip road,Roundabout,Rural
+1051,40,Motorway,Slip road,Roundabout,Urban
+1052,40,Motorway,Slip road,Slip road,Rural
+1053,40,Motorway,Slip road,Slip road,Urban
+1054,40,Motorway,Slip road,T or staggered,Rural
+1055,40,Motorway,Slip road,T or staggered,Urban
+1056,40,Motorway,Slip road,Unknown,Rural
+1057,40,Motorway,Slip road,Unknown,Urban
+1058,40,Motorway,Unknown,Not at a junction,Urban
+1059,40,Unclassified,Dual carriageway,Crossroads,Rural
+1060,40,Unclassified,Dual carriageway,Crossroads,Urban
+1061,40,Unclassified,Dual carriageway,More than 4 arms,Urban
+1062,40,Unclassified,Dual carriageway,Not at a junction,Rural
+1063,40,Unclassified,Dual carriageway,Not at a junction,Urban
+1064,40,Unclassified,Dual carriageway,Other junction,Rural
+1065,40,Unclassified,Dual carriageway,Other junction,Urban
+1066,40,Unclassified,Dual carriageway,Private drive,Urban
+1067,40,Unclassified,Dual carriageway,Roundabout,Rural
+1068,40,Unclassified,Dual carriageway,Roundabout,Urban
+1069,40,Unclassified,Dual carriageway,Slip road,Rural
+1070,40,Unclassified,Dual carriageway,Slip road,Urban
+1071,40,Unclassified,Dual carriageway,T or staggered,Rural
+1072,40,Unclassified,Dual carriageway,T or staggered,Urban
+1073,40,Unclassified,Dual carriageway,Unknown,Rural
+1074,40,Unclassified,Dual carriageway,Unknown,Urban
+1075,40,Unclassified,One way street,More than 4 arms,Urban
+1076,40,Unclassified,One way street,Not at a junction,Rural
+1077,40,Unclassified,One way street,Not at a junction,Urban
+1078,40,Unclassified,One way street,Other junction,Rural
+1079,40,Unclassified,One way street,Roundabout,Rural
+1080,40,Unclassified,One way street,Slip road,Urban
+1081,40,Unclassified,One way street,T or staggered,Rural
+1082,40,Unclassified,One way street,T or staggered,Urban
+1083,40,Unclassified,One way street,Unknown,Urban
+1084,40,Unclassified,Roundabout,Not at a junction,Rural
+1085,40,Unclassified,Roundabout,Not at a junction,Urban
+1086,40,Unclassified,Roundabout,Other junction,Rural
+1087,40,Unclassified,Roundabout,Other junction,Urban
+1088,40,Unclassified,Roundabout,Roundabout,Rural
+1089,40,Unclassified,Roundabout,Roundabout,Urban
+1090,40,Unclassified,Roundabout,T or staggered,Urban
+1091,40,Unclassified,Roundabout,Unknown,Rural
+1092,40,Unclassified,Roundabout,Unknown,Urban
+1093,40,Unclassified,Single carriageway,Crossroads,Rural
+1094,40,Unclassified,Single carriageway,Crossroads,Urban
+1095,40,Unclassified,Single carriageway,More than 4 arms,Rural
+1096,40,Unclassified,Single carriageway,More than 4 arms,Urban
+1097,40,Unclassified,Single carriageway,Not at a junction,Rural
+1098,40,Unclassified,Single carriageway,Not at a junction,Urban
+1099,40,Unclassified,Single carriageway,Other junction,Rural
+1100,40,Unclassified,Single carriageway,Other junction,Urban
+1101,40,Unclassified,Single carriageway,Private drive,Rural
+1102,40,Unclassified,Single carriageway,Private drive,Urban
+1103,40,Unclassified,Single carriageway,Roundabout,Rural
+1104,40,Unclassified,Single carriageway,Roundabout,Urban
+1105,40,Unclassified,Single carriageway,Slip road,Rural
+1106,40,Unclassified,Single carriageway,Slip road,Urban
+1107,40,Unclassified,Single carriageway,T or staggered,Rural
+1108,40,Unclassified,Single carriageway,T or staggered,Urban
+1109,40,Unclassified,Single carriageway,Unknown,Rural
+1110,40,Unclassified,Single carriageway,Unknown,Urban
+1111,40,Unclassified,Slip road,Crossroads,Urban
+1112,40,Unclassified,Slip road,Not at a junction,Rural
+1113,40,Unclassified,Slip road,Not at a junction,Urban
+1114,40,Unclassified,Slip road,Other junction,Urban
+1115,40,Unclassified,Slip road,Roundabout,Rural
+1116,40,Unclassified,Slip road,Roundabout,Urban
+1117,40,Unclassified,Slip road,Slip road,Rural
+1118,40,Unclassified,Slip road,Slip road,Urban
+1119,40,Unclassified,Slip road,T or staggered,Rural
+1120,40,Unclassified,Slip road,T or staggered,Urban
+1121,40,Unclassified,Slip road,Unknown,Rural
+1122,40,Unclassified,Slip road,Unknown,Urban
+1123,40,Unclassified,Unknown,Crossroads,Rural
+1124,40,Unclassified,Unknown,Crossroads,Urban
+1125,40,Unclassified,Unknown,More than 4 arms,Urban
+1126,40,Unclassified,Unknown,Not at a junction,Rural
+1127,40,Unclassified,Unknown,Not at a junction,Urban
+1128,40,Unclassified,Unknown,Other junction,Rural
+1129,40,Unclassified,Unknown,Other junction,Urban
+1130,40,Unclassified,Unknown,Roundabout,Rural
+1131,40,Unclassified,Unknown,Roundabout,Urban
+1132,40,Unclassified,Unknown,Slip road,Rural
+1133,40,Unclassified,Unknown,T or staggered,Rural
+1134,40,Unclassified,Unknown,T or staggered,Urban
+1135,40,Unclassified,Unknown,Unknown,Rural
+1136,40,Unclassified,Unknown,Unknown,Urban
+1137,40,Unknown,Unknown,Not at a junction,Urban
+1138,50,A road,Dual carriageway,Crossroads,Rural
+1139,50,A road,Dual carriageway,Crossroads,Urban
+1140,50,A road,Dual carriageway,More than 4 arms,Rural
+1141,50,A road,Dual carriageway,More than 4 arms,Urban
+1142,50,A road,Dual carriageway,Not at a junction,Rural
+1143,50,A road,Dual carriageway,Not at a junction,Urban
+1144,50,A road,Dual carriageway,Other junction,Rural
+1145,50,A road,Dual carriageway,Other junction,Urban
+1146,50,A road,Dual carriageway,Private drive,Rural
+1147,50,A road,Dual carriageway,Private drive,Urban
+1148,50,A road,Dual carriageway,Roundabout,Rural
+1149,50,A road,Dual carriageway,Roundabout,Urban
+1150,50,A road,Dual carriageway,Slip road,Rural
+1151,50,A road,Dual carriageway,Slip road,Urban
+1152,50,A road,Dual carriageway,T or staggered,Rural
+1153,50,A road,Dual carriageway,T or staggered,Urban
+1154,50,A road,Dual carriageway,Unknown,Rural
+1155,50,A road,Dual carriageway,Unknown,Urban
+1156,50,A road,One way street,Crossroads,Urban
+1157,50,A road,One way street,More than 4 arms,Urban
+1158,50,A road,One way street,Not at a junction,Rural
+1159,50,A road,One way street,Not at a junction,Urban
+1160,50,A road,One way street,Other junction,Urban
+1161,50,A road,One way street,Private drive,Rural
+1162,50,A road,One way street,Slip road,Urban
+1163,50,A road,One way street,T or staggered,Urban
+1164,50,A road,One way street,Unknown,Rural
+1165,50,A road,One way street,Unknown,Urban
+1166,50,A road,Roundabout,Crossroads,Urban
+1167,50,A road,Roundabout,More than 4 arms,Rural
+1168,50,A road,Roundabout,More than 4 arms,Urban
+1169,50,A road,Roundabout,Not at a junction,Rural
+1170,50,A road,Roundabout,Not at a junction,Urban
+1171,50,A road,Roundabout,Other junction,Rural
+1172,50,A road,Roundabout,Other junction,Urban
+1173,50,A road,Roundabout,Roundabout,Rural
+1174,50,A road,Roundabout,Roundabout,Urban
+1175,50,A road,Roundabout,Slip road,Rural
+1176,50,A road,Roundabout,Slip road,Urban
+1177,50,A road,Roundabout,T or staggered,Rural
+1178,50,A road,Roundabout,T or staggered,Urban
+1179,50,A road,Roundabout,Unknown,Rural
+1180,50,A road,Roundabout,Unknown,Urban
+1181,50,A road,Single carriageway,Crossroads,Rural
+1182,50,A road,Single carriageway,Crossroads,Urban
+1183,50,A road,Single carriageway,More than 4 arms,Rural
+1184,50,A road,Single carriageway,More than 4 arms,Urban
+1185,50,A road,Single carriageway,Not at a junction,Rural
+1186,50,A road,Single carriageway,Not at a junction,Urban
+1187,50,A road,Single carriageway,Other junction,Rural
+1188,50,A road,Single carriageway,Other junction,Urban
+1189,50,A road,Single carriageway,Private drive,Rural
+1190,50,A road,Single carriageway,Private drive,Urban
+1191,50,A road,Single carriageway,Roundabout,Rural
+1192,50,A road,Single carriageway,Roundabout,Urban
+1193,50,A road,Single carriageway,Slip road,Rural
+1194,50,A road,Single carriageway,Slip road,Urban
+1195,50,A road,Single carriageway,T or staggered,Rural
+1196,50,A road,Single carriageway,T or staggered,Urban
+1197,50,A road,Single carriageway,Unknown,Rural
+1198,50,A road,Single carriageway,Unknown,Urban
+1199,50,A road,Slip road,Crossroads,Rural
+1200,50,A road,Slip road,Crossroads,Urban
+1201,50,A road,Slip road,More than 4 arms,Rural
+1202,50,A road,Slip road,More than 4 arms,Urban
+1203,50,A road,Slip road,Not at a junction,Rural
+1204,50,A road,Slip road,Not at a junction,Urban
+1205,50,A road,Slip road,Other junction,Rural
+1206,50,A road,Slip road,Other junction,Urban
+1207,50,A road,Slip road,Private drive,Urban
+1208,50,A road,Slip road,Roundabout,Rural
+1209,50,A road,Slip road,Roundabout,Urban
+1210,50,A road,Slip road,Slip road,Rural
+1211,50,A road,Slip road,Slip road,Urban
+1212,50,A road,Slip road,T or staggered,Rural
+1213,50,A road,Slip road,T or staggered,Urban
+1214,50,A road,Slip road,Unknown,Rural
+1215,50,A road,Slip road,Unknown,Urban
+1216,50,A road,Unknown,Crossroads,Rural
+1217,50,A road,Unknown,Crossroads,Urban
+1218,50,A road,Unknown,Not at a junction,Rural
+1219,50,A road,Unknown,Not at a junction,Urban
+1220,50,A road,Unknown,Other junction,Rural
+1221,50,A road,Unknown,Private drive,Rural
+1222,50,A road,Unknown,Roundabout,Rural
+1223,50,A road,Unknown,Roundabout,Urban
+1224,50,A road,Unknown,Slip road,Urban
+1225,50,A road,Unknown,T or staggered,Rural
+1226,50,A road,Unknown,T or staggered,Urban
+1227,50,A road,Unknown,Unknown,Rural
+1228,50,A road,Unknown,Unknown,Urban
+1229,50,B road,Dual carriageway,Crossroads,Rural
+1230,50,B road,Dual carriageway,Crossroads,Urban
+1231,50,B road,Dual carriageway,More than 4 arms,Urban
+1232,50,B road,Dual carriageway,Not at a junction,Rural
+1233,50,B road,Dual carriageway,Not at a junction,Urban
+1234,50,B road,Dual carriageway,Other junction,Rural
+1235,50,B road,Dual carriageway,Other junction,Urban
+1236,50,B road,Dual carriageway,Private drive,Rural
+1237,50,B road,Dual carriageway,Private drive,Urban
+1238,50,B road,Dual carriageway,Roundabout,Rural
+1239,50,B road,Dual carriageway,Roundabout,Urban
+1240,50,B road,Dual carriageway,Slip road,Rural
+1241,50,B road,Dual carriageway,Slip road,Urban
+1242,50,B road,Dual carriageway,T or staggered,Rural
+1243,50,B road,Dual carriageway,T or staggered,Urban
+1244,50,B road,Dual carriageway,Unknown,Rural
+1245,50,B road,Dual carriageway,Unknown,Urban
+1246,50,B road,One way street,Not at a junction,Urban
+1247,50,B road,Roundabout,Not at a junction,Rural
+1248,50,B road,Roundabout,Other junction,Urban
+1249,50,B road,Roundabout,Roundabout,Rural
+1250,50,B road,Roundabout,Roundabout,Urban
+1251,50,B road,Roundabout,Unknown,Rural
+1252,50,B road,Roundabout,Unknown,Urban
+1253,50,B road,Single carriageway,Crossroads,Rural
+1254,50,B road,Single carriageway,Crossroads,Urban
+1255,50,B road,Single carriageway,More than 4 arms,Rural
+1256,50,B road,Single carriageway,Not at a junction,Rural
+1257,50,B road,Single carriageway,Not at a junction,Urban
+1258,50,B road,Single carriageway,Other junction,Rural
+1259,50,B road,Single carriageway,Other junction,Urban
+1260,50,B road,Single carriageway,Private drive,Rural
+1261,50,B road,Single carriageway,Private drive,Urban
+1262,50,B road,Single carriageway,Roundabout,Rural
+1263,50,B road,Single carriageway,Roundabout,Urban
+1264,50,B road,Single carriageway,Slip road,Rural
+1265,50,B road,Single carriageway,T or staggered,Rural
+1266,50,B road,Single carriageway,T or staggered,Urban
+1267,50,B road,Single carriageway,Unknown,Rural
+1268,50,B road,Single carriageway,Unknown,Urban
+1269,50,B road,Slip road,Not at a junction,Rural
+1270,50,B road,Slip road,Not at a junction,Urban
+1271,50,B road,Slip road,Slip road,Rural
+1272,50,B road,Slip road,Slip road,Urban
+1273,50,B road,Slip road,T or staggered,Rural
+1274,50,B road,Slip road,Unknown,Rural
+1275,50,B road,Slip road,Unknown,Urban
+1276,50,B road,Unknown,Not at a junction,Rural
+1277,50,B road,Unknown,T or staggered,Urban
+1278,50,C road,Dual carriageway,Crossroads,Urban
+1279,50,C road,Dual carriageway,More than 4 arms,Urban
+1280,50,C road,Dual carriageway,Not at a junction,Rural
+1281,50,C road,Dual carriageway,Not at a junction,Urban
+1282,50,C road,Dual carriageway,Slip road,Urban
+1283,50,C road,Dual carriageway,T or staggered,Urban
+1284,50,C road,Dual carriageway,Unknown,Urban
+1285,50,C road,Roundabout,Roundabout,Rural
+1286,50,C road,Roundabout,Roundabout,Urban
+1287,50,C road,Single carriageway,Crossroads,Rural
+1288,50,C road,Single carriageway,Crossroads,Urban
+1289,50,C road,Single carriageway,More than 4 arms,Rural
+1290,50,C road,Single carriageway,More than 4 arms,Urban
+1291,50,C road,Single carriageway,Not at a junction,Rural
+1292,50,C road,Single carriageway,Not at a junction,Urban
+1293,50,C road,Single carriageway,Other junction,Rural
+1294,50,C road,Single carriageway,Private drive,Rural
+1295,50,C road,Single carriageway,Roundabout,Rural
+1296,50,C road,Single carriageway,Slip road,Rural
+1297,50,C road,Single carriageway,T or staggered,Rural
+1298,50,C road,Single carriageway,T or staggered,Urban
+1299,50,C road,Single carriageway,Unknown,Urban
+1300,50,C road,Slip road,Slip road,Urban
+1301,50,C road,Slip road,T or staggered,Urban
+1302,50,C road,Slip road,Unknown,Urban
+1303,50,C road,Unknown,Other junction,Rural
+1304,50,C road,Unknown,T or staggered,Rural
+1305,50,Motorway,Dual carriageway,Crossroads,Rural
+1306,50,Motorway,Dual carriageway,More than 4 arms,Rural
+1307,50,Motorway,Dual carriageway,More than 4 arms,Urban
+1308,50,Motorway,Dual carriageway,Not at a junction,Rural
+1309,50,Motorway,Dual carriageway,Not at a junction,Urban
+1310,50,Motorway,Dual carriageway,Other junction,Rural
+1311,50,Motorway,Dual carriageway,Other junction,Urban
+1312,50,Motorway,Dual carriageway,Roundabout,Rural
+1313,50,Motorway,Dual carriageway,Roundabout,Urban
+1314,50,Motorway,Dual carriageway,Slip road,Rural
+1315,50,Motorway,Dual carriageway,Slip road,Urban
+1316,50,Motorway,Dual carriageway,T or staggered,Urban
+1317,50,Motorway,Dual carriageway,Unknown,Rural
+1318,50,Motorway,Dual carriageway,Unknown,Urban
+1319,50,Motorway,One way street,Not at a junction,Rural
+1320,50,Motorway,One way street,Not at a junction,Urban
+1321,50,Motorway,Roundabout,More than 4 arms,Urban
+1322,50,Motorway,Roundabout,Not at a junction,Rural
+1323,50,Motorway,Roundabout,Not at a junction,Urban
+1324,50,Motorway,Roundabout,Other junction,Rural
+1325,50,Motorway,Roundabout,Roundabout,Rural
+1326,50,Motorway,Roundabout,Roundabout,Urban
+1327,50,Motorway,Roundabout,Slip road,Rural
+1328,50,Motorway,Roundabout,Unknown,Rural
+1329,50,Motorway,Roundabout,Unknown,Urban
+1330,50,Motorway,Single carriageway,Crossroads,Rural
+1331,50,Motorway,Single carriageway,Not at a junction,Rural
+1332,50,Motorway,Single carriageway,Not at a junction,Urban
+1333,50,Motorway,Single carriageway,Roundabout,Rural
+1334,50,Motorway,Single carriageway,Roundabout,Urban
+1335,50,Motorway,Single carriageway,Slip road,Rural
+1336,50,Motorway,Single carriageway,Slip road,Urban
+1337,50,Motorway,Single carriageway,Unknown,Rural
+1338,50,Motorway,Slip road,Crossroads,Rural
+1339,50,Motorway,Slip road,Not at a junction,Rural
+1340,50,Motorway,Slip road,Not at a junction,Urban
+1341,50,Motorway,Slip road,Other junction,Rural
+1342,50,Motorway,Slip road,Other junction,Urban
+1343,50,Motorway,Slip road,Roundabout,Rural
+1344,50,Motorway,Slip road,Roundabout,Urban
+1345,50,Motorway,Slip road,Slip road,Rural
+1346,50,Motorway,Slip road,Slip road,Urban
+1347,50,Motorway,Slip road,T or staggered,Rural
+1348,50,Motorway,Slip road,T or staggered,Urban
+1349,50,Motorway,Slip road,Unknown,Rural
+1350,50,Motorway,Slip road,Unknown,Urban
+1351,50,Motorway,Unknown,Not at a junction,Rural
+1352,50,Motorway,Unknown,Not at a junction,Urban
+1353,50,Motorway,Unknown,Unknown,Urban
+1354,50,Unclassified,Dual carriageway,Crossroads,Rural
+1355,50,Unclassified,Dual carriageway,Crossroads,Urban
+1356,50,Unclassified,Dual carriageway,More than 4 arms,Rural
+1357,50,Unclassified,Dual carriageway,Not at a junction,Rural
+1358,50,Unclassified,Dual carriageway,Not at a junction,Urban
+1359,50,Unclassified,Dual carriageway,Other junction,Rural
+1360,50,Unclassified,Dual carriageway,Other junction,Urban
+1361,50,Unclassified,Dual carriageway,Private drive,Rural
+1362,50,Unclassified,Dual carriageway,Roundabout,Rural
+1363,50,Unclassified,Dual carriageway,Roundabout,Urban
+1364,50,Unclassified,Dual carriageway,Slip road,Rural
+1365,50,Unclassified,Dual carriageway,Slip road,Urban
+1366,50,Unclassified,Dual carriageway,T or staggered,Rural
+1367,50,Unclassified,Dual carriageway,T or staggered,Urban
+1368,50,Unclassified,Dual carriageway,Unknown,Rural
+1369,50,Unclassified,Dual carriageway,Unknown,Urban
+1370,50,Unclassified,One way street,Not at a junction,Urban
+1371,50,Unclassified,One way street,Roundabout,Rural
+1372,50,Unclassified,Roundabout,Not at a junction,Rural
+1373,50,Unclassified,Roundabout,Not at a junction,Urban
+1374,50,Unclassified,Roundabout,Roundabout,Rural
+1375,50,Unclassified,Roundabout,Roundabout,Urban
+1376,50,Unclassified,Roundabout,Unknown,Rural
+1377,50,Unclassified,Roundabout,Unknown,Urban
+1378,50,Unclassified,Single carriageway,Crossroads,Rural
+1379,50,Unclassified,Single carriageway,Crossroads,Urban
+1380,50,Unclassified,Single carriageway,More than 4 arms,Rural
+1381,50,Unclassified,Single carriageway,More than 4 arms,Urban
+1382,50,Unclassified,Single carriageway,Not at a junction,Rural
+1383,50,Unclassified,Single carriageway,Not at a junction,Urban
+1384,50,Unclassified,Single carriageway,Other junction,Rural
+1385,50,Unclassified,Single carriageway,Other junction,Urban
+1386,50,Unclassified,Single carriageway,Private drive,Rural
+1387,50,Unclassified,Single carriageway,Private drive,Urban
+1388,50,Unclassified,Single carriageway,Roundabout,Rural
+1389,50,Unclassified,Single carriageway,Roundabout,Urban
+1390,50,Unclassified,Single carriageway,Slip road,Rural
+1391,50,Unclassified,Single carriageway,Slip road,Urban
+1392,50,Unclassified,Single carriageway,T or staggered,Rural
+1393,50,Unclassified,Single carriageway,T or staggered,Urban
+1394,50,Unclassified,Single carriageway,Unknown,Rural
+1395,50,Unclassified,Single carriageway,Unknown,Urban
+1396,50,Unclassified,Slip road,Crossroads,Urban
+1397,50,Unclassified,Slip road,Not at a junction,Rural
+1398,50,Unclassified,Slip road,Not at a junction,Urban
+1399,50,Unclassified,Slip road,Other junction,Rural
+1400,50,Unclassified,Slip road,Slip road,Rural
+1401,50,Unclassified,Slip road,Slip road,Urban
+1402,50,Unclassified,Slip road,T or staggered,Rural
+1403,50,Unclassified,Slip road,T or staggered,Urban
+1404,50,Unclassified,Slip road,Unknown,Rural
+1405,50,Unclassified,Slip road,Unknown,Urban
+1406,50,Unclassified,Unknown,Crossroads,Urban
+1407,50,Unclassified,Unknown,Not at a junction,Rural
+1408,50,Unclassified,Unknown,Other junction,Rural
+1409,50,Unclassified,Unknown,Other junction,Urban
+1410,50,Unclassified,Unknown,Roundabout,Rural
+1411,50,Unclassified,Unknown,T or staggered,Rural
+1412,50,Unclassified,Unknown,T or staggered,Urban
+1413,50,Unclassified,Unknown,Unknown,Urban
+1414,60,A road,Dual carriageway,Crossroads,Rural
+1415,60,A road,Dual carriageway,Crossroads,Urban
+1416,60,A road,Dual carriageway,More than 4 arms,Rural
+1417,60,A road,Dual carriageway,More than 4 arms,Urban
+1418,60,A road,Dual carriageway,Not at a junction,Rural
+1419,60,A road,Dual carriageway,Not at a junction,Urban
+1420,60,A road,Dual carriageway,Other junction,Rural
+1421,60,A road,Dual carriageway,Other junction,Urban
+1422,60,A road,Dual carriageway,Private drive,Rural
+1423,60,A road,Dual carriageway,Roundabout,Rural
+1424,60,A road,Dual carriageway,Roundabout,Urban
+1425,60,A road,Dual carriageway,Slip road,Rural
+1426,60,A road,Dual carriageway,Slip road,Urban
+1427,60,A road,Dual carriageway,T or staggered,Rural
+1428,60,A road,Dual carriageway,T or staggered,Urban
+1429,60,A road,Dual carriageway,Unknown,Rural
+1430,60,A road,Dual carriageway,Unknown,Urban
+1431,60,A road,One way street,Not at a junction,Rural
+1432,60,A road,One way street,Not at a junction,Urban
+1433,60,A road,One way street,Other junction,Rural
+1434,60,A road,One way street,Roundabout,Rural
+1435,60,A road,One way street,T or staggered,Rural
+1436,60,A road,Roundabout,Crossroads,Rural
+1437,60,A road,Roundabout,More than 4 arms,Rural
+1438,60,A road,Roundabout,Not at a junction,Rural
+1439,60,A road,Roundabout,Not at a junction,Urban
+1440,60,A road,Roundabout,Other junction,Rural
+1441,60,A road,Roundabout,Other junction,Urban
+1442,60,A road,Roundabout,Roundabout,Rural
+1443,60,A road,Roundabout,Roundabout,Urban
+1444,60,A road,Roundabout,Slip road,Rural
+1445,60,A road,Roundabout,T or staggered,Rural
+1446,60,A road,Roundabout,T or staggered,Urban
+1447,60,A road,Roundabout,Unknown,Rural
+1448,60,A road,Roundabout,Unknown,Urban
+1449,60,A road,Single carriageway,Crossroads,Rural
+1450,60,A road,Single carriageway,Crossroads,Urban
+1451,60,A road,Single carriageway,More than 4 arms,Rural
+1452,60,A road,Single carriageway,More than 4 arms,Urban
+1453,60,A road,Single carriageway,Not at a junction,Rural
+1454,60,A road,Single carriageway,Not at a junction,Urban
+1455,60,A road,Single carriageway,Other junction,Rural
+1456,60,A road,Single carriageway,Other junction,Urban
+1457,60,A road,Single carriageway,Private drive,Rural
+1458,60,A road,Single carriageway,Private drive,Urban
+1459,60,A road,Single carriageway,Roundabout,Rural
+1460,60,A road,Single carriageway,Roundabout,Urban
+1461,60,A road,Single carriageway,Slip road,Rural
+1462,60,A road,Single carriageway,Slip road,Urban
+1463,60,A road,Single carriageway,T or staggered,Rural
+1464,60,A road,Single carriageway,T or staggered,Urban
+1465,60,A road,Single carriageway,Unknown,Rural
+1466,60,A road,Single carriageway,Unknown,Urban
+1467,60,A road,Slip road,Crossroads,Rural
+1468,60,A road,Slip road,Crossroads,Urban
+1469,60,A road,Slip road,More than 4 arms,Rural
+1470,60,A road,Slip road,Not at a junction,Rural
+1471,60,A road,Slip road,Not at a junction,Urban
+1472,60,A road,Slip road,Other junction,Rural
+1473,60,A road,Slip road,Other junction,Urban
+1474,60,A road,Slip road,Roundabout,Rural
+1475,60,A road,Slip road,Roundabout,Urban
+1476,60,A road,Slip road,Slip road,Rural
+1477,60,A road,Slip road,Slip road,Urban
+1478,60,A road,Slip road,T or staggered,Rural
+1479,60,A road,Slip road,T or staggered,Urban
+1480,60,A road,Slip road,Unknown,Rural
+1481,60,A road,Slip road,Unknown,Urban
+1482,60,A road,Unknown,Crossroads,Rural
+1483,60,A road,Unknown,More than 4 arms,Rural
+1484,60,A road,Unknown,Not at a junction,Rural
+1485,60,A road,Unknown,Not at a junction,Urban
+1486,60,A road,Unknown,Other junction,Rural
+1487,60,A road,Unknown,Private drive,Rural
+1488,60,A road,Unknown,Roundabout,Rural
+1489,60,A road,Unknown,Roundabout,Urban
+1490,60,A road,Unknown,T or staggered,Rural
+1491,60,A road,Unknown,T or staggered,Urban
+1492,60,A road,Unknown,Unknown,Rural
+1493,60,A road,Unknown,Unknown,Urban
+1494,60,B road,Dual carriageway,Crossroads,Rural
+1495,60,B road,Dual carriageway,Crossroads,Urban
+1496,60,B road,Dual carriageway,Not at a junction,Rural
+1497,60,B road,Dual carriageway,Not at a junction,Urban
+1498,60,B road,Dual carriageway,Other junction,Rural
+1499,60,B road,Dual carriageway,Other junction,Urban
+1500,60,B road,Dual carriageway,Roundabout,Rural
+1501,60,B road,Dual carriageway,Roundabout,Urban
+1502,60,B road,Dual carriageway,Slip road,Rural
+1503,60,B road,Dual carriageway,Slip road,Urban
+1504,60,B road,Dual carriageway,T or staggered,Rural
+1505,60,B road,Dual carriageway,T or staggered,Urban
+1506,60,B road,Dual carriageway,Unknown,Rural
+1507,60,B road,Dual carriageway,Unknown,Urban
+1508,60,B road,One way street,Crossroads,Rural
+1509,60,B road,One way street,Not at a junction,Rural
+1510,60,B road,One way street,T or staggered,Rural
+1511,60,B road,Roundabout,Not at a junction,Rural
+1512,60,B road,Roundabout,Other junction,Rural
+1513,60,B road,Roundabout,Roundabout,Rural
+1514,60,B road,Roundabout,Roundabout,Urban
+1515,60,B road,Roundabout,Unknown,Rural
+1516,60,B road,Roundabout,Unknown,Urban
+1517,60,B road,Single carriageway,Crossroads,Rural
+1518,60,B road,Single carriageway,Crossroads,Urban
+1519,60,B road,Single carriageway,More than 4 arms,Rural
+1520,60,B road,Single carriageway,More than 4 arms,Urban
+1521,60,B road,Single carriageway,Not at a junction,Rural
+1522,60,B road,Single carriageway,Not at a junction,Urban
+1523,60,B road,Single carriageway,Other junction,Rural
+1524,60,B road,Single carriageway,Other junction,Urban
+1525,60,B road,Single carriageway,Private drive,Rural
+1526,60,B road,Single carriageway,Private drive,Urban
+1527,60,B road,Single carriageway,Roundabout,Rural
+1528,60,B road,Single carriageway,Roundabout,Urban
+1529,60,B road,Single carriageway,Slip road,Rural
+1530,60,B road,Single carriageway,Slip road,Urban
+1531,60,B road,Single carriageway,T or staggered,Rural
+1532,60,B road,Single carriageway,T or staggered,Urban
+1533,60,B road,Single carriageway,Unknown,Rural
+1534,60,B road,Slip road,Crossroads,Urban
+1535,60,B road,Slip road,Not at a junction,Rural
+1536,60,B road,Slip road,Other junction,Rural
+1537,60,B road,Slip road,Roundabout,Urban
+1538,60,B road,Slip road,Slip road,Rural
+1539,60,B road,Slip road,T or staggered,Rural
+1540,60,B road,Slip road,Unknown,Rural
+1541,60,B road,Unknown,Crossroads,Rural
+1542,60,B road,Unknown,Not at a junction,Rural
+1543,60,B road,Unknown,Other junction,Rural
+1544,60,B road,Unknown,T or staggered,Rural
+1545,60,C road,Dual carriageway,Not at a junction,Rural
+1546,60,C road,Dual carriageway,Other junction,Urban
+1547,60,C road,Dual carriageway,Roundabout,Urban
+1548,60,C road,Dual carriageway,Slip road,Rural
+1549,60,C road,Dual carriageway,T or staggered,Rural
+1550,60,C road,One way street,Crossroads,Urban
+1551,60,C road,One way street,Not at a junction,Rural
+1552,60,C road,Roundabout,Not at a junction,Rural
+1553,60,C road,Roundabout,Other junction,Urban
+1554,60,C road,Roundabout,Roundabout,Rural
+1555,60,C road,Roundabout,Unknown,Rural
+1556,60,C road,Roundabout,Unknown,Urban
+1557,60,C road,Single carriageway,Crossroads,Rural
+1558,60,C road,Single carriageway,Crossroads,Urban
+1559,60,C road,Single carriageway,More than 4 arms,Rural
+1560,60,C road,Single carriageway,Not at a junction,Rural
+1561,60,C road,Single carriageway,Not at a junction,Urban
+1562,60,C road,Single carriageway,Other junction,Rural
+1563,60,C road,Single carriageway,Other junction,Urban
+1564,60,C road,Single carriageway,Private drive,Rural
+1565,60,C road,Single carriageway,Private drive,Urban
+1566,60,C road,Single carriageway,Roundabout,Rural
+1567,60,C road,Single carriageway,Roundabout,Urban
+1568,60,C road,Single carriageway,Slip road,Rural
+1569,60,C road,Single carriageway,T or staggered,Rural
+1570,60,C road,Single carriageway,T or staggered,Urban
+1571,60,C road,Single carriageway,Unknown,Rural
+1572,60,C road,Slip road,Not at a junction,Rural
+1573,60,C road,Slip road,T or staggered,Rural
+1574,60,C road,Unknown,Not at a junction,Rural
+1575,60,C road,Unknown,T or staggered,Rural
+1576,60,Motorway,Dual carriageway,Not at a junction,Rural
+1577,60,Motorway,Dual carriageway,Not at a junction,Urban
+1578,60,Motorway,Dual carriageway,Other junction,Rural
+1579,60,Motorway,Dual carriageway,Other junction,Urban
+1580,60,Motorway,Dual carriageway,Roundabout,Rural
+1581,60,Motorway,Dual carriageway,Slip road,Rural
+1582,60,Motorway,Dual carriageway,Slip road,Urban
+1583,60,Motorway,Dual carriageway,T or staggered,Rural
+1584,60,Motorway,Dual carriageway,Unknown,Rural
+1585,60,Motorway,Dual carriageway,Unknown,Urban
+1586,60,Motorway,One way street,Not at a junction,Rural
+1587,60,Motorway,Roundabout,Not at a junction,Rural
+1588,60,Motorway,Roundabout,Other junction,Rural
+1589,60,Motorway,Roundabout,Roundabout,Rural
+1590,60,Motorway,Roundabout,Roundabout,Urban
+1591,60,Motorway,Roundabout,Unknown,Rural
+1592,60,Motorway,Single carriageway,Crossroads,Rural
+1593,60,Motorway,Single carriageway,Not at a junction,Rural
+1594,60,Motorway,Single carriageway,Not at a junction,Urban
+1595,60,Motorway,Single carriageway,Roundabout,Rural
+1596,60,Motorway,Single carriageway,Slip road,Rural
+1597,60,Motorway,Single carriageway,T or staggered,Rural
+1598,60,Motorway,Single carriageway,Unknown,Rural
+1599,60,Motorway,Slip road,Crossroads,Rural
+1600,60,Motorway,Slip road,More than 4 arms,Rural
+1601,60,Motorway,Slip road,Not at a junction,Rural
+1602,60,Motorway,Slip road,Not at a junction,Urban
+1603,60,Motorway,Slip road,Other junction,Rural
+1604,60,Motorway,Slip road,Roundabout,Rural
+1605,60,Motorway,Slip road,Roundabout,Urban
+1606,60,Motorway,Slip road,Slip road,Rural
+1607,60,Motorway,Slip road,Slip road,Urban
+1608,60,Motorway,Slip road,T or staggered,Rural
+1609,60,Motorway,Slip road,Unknown,Rural
+1610,60,Motorway,Slip road,Unknown,Urban
+1611,60,Motorway,Unknown,Not at a junction,Urban
+1612,60,Unclassified,Dual carriageway,Crossroads,Rural
+1613,60,Unclassified,Dual carriageway,More than 4 arms,Rural
+1614,60,Unclassified,Dual carriageway,More than 4 arms,Urban
+1615,60,Unclassified,Dual carriageway,Not at a junction,Rural
+1616,60,Unclassified,Dual carriageway,Not at a junction,Urban
+1617,60,Unclassified,Dual carriageway,Other junction,Rural
+1618,60,Unclassified,Dual carriageway,Private drive,Rural
+1619,60,Unclassified,Dual carriageway,Roundabout,Rural
+1620,60,Unclassified,Dual carriageway,Roundabout,Urban
+1621,60,Unclassified,Dual carriageway,Slip road,Rural
+1622,60,Unclassified,Dual carriageway,Slip road,Urban
+1623,60,Unclassified,Dual carriageway,T or staggered,Rural
+1624,60,Unclassified,Dual carriageway,T or staggered,Urban
+1625,60,Unclassified,Dual carriageway,Unknown,Rural
+1626,60,Unclassified,One way street,Not at a junction,Rural
+1627,60,Unclassified,One way street,Not at a junction,Urban
+1628,60,Unclassified,One way street,Other junction,Rural
+1629,60,Unclassified,One way street,T or staggered,Rural
+1630,60,Unclassified,One way street,T or staggered,Urban
+1631,60,Unclassified,Roundabout,Not at a junction,Rural
+1632,60,Unclassified,Roundabout,Not at a junction,Urban
+1633,60,Unclassified,Roundabout,Other junction,Rural
+1634,60,Unclassified,Roundabout,Other junction,Urban
+1635,60,Unclassified,Roundabout,Roundabout,Rural
+1636,60,Unclassified,Roundabout,Roundabout,Urban
+1637,60,Unclassified,Roundabout,Slip road,Urban
+1638,60,Unclassified,Roundabout,T or staggered,Rural
+1639,60,Unclassified,Roundabout,Unknown,Rural
+1640,60,Unclassified,Roundabout,Unknown,Urban
+1641,60,Unclassified,Single carriageway,Crossroads,Rural
+1642,60,Unclassified,Single carriageway,Crossroads,Urban
+1643,60,Unclassified,Single carriageway,More than 4 arms,Rural
+1644,60,Unclassified,Single carriageway,More than 4 arms,Urban
+1645,60,Unclassified,Single carriageway,Not at a junction,Rural
+1646,60,Unclassified,Single carriageway,Not at a junction,Urban
+1647,60,Unclassified,Single carriageway,Other junction,Rural
+1648,60,Unclassified,Single carriageway,Other junction,Urban
+1649,60,Unclassified,Single carriageway,Private drive,Rural
+1650,60,Unclassified,Single carriageway,Private drive,Urban
+1651,60,Unclassified,Single carriageway,Roundabout,Rural
+1652,60,Unclassified,Single carriageway,Roundabout,Urban
+1653,60,Unclassified,Single carriageway,Slip road,Rural
+1654,60,Unclassified,Single carriageway,Slip road,Urban
+1655,60,Unclassified,Single carriageway,T or staggered,Rural
+1656,60,Unclassified,Single carriageway,T or staggered,Urban
+1657,60,Unclassified,Single carriageway,Unknown,Rural
+1658,60,Unclassified,Single carriageway,Unknown,Urban
+1659,60,Unclassified,Slip road,Crossroads,Rural
+1660,60,Unclassified,Slip road,Not at a junction,Rural
+1661,60,Unclassified,Slip road,Not at a junction,Urban
+1662,60,Unclassified,Slip road,Other junction,Rural
+1663,60,Unclassified,Slip road,Slip road,Rural
+1664,60,Unclassified,Slip road,Slip road,Urban
+1665,60,Unclassified,Slip road,T or staggered,Rural
+1666,60,Unclassified,Slip road,Unknown,Rural
+1667,60,Unclassified,Slip road,Unknown,Urban
+1668,60,Unclassified,Unknown,Crossroads,Rural
+1669,60,Unclassified,Unknown,More than 4 arms,Rural
+1670,60,Unclassified,Unknown,Not at a junction,Rural
+1671,60,Unclassified,Unknown,Not at a junction,Urban
+1672,60,Unclassified,Unknown,Other junction,Rural
+1673,60,Unclassified,Unknown,Other junction,Urban
+1674,60,Unclassified,Unknown,Private drive,Rural
+1675,60,Unclassified,Unknown,Roundabout,Rural
+1676,60,Unclassified,Unknown,T or staggered,Rural
+1677,60,Unclassified,Unknown,T or staggered,Urban
+1678,60,Unclassified,Unknown,Unknown,Urban
+1679,60,Unknown,Unknown,Not at a junction,Rural
+1680,70,A road,Dual carriageway,Crossroads,Rural
+1681,70,A road,Dual carriageway,Crossroads,Urban
+1682,70,A road,Dual carriageway,More than 4 arms,Rural
+1683,70,A road,Dual carriageway,More than 4 arms,Urban
+1684,70,A road,Dual carriageway,Not at a junction,Rural
+1685,70,A road,Dual carriageway,Not at a junction,Urban
+1686,70,A road,Dual carriageway,Other junction,Rural
+1687,70,A road,Dual carriageway,Other junction,Urban
+1688,70,A road,Dual carriageway,Private drive,Rural
+1689,70,A road,Dual carriageway,Private drive,Urban
+1690,70,A road,Dual carriageway,Roundabout,Rural
+1691,70,A road,Dual carriageway,Roundabout,Urban
+1692,70,A road,Dual carriageway,Slip road,Rural
+1693,70,A road,Dual carriageway,Slip road,Urban
+1694,70,A road,Dual carriageway,T or staggered,Rural
+1695,70,A road,Dual carriageway,T or staggered,Urban
+1696,70,A road,Dual carriageway,Unknown,Rural
+1697,70,A road,Dual carriageway,Unknown,Urban
+1698,70,A road,Roundabout,Not at a junction,Rural
+1699,70,A road,Roundabout,Not at a junction,Urban
+1700,70,A road,Roundabout,Other junction,Rural
+1701,70,A road,Roundabout,Other junction,Urban
+1702,70,A road,Roundabout,Roundabout,Rural
+1703,70,A road,Roundabout,Roundabout,Urban
+1704,70,A road,Roundabout,Slip road,Rural
+1705,70,A road,Roundabout,Slip road,Urban
+1706,70,A road,Roundabout,T or staggered,Rural
+1707,70,A road,Roundabout,Unknown,Rural
+1708,70,A road,Roundabout,Unknown,Urban
+1709,70,A road,Single carriageway,Not at a junction,Rural
+1710,70,A road,Single carriageway,Roundabout,Rural
+1711,70,A road,Single carriageway,Slip road,Rural
+1712,70,A road,Slip road,Crossroads,Rural
+1713,70,A road,Slip road,Not at a junction,Rural
+1714,70,A road,Slip road,Not at a junction,Urban
+1715,70,A road,Slip road,Other junction,Rural
+1716,70,A road,Slip road,Other junction,Urban
+1717,70,A road,Slip road,Roundabout,Rural
+1718,70,A road,Slip road,Roundabout,Urban
+1719,70,A road,Slip road,Slip road,Rural
+1720,70,A road,Slip road,Slip road,Urban
+1721,70,A road,Slip road,T or staggered,Rural
+1722,70,A road,Slip road,T or staggered,Urban
+1723,70,A road,Slip road,Unknown,Rural
+1724,70,A road,Slip road,Unknown,Urban
+1725,70,A road,Unknown,Not at a junction,Rural
+1726,70,A road,Unknown,Not at a junction,Urban
+1727,70,A road,Unknown,Other junction,Rural
+1728,70,A road,Unknown,Roundabout,Rural
+1729,70,A road,Unknown,Slip road,Rural
+1730,70,A road,Unknown,Unknown,Urban
+1731,70,B road,Dual carriageway,Crossroads,Rural
+1732,70,B road,Dual carriageway,More than 4 arms,Rural
+1733,70,B road,Dual carriageway,Not at a junction,Rural
+1734,70,B road,Dual carriageway,Not at a junction,Urban
+1735,70,B road,Dual carriageway,Other junction,Rural
+1736,70,B road,Dual carriageway,Other junction,Urban
+1737,70,B road,Dual carriageway,Roundabout,Rural
+1738,70,B road,Dual carriageway,Roundabout,Urban
+1739,70,B road,Dual carriageway,Slip road,Urban
+1740,70,B road,Dual carriageway,T or staggered,Rural
+1741,70,B road,Dual carriageway,T or staggered,Urban
+1742,70,B road,Dual carriageway,Unknown,Urban
+1743,70,B road,Roundabout,Not at a junction,Urban
+1744,70,B road,Roundabout,Other junction,Rural
+1745,70,B road,Roundabout,Roundabout,Rural
+1746,70,B road,Roundabout,Roundabout,Urban
+1747,70,B road,Roundabout,Unknown,Rural
+1748,70,B road,Single carriageway,Not at a junction,Urban
+1749,70,B road,Slip road,Not at a junction,Rural
+1750,70,B road,Slip road,Not at a junction,Urban
+1751,70,B road,Slip road,Other junction,Rural
+1752,70,B road,Slip road,Roundabout,Rural
+1753,70,B road,Slip road,Slip road,Rural
+1754,70,B road,Slip road,Slip road,Urban
+1755,70,B road,Slip road,T or staggered,Rural
+1756,70,B road,Unknown,Crossroads,Rural
+1757,70,C road,Dual carriageway,Not at a junction,Rural
+1758,70,C road,Dual carriageway,Not at a junction,Urban
+1759,70,C road,Dual carriageway,Roundabout,Rural
+1760,70,C road,Dual carriageway,Roundabout,Urban
+1761,70,C road,Dual carriageway,Slip road,Rural
+1762,70,C road,Dual carriageway,T or staggered,Rural
+1763,70,C road,Dual carriageway,T or staggered,Urban
+1764,70,C road,Roundabout,Roundabout,Rural
+1765,70,Motorway,Dual carriageway,Crossroads,Urban
+1766,70,Motorway,Dual carriageway,More than 4 arms,Rural
+1767,70,Motorway,Dual carriageway,Not at a junction,Rural
+1768,70,Motorway,Dual carriageway,Not at a junction,Urban
+1769,70,Motorway,Dual carriageway,Other junction,Rural
+1770,70,Motorway,Dual carriageway,Other junction,Urban
+1771,70,Motorway,Dual carriageway,Private drive,Rural
+1772,70,Motorway,Dual carriageway,Roundabout,Rural
+1773,70,Motorway,Dual carriageway,Roundabout,Urban
+1774,70,Motorway,Dual carriageway,Slip road,Rural
+1775,70,Motorway,Dual carriageway,Slip road,Urban
+1776,70,Motorway,Dual carriageway,T or staggered,Rural
+1777,70,Motorway,Dual carriageway,Unknown,Rural
+1778,70,Motorway,Dual carriageway,Unknown,Urban
+1779,70,Motorway,Roundabout,More than 4 arms,Rural
+1780,70,Motorway,Roundabout,Not at a junction,Rural
+1781,70,Motorway,Roundabout,Not at a junction,Urban
+1782,70,Motorway,Roundabout,Other junction,Rural
+1783,70,Motorway,Roundabout,Roundabout,Rural
+1784,70,Motorway,Roundabout,Roundabout,Urban
+1785,70,Motorway,Roundabout,Slip road,Rural
+1786,70,Motorway,Roundabout,Unknown,Rural
+1787,70,Motorway,Roundabout,Unknown,Urban
+1788,70,Motorway,Single carriageway,Not at a junction,Rural
+1789,70,Motorway,Slip road,More than 4 arms,Rural
+1790,70,Motorway,Slip road,Not at a junction,Rural
+1791,70,Motorway,Slip road,Not at a junction,Urban
+1792,70,Motorway,Slip road,Other junction,Rural
+1793,70,Motorway,Slip road,Other junction,Urban
+1794,70,Motorway,Slip road,Roundabout,Rural
+1795,70,Motorway,Slip road,Roundabout,Urban
+1796,70,Motorway,Slip road,Slip road,Rural
+1797,70,Motorway,Slip road,Slip road,Urban
+1798,70,Motorway,Slip road,T or staggered,Rural
+1799,70,Motorway,Slip road,T or staggered,Urban
+1800,70,Motorway,Slip road,Unknown,Rural
+1801,70,Motorway,Slip road,Unknown,Urban
+1802,70,Motorway,Unknown,Not at a junction,Rural
+1803,70,Motorway,Unknown,Not at a junction,Urban
+1804,70,Motorway,Unknown,Other junction,Rural
+1805,70,Motorway,Unknown,Other junction,Urban
+1806,70,Motorway,Unknown,Slip road,Rural
+1807,70,Motorway,Unknown,Unknown,Rural
+1808,70,Unclassified,Dual carriageway,Crossroads,Rural
+1809,70,Unclassified,Dual carriageway,More than 4 arms,Rural
+1810,70,Unclassified,Dual carriageway,More than 4 arms,Urban
+1811,70,Unclassified,Dual carriageway,Not at a junction,Rural
+1812,70,Unclassified,Dual carriageway,Not at a junction,Urban
+1813,70,Unclassified,Dual carriageway,Other junction,Rural
+1814,70,Unclassified,Dual carriageway,Other junction,Urban
+1815,70,Unclassified,Dual carriageway,Roundabout,Rural
+1816,70,Unclassified,Dual carriageway,Roundabout,Urban
+1817,70,Unclassified,Dual carriageway,Slip road,Rural
+1818,70,Unclassified,Dual carriageway,Slip road,Urban
+1819,70,Unclassified,Dual carriageway,T or staggered,Rural
+1820,70,Unclassified,Dual carriageway,T or staggered,Urban
+1821,70,Unclassified,Dual carriageway,Unknown,Rural
+1822,70,Unclassified,Dual carriageway,Unknown,Urban
+1823,70,Unclassified,Roundabout,Not at a junction,Rural
+1824,70,Unclassified,Roundabout,Not at a junction,Urban
+1825,70,Unclassified,Roundabout,Other junction,Urban
+1826,70,Unclassified,Roundabout,Roundabout,Rural
+1827,70,Unclassified,Roundabout,Roundabout,Urban
+1828,70,Unclassified,Roundabout,Unknown,Rural
+1829,70,Unclassified,Roundabout,Unknown,Urban
+1830,70,Unclassified,Slip road,Crossroads,Rural
+1831,70,Unclassified,Slip road,Not at a junction,Rural
+1832,70,Unclassified,Slip road,Not at a junction,Urban
+1833,70,Unclassified,Slip road,Other junction,Rural
+1834,70,Unclassified,Slip road,Roundabout,Rural
+1835,70,Unclassified,Slip road,Slip road,Rural
+1836,70,Unclassified,Slip road,Slip road,Urban
+1837,70,Unclassified,Slip road,Unknown,Rural
+1838,70,Unclassified,Slip road,Unknown,Urban
+1839,70,Unclassified,Unknown,Crossroads,Rural
+1840,70,Unclassified,Unknown,Not at a junction,Rural
+1841,70,Unclassified,Unknown,Not at a junction,Urban

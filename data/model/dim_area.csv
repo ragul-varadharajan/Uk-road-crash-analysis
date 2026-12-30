@@ -1,0 +1,208 @@
+area_code,area,nation,region,latitude,longitude
+E06000001,Hartlepool,England,North East,54.682,-1.2267
+E06000002,Middlesbrough,England,North East,54.5609,-1.233
+E06000003,Redcar and Cleveland,England,North East,54.569,-1.0765
+E06000004,Stockton-on-Tees,England,North East,54.5696,-1.3146
+E06000005,Darlington,England,North East,54.53,-1.5515
+E06000006,Halton,England,North West,53.3479,-2.7215
+E06000007,Warrington,England,North West,53.3977,-2.5811
+E06000008,Blackburn with Darwen,England,North West,53.7427,-2.4793
+E06000009,Blackpool,England,North West,53.814,-3.0391
+E06000010,"Kingston upon Hull, City of",England,Yorkshire and Humber,53.7574,-0.3492
+E06000011,East Riding of Yorkshire,England,Yorkshire and Humber,53.804,-0.4468
+E06000012,North East Lincolnshire,England,Yorkshire and Humber,53.5612,-0.0847
+E06000013,North Lincolnshire,England,Yorkshire and Humber,53.5801,-0.6458
+E06000014,York,England,Yorkshire and Humber,53.959,-1.0821
+E06000015,Derby,England,East Midlands,52.9144,-1.4766
+E06000016,Leicester,England,East Midlands,52.6358,-1.1307
+E06000017,Rutland,England,East Midlands,52.6667,-0.6565
+E06000018,Nottingham,England,East Midlands,52.9617,-1.1697
+E06000019,"Herefordshire, County of",England,West Midlands,52.0652,-2.7146
+E06000020,Telford and Wrekin,England,West Midlands,52.6951,-2.4611
+E06000021,Stoke-on-Trent,England,West Midlands,53.0166,-2.1739
+E06000022,Bath and North East Somerset,England,South West,51.3791,-2.4032
+E06000023,"Bristol, City of",England,South West,51.4604,-2.5867
+E06000024,North Somerset,England,South West,51.3678,-2.8521
+E06000025,South Gloucestershire,England,South West,51.514,-2.5078
+E06000026,Plymouth,England,South West,50.3874,-4.1365
+E06000027,Torbay,England,South West,50.4616,-3.5497
+E06000030,Swindon,England,South West,51.566,-1.7757
+E06000031,Peterborough,England,East of England,52.5829,-0.2498
+E06000032,Luton,England,East of England,51.891,-0.4295
+E06000033,Southend-on-Sea,England,East of England,51.5456,0.7022
+E06000034,Thurrock,England,East of England,51.492,0.3188
+E06000035,Medway,England,South East,51.3803,0.5318
+E06000036,Bracknell Forest,England,South East,51.4086,-0.7549
+E06000037,West Berkshire,England,South East,51.4218,-1.2817
+E06000038,Reading,England,South East,51.453,-0.974
+E06000039,Slough,England,South East,51.5114,-0.5996
+E06000040,Windsor and Maidenhead,England,South East,51.4875,-0.6883
+E06000041,Wokingham,England,South East,51.4258,-0.8847
+E06000042,Milton Keynes,England,South East,52.0366,-0.7432
+E06000043,Brighton and Hove,England,South East,50.8321,-0.1422
+E06000044,Portsmouth,England,South East,50.8098,-1.0764
+E06000045,Southampton,England,South East,50.917,-1.3997
+E06000046,Isle of Wight,England,South East,50.6961,-1.2596
+E06000047,Durham,England,North East,54.7663,-1.5905
+E06000049,East Cheshire,England,North West,53.1676,-2.3694
+E06000050,West Cheshire,England,North West,53.2287,-2.845
+E06000051,Shropshire,England,West Midlands,52.704,-2.7279
+E06000052,Cornwall excluding Isles of Scilly,England,South West,50.3449,-4.9672
+E06000053,Isles of Scilly,England,South West,49.9145,-6.3021
+E06000054,Wiltshire,England,South West,51.3258,-2.0071
+E06000055,Bedford,England,East of England,52.135,-0.4716
+E06000056,Central Bedfordshire,England,East of England,51.9582,-0.5004
+E06000057,Northumberland,England,North East,55.1329,-1.6672
+E06000058,"Bournemouth, Christchurch and Poole",England,South West,50.736,-1.8891
+E06000059,Dorset,England,South West,50.7604,-2.2894
+E06000060,Buckinghamshire,England,South East,51.6514,-0.7524
+E06000061,North Northamptonshire,England,East Midlands,52.3889,-0.6985
+E06000062,West Northamptonshire,England,East Midlands,52.2424,-0.9033
+E06000063,Cumberland,England,North West,54.7635,-3.1674
+E06000064,Westmorland and Furness,England,North West,54.315,-2.8529
+E06000065,North Yorkshire,England,Yorkshire and Humber,54.1319,-1.3383
+E06000066,Somerset,England,South West,51.1085,-2.8915
+E08000001,Bolton,England,North West,53.5737,-2.4346
+E08000002,Bury,England,North West,53.5745,-2.2935
+E08000003,Manchester,England,North West,53.4654,-2.2315
+E08000004,Oldham,England,North West,53.5404,-2.1192
+E08000005,Rochdale,England,North West,53.6039,-2.1675
+E08000006,Salford,England,North West,53.4927,-2.3338
+E08000007,Stockport,England,North West,53.4013,-2.1594
+E08000008,Tameside,England,North West,53.4774,-2.0924
+E08000009,Trafford,England,North West,53.4437,-2.3267
+E08000010,Wigan,England,North West,53.5227,-2.5978
+E08000011,Knowsley,England,North West,53.4231,-2.845
+E08000012,Liverpool,England,North West,53.4089,-2.9443
+E08000013,St. Helens,England,North West,53.4534,-2.7249
+E08000014,Sefton,England,North West,53.4983,-2.9915
+E08000015,Wirral,England,North West,53.385,-3.0444
+E08000016,Barnsley,England,Yorkshire and Humber,53.5447,-1.4636
+E08000017,Doncaster,England,Yorkshire and Humber,53.5264,-1.1296
+E08000018,Rotherham,England,Yorkshire and Humber,53.4252,-1.3283
+E08000019,Sheffield,England,Yorkshire and Humber,53.3827,-1.4669
+E08000021,Newcastle upon Tyne,England,North East,54.9811,-1.622
+E08000022,North Tyneside,England,North East,55.0194,-1.505
+E08000023,South Tyneside,England,North East,54.9726,-1.4394
+E08000024,Sunderland,England,North East,54.8993,-1.4298
+E08000025,Birmingham,England,West Midlands,52.4779,-1.8815
+E08000026,Coventry,England,West Midlands,52.4135,-1.5011
+E08000027,Dudley,England,West Midlands,52.4901,-2.1032
+E08000028,Sandwell,England,West Midlands,52.5086,-2.0048
+E08000029,Solihull,England,West Midlands,52.4288,-1.7683
+E08000030,Walsall,England,West Midlands,52.5886,-1.9925
+E08000031,Wolverhampton,England,West Midlands,52.5847,-2.1157
+E08000032,Bradford,England,Yorkshire and Humber,53.8007,-1.7709
+E08000033,Calderdale,England,Yorkshire and Humber,53.7163,-1.8715
+E08000034,Kirklees,England,Yorkshire and Humber,53.668,-1.7279
+E08000035,Leeds,England,Yorkshire and Humber,53.8034,-1.5457
+E08000036,Wakefield,England,Yorkshire and Humber,53.6812,-1.4196
+E08000037,Gateshead,England,North East,54.9491,-1.6046
+E09000001,City of London,England,London,51.5138,-0.0891
+E09000002,Barking and Dagenham,England,London,51.5415,0.1292
+E09000003,Barnet,England,London,51.6021,-0.2064
+E09000004,Bexley,England,London,51.4596,0.1381
+E09000005,Brent,England,London,51.5521,-0.2564
+E09000006,Bromley,England,London,51.3992,0.0225
+E09000007,Camden,England,London,51.5405,-0.1416
+E09000008,Croydon,England,London,51.3823,-0.1009
+E09000009,Ealing,England,London,51.517,-0.3242
+E09000010,Enfield,England,London,51.6372,-0.0652
+E09000011,Greenwich,England,London,51.4811,0.0455
+E09000012,Hackney,England,London,51.549,-0.0723
+E09000013,Hammersmith and Fulham,England,London,51.4926,-0.2204
+E09000014,Haringey,England,London,51.5893,-0.0989
+E09000015,Harrow,England,London,51.5921,-0.3362
+E09000016,Havering,England,London,51.5748,0.2045
+E09000017,Hillingdon,England,London,51.5228,-0.4358
+E09000018,Hounslow,England,London,51.4765,-0.3719
+E09000019,Islington,England,London,51.5466,-0.1083
+E09000020,Kensington and Chelsea,England,London,51.497,-0.1904
+E09000021,Kingston upon Thames,England,London,51.399,-0.289
+E09000022,Lambeth,England,London,51.4621,-0.1204
+E09000023,Lewisham,England,London,51.4518,-0.0257
+E09000024,Merton,England,London,51.4097,-0.1871
+E09000025,Newham,England,London,51.5333,0.0347
+E09000026,Redbridge,England,London,51.5754,0.0709
+E09000027,Richmond upon Thames,England,London,51.4515,-0.3108
+E09000028,Southwark,England,London,51.4862,-0.0796
+E09000029,Sutton,England,London,51.3673,-0.1826
+E09000030,Tower Hamlets,England,London,51.5174,-0.042
+E09000031,Waltham Forest,England,London,51.5827,-0.0143
+E09000032,Wandsworth,England,London,51.4551,-0.1683
+E09000033,Westminster,England,London,51.5137,-0.1524
+E10000003,Cambridgeshire,England,East of England,52.2551,0.1117
+E10000007,Derbyshire,England,East Midlands,53.139,-1.4352
+E10000008,Devon,England,South West,50.7245,-3.6139
+E10000011,East Sussex,England,South East,50.8656,0.2818
+E10000012,Essex,England,East of England,51.7483,0.5179
+E10000013,Gloucestershire,England,South West,51.8546,-2.1955
+E10000014,Hampshire,England,South East,50.9727,-1.1872
+E10000015,Hertfordshire,England,East of England,51.7522,-0.2725
+E10000016,Kent,England,South East,51.2927,0.647
+E10000017,Lancashire,England,North West,53.7725,-2.6899
+E10000018,Leicestershire,England,East Midlands,52.6701,-1.2004
+E10000019,Lincolnshire,England,East Midlands,53.1122,-0.3393
+E10000020,Norfolk,England,East of England,52.6371,1.2324
+E10000024,Nottinghamshire,England,East Midlands,53.0831,-1.1314
+E10000025,Oxfordshire,England,South East,51.7527,-1.2608
+E10000028,Staffordshire,England,West Midlands,52.7912,-2.0293
+E10000029,Suffolk,England,East of England,52.1507,1.1342
+E10000030,Surrey,England,South East,51.3105,-0.4574
+E10000031,Warwickshire,England,West Midlands,52.3687,-1.5333
+E10000032,West Sussex,England,South East,50.8966,-0.3715
+E10000034,Worcestershire,England,West Midlands,52.2892,-2.1571
+S12000005,Clackmannanshire,Scotland,Scotland,56.1334,-3.7847
+S12000006,Dumfries & Galloway,Scotland,Scotland,55.0436,-3.6304
+S12000008,East Ayrshire,Scotland,Scotland,55.6001,-4.459
+S12000010,East Lothian,Scotland,Scotland,55.9528,-2.9416
+S12000011,East Renfrewshire,Scotland,Scotland,55.7861,-4.3255
+S12000013,Comhairle nan Eilean Siar,Scotland,Scotland,58.1809,-6.5276
+S12000014,Falkirk,Scotland,Scotland,56.006,-3.7858
+S12000017,Highland,Scotland,Scotland,57.4734,-4.3428
+S12000018,Inverclyde,Scotland,Scotland,55.9423,-4.7642
+S12000019,Midlothian,Scotland,Scotland,55.8744,-3.0915
+S12000020,Moray,Scotland,Scotland,57.6348,-3.2791
+S12000021,North Ayrshire,Scotland,Scotland,55.647,-4.7003
+S12000023,Orkney Islands,Scotland,Scotland,58.9858,-3.0176
+S12000026,Scottish Borders,Scotland,Scotland,55.6172,-2.7434
+S12000027,Shetland Islands,Scotland,Scotland,60.1641,-1.2324
+S12000028,South Ayrshire,Scotland,Scotland,55.4608,-4.6203
+S12000029,South Lanarkshire,Scotland,Scotland,55.7604,-4.0545
+S12000030,Stirling,Scotland,Scotland,56.1241,-3.9692
+S12000033,Aberdeen City,Scotland,Scotland,57.1546,-2.1232
+S12000034,Aberdeenshire,Scotland,Scotland,57.3098,-2.3402
+S12000035,Argyll & Bute,Scotland,Scotland,56.104,-5.064
+S12000036,City of Edinburgh,Scotland,Scotland,55.9437,-3.2085
+S12000038,Renfrewshire,Scotland,Scotland,55.8469,-4.4424
+S12000039,West Dunbartonshire,Scotland,Scotland,55.943,-4.5344
+S12000040,West Lothian,Scotland,Scotland,55.8954,-3.5796
+S12000041,Angus,Scotland,Scotland,56.6164,-2.7568
+S12000042,Dundee City,Scotland,Scotland,56.4733,-2.9682
+S12000045,East Dunbartonshire,Scotland,Scotland,55.9316,-4.2249
+S12000047,Fife,Scotland,Scotland,56.1368,-3.1847
+S12000048,Perth & Kinross,Scotland,Scotland,56.3998,-3.4606
+S12000049,Glasgow City,Scotland,Scotland,55.8598,-4.2635
+S12000050,North Lanarkshire,Scotland,Scotland,55.8519,-3.9884
+W06000001,Isle of Anglesey,Wales,Wales,53.2742,-4.3332
+W06000002,Gwynedd,Wales,Wales,52.9488,-4.1207
+W06000003,Conwy,Wales,Wales,53.2886,-3.7719
+W06000004,Denbighshire,Wales,Wales,53.263,-3.4168
+W06000005,Flintshire,Wales,Wales,53.2054,-3.0936
+W06000006,Wrexham,Wales,Wales,53.0453,-2.9982
+W06000008,Ceredigion,Wales,Wales,52.2581,-4.0975
+W06000009,Pembrokeshire,Wales,Wales,51.7699,-4.9367
+W06000010,Carmarthenshire,Wales,Wales,51.802,-4.1586
+W06000011,Swansea,Wales,Wales,51.641,-3.9561
+W06000012,Neath Port Talbot,Wales,Wales,51.6505,-3.8
+W06000013,Bridgend,Wales,Wales,51.5248,-3.5875
+W06000014,The Vale of Glamorgan,Wales,Wales,51.4221,-3.2741
+W06000015,Cardiff,Wales,Wales,51.4933,-3.1806
+W06000016,"Rhondda, Cynon, Taff",Wales,Wales,51.6259,-3.4122
+W06000018,Caerphilly,Wales,Wales,51.6497,-3.2187
+W06000019,Blaenau Gwent,Wales,Wales,51.7783,-3.2042
+W06000020,Torfaen,Wales,Wales,51.6677,-3.0275
+W06000021,Monmouthshire,Wales,Wales,51.7403,-2.8279
+W06000022,Newport,Wales,Wales,51.586,-2.9882
+W06000023,Powys,Wales,Wales,52.4041,-3.3249
+W06000024,Merthyr Tydfil,Wales,Wales,51.7468,-3.3668

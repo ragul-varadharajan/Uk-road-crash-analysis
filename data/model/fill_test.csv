@@ -1,0 +1,11 @@
+field,actual,tested,pct_right
+Road surface,All tested,113225,94.1
+Road surface,Dry,97361,97.8
+Road surface,Snow or ice,481,47.0
+Road surface,Wet,15383,72.1
+Weather,All tested,113471,92.1
+Weather,Fine,100807,99.0
+Weather,Fog or mist,152,3.3
+Weather,Other,5185,0.0
+Weather,Rain,7151,64.7
+Weather,Snow,176,59.1

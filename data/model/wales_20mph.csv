@@ -1,0 +1,197 @@
+month_start,nation,roads,month_crashes,rolling_crashes,crash_index
+2021-12-01,England,20 and 30 mph roads,5479,66649.0,97.9
+2021-12-01,England,Faster roads,2305,27224.0,94.1
+2021-12-01,Wales,20 and 30 mph roads,153,1839.0,97.1
+2021-12-01,Wales,Faster roads,111,1456.0,99.8
+2022-01-01,England,20 and 30 mph roads,5963,69060.0,101.5
+2022-01-01,England,Faster roads,2513,28099.0,97.2
+2022-01-01,Wales,20 and 30 mph roads,155,1902.0,100.5
+2022-01-01,Wales,Faster roads,108,1489.0,102.1
+2022-02-01,England,20 and 30 mph roads,5025,70621.0,103.8
+2022-02-01,England,Faster roads,2082,28745.0,99.4
+2022-02-01,Wales,20 and 30 mph roads,148,1959.0,103.5
+2022-02-01,Wales,Faster roads,113,1535.0,105.2
+2022-03-01,England,20 and 30 mph roads,5990,71939.0,105.7
+2022-03-01,England,Faster roads,2294,29383.0,101.6
+2022-03-01,Wales,20 and 30 mph roads,145,1978.0,104.5
+2022-03-01,Wales,Faster roads,82,1510.0,103.5
+2022-04-01,England,20 and 30 mph roads,5193,71451.0,105.0
+2022-04-01,England,Faster roads,2185,29358.0,101.5
+2022-04-01,Wales,20 and 30 mph roads,134,1953.0,103.2
+2022-04-01,Wales,Faster roads,107,1513.0,103.7
+2022-05-01,England,20 and 30 mph roads,6095,71456.0,105.0
+2022-05-01,England,Faster roads,2430,29383.0,101.6
+2022-05-01,Wales,20 and 30 mph roads,172,1960.0,103.5
+2022-05-01,Wales,Faster roads,146,1535.0,105.2
+2022-06-01,England,20 and 30 mph roads,6201,71329.0,104.8
+2022-06-01,England,Faster roads,2535,29342.0,101.5
+2022-06-01,Wales,20 and 30 mph roads,133,1906.0,100.7
+2022-06-01,Wales,Faster roads,122,1510.0,103.5
+2022-07-01,England,20 and 30 mph roads,6051,71185.0,104.6
+2022-07-01,England,Faster roads,2497,29115.0,100.7
+2022-07-01,Wales,20 and 30 mph roads,157,1895.0,100.1
+2022-07-01,Wales,Faster roads,129,1487.0,101.9
+2022-08-01,England,20 and 30 mph roads,5588,71348.0,104.8
+2022-08-01,England,Faster roads,2596,29158.0,100.8
+2022-08-01,Wales,20 and 30 mph roads,166,1889.0,99.8
+2022-08-01,Wales,Faster roads,151,1492.0,102.3
+2022-09-01,England,20 and 30 mph roads,5720,70483.0,103.6
+2022-09-01,England,Faster roads,2425,29001.0,100.3
+2022-09-01,Wales,20 and 30 mph roads,147,1855.0,98.0
+2022-09-01,Wales,Faster roads,110,1436.0,98.4
+2022-10-01,England,20 and 30 mph roads,6117,70091.0,103.0
+2022-10-01,England,Faster roads,2532,29029.0,100.4
+2022-10-01,Wales,20 and 30 mph roads,175,1873.0,98.9
+2022-10-01,Wales,Faster roads,116,1401.0,96.0
+2022-11-01,England,20 and 30 mph roads,6388,69810.0,102.6
+2022-11-01,England,Faster roads,2555,28949.0,100.1
+2022-11-01,Wales,20 and 30 mph roads,164,1849.0,97.7
+2022-11-01,Wales,Faster roads,113,1408.0,96.5
+2022-12-01,England,20 and 30 mph roads,5254,69585.0,102.3
+2022-12-01,England,Faster roads,2317,28961.0,100.2
+2022-12-01,Wales,20 and 30 mph roads,187,1883.0,99.5
+2022-12-01,Wales,Faster roads,131,1428.0,97.9
+2023-01-01,England,20 and 30 mph roads,5737,69359.0,101.9
+2023-01-01,England,Faster roads,2395,28843.0,99.7
+2023-01-01,Wales,20 and 30 mph roads,160,1888.0,99.7
+2023-01-01,Wales,Faster roads,114,1434.0,98.3
+2023-02-01,England,20 and 30 mph roads,4979,69313.0,101.9
+2023-02-01,England,Faster roads,2082,28843.0,99.7
+2023-02-01,Wales,20 and 30 mph roads,115,1855.0,98.0
+2023-02-01,Wales,Faster roads,82,1403.0,96.2
+2023-03-01,England,20 and 30 mph roads,5416,68739.0,101.0
+2023-03-01,England,Faster roads,2177,28726.0,99.3
+2023-03-01,Wales,20 and 30 mph roads,140,1850.0,97.7
+2023-03-01,Wales,Faster roads,107,1428.0,97.9
+2023-04-01,England,20 and 30 mph roads,5000,68546.0,100.7
+2023-04-01,England,Faster roads,2164,28705.0,99.3
+2023-04-01,Wales,20 and 30 mph roads,141,1857.0,98.1
+2023-04-01,Wales,Faster roads,130,1451.0,99.5
+2023-05-01,England,20 and 30 mph roads,5891,68342.0,100.4
+2023-05-01,England,Faster roads,2497,28772.0,99.5
+2023-05-01,Wales,20 and 30 mph roads,181,1866.0,98.6
+2023-05-01,Wales,Faster roads,140,1445.0,99.0
+2023-06-01,England,20 and 30 mph roads,6396,68537.0,100.7
+2023-06-01,England,Faster roads,2680,28917.0,100.0
+2023-06-01,Wales,20 and 30 mph roads,157,1890.0,99.8
+2023-06-01,Wales,Faster roads,125,1448.0,99.2
+2023-07-01,England,20 and 30 mph roads,5946,68432.0,100.6
+2023-07-01,England,Faster roads,2549,28969.0,100.2
+2023-07-01,Wales,20 and 30 mph roads,169,1902.0,100.5
+2023-07-01,Wales,Faster roads,149,1468.0,100.6
+2023-08-01,England,20 and 30 mph roads,5206,68050.0,100.0
+2023-08-01,England,Faster roads,2544,28917.0,100.0
+2023-08-01,Wales,20 and 30 mph roads,157,1893.0,100.0
+2023-08-01,Wales,Faster roads,142,1459.0,100.0
+2023-09-01,England,20 and 30 mph roads,5888,68218.0,100.2
+2023-09-01,England,Faster roads,2471,28963.0,100.2
+2023-09-01,Wales,20 and 30 mph roads,176,1922.0,101.5
+2023-09-01,Wales,Faster roads,130,1479.0,101.4
+2023-10-01,England,20 and 30 mph roads,6089,68190.0,100.2
+2023-10-01,England,Faster roads,2446,28877.0,99.9
+2023-10-01,Wales,20 and 30 mph roads,146,1893.0,100.0
+2023-10-01,Wales,Faster roads,120,1483.0,101.6
+2023-11-01,England,20 and 30 mph roads,6114,67916.0,99.8
+2023-11-01,England,Faster roads,2458,28780.0,99.5
+2023-11-01,Wales,20 and 30 mph roads,114,1843.0,97.4
+2023-11-01,Wales,Faster roads,111,1481.0,101.5
+2023-12-01,England,20 and 30 mph roads,5370,68032.0,100.0
+2023-12-01,England,Faster roads,2269,28732.0,99.4
+2023-12-01,Wales,20 and 30 mph roads,135,1791.0,94.6
+2023-12-01,Wales,Faster roads,109,1459.0,100.0
+2024-01-01,England,20 and 30 mph roads,5437,67732.0,99.5
+2024-01-01,England,Faster roads,2318,28655.0,99.1
+2024-01-01,Wales,20 and 30 mph roads,129,1760.0,93.0
+2024-01-01,Wales,Faster roads,93,1438.0,98.6
+2024-02-01,England,20 and 30 mph roads,4955,67708.0,99.5
+2024-02-01,England,Faster roads,2072,28645.0,99.1
+2024-02-01,Wales,20 and 30 mph roads,95,1740.0,91.9
+2024-02-01,Wales,Faster roads,95,1451.0,99.5
+2024-03-01,England,20 and 30 mph roads,5059,67351.0,99.0
+2024-03-01,England,Faster roads,2196,28664.0,99.1
+2024-03-01,Wales,20 and 30 mph roads,118,1718.0,90.8
+2024-03-01,Wales,Faster roads,104,1448.0,99.2
+2024-04-01,England,20 and 30 mph roads,4966,67317.0,98.9
+2024-04-01,England,Faster roads,2161,28661.0,99.1
+2024-04-01,Wales,20 and 30 mph roads,97,1674.0,88.4
+2024-04-01,Wales,Faster roads,109,1427.0,97.8
+2024-05-01,England,20 and 30 mph roads,5793,67219.0,98.8
+2024-05-01,England,Faster roads,2500,28664.0,99.1
+2024-05-01,Wales,20 and 30 mph roads,132,1625.0,85.8
+2024-05-01,Wales,Faster roads,141,1428.0,97.9
+2024-06-01,England,20 and 30 mph roads,5865,66688.0,98.0
+2024-06-01,England,Faster roads,2541,28525.0,98.6
+2024-06-01,Wales,20 and 30 mph roads,163,1631.0,86.2
+2024-06-01,Wales,Faster roads,141,1444.0,99.0
+2024-07-01,England,20 and 30 mph roads,5360,66102.0,97.1
+2024-07-01,England,Faster roads,2507,28483.0,98.5
+2024-07-01,Wales,20 and 30 mph roads,131,1593.0,84.2
+2024-07-01,Wales,Faster roads,150,1445.0,99.0
+2024-08-01,England,20 and 30 mph roads,4979,65875.0,96.8
+2024-08-01,England,Faster roads,2565,28504.0,98.6
+2024-08-01,Wales,20 and 30 mph roads,131,1567.0,82.8
+2024-08-01,Wales,Faster roads,147,1450.0,99.4
+2024-09-01,England,20 and 30 mph roads,5794,65781.0,96.7
+2024-09-01,England,Faster roads,2430,28463.0,98.4
+2024-09-01,Wales,20 and 30 mph roads,103,1494.0,78.9
+2024-09-01,Wales,Faster roads,133,1453.0,99.6
+2024-10-01,England,20 and 30 mph roads,6000,65692.0,96.5
+2024-10-01,England,Faster roads,2517,28534.0,98.7
+2024-10-01,Wales,20 and 30 mph roads,119,1467.0,77.5
+2024-10-01,Wales,Faster roads,124,1457.0,99.9
+2024-11-01,England,20 and 30 mph roads,5850,65428.0,96.1
+2024-11-01,England,Faster roads,2497,28573.0,98.8
+2024-11-01,Wales,20 and 30 mph roads,128,1481.0,78.2
+2024-11-01,Wales,Faster roads,103,1449.0,99.3
+2024-12-01,England,20 and 30 mph roads,5251,65309.0,96.0
+2024-12-01,England,Faster roads,2234,28538.0,98.7
+2024-12-01,Wales,20 and 30 mph roads,120,1466.0,77.4
+2024-12-01,Wales,Faster roads,107,1447.0,99.2
+2025-01-01,England,20 and 30 mph roads,5297,65169.0,95.8
+2025-01-01,England,Faster roads,2325,28545.0,98.7
+2025-01-01,Wales,20 and 30 mph roads,121,1458.0,77.0
+2025-01-01,Wales,Faster roads,106,1460.0,100.1
+2025-02-01,England,20 and 30 mph roads,4656,64870.0,95.3
+2025-02-01,England,Faster roads,1984,28457.0,98.4
+2025-02-01,Wales,20 and 30 mph roads,102,1465.0,77.4
+2025-02-01,Wales,Faster roads,100,1465.0,100.4
+2025-03-01,England,20 and 30 mph roads,5619,65430.0,96.1
+2025-03-01,England,Faster roads,2280,28541.0,98.7
+2025-03-01,Wales,20 and 30 mph roads,121,1468.0,77.5
+2025-03-01,Wales,Faster roads,128,1489.0,102.1
+2025-04-01,England,20 and 30 mph roads,5377,65841.0,96.8
+2025-04-01,England,Faster roads,2307,28687.0,99.2
+2025-04-01,Wales,20 and 30 mph roads,137,1508.0,79.7
+2025-04-01,Wales,Faster roads,132,1512.0,103.6
+2025-05-01,England,20 and 30 mph roads,5698,65746.0,96.6
+2025-05-01,England,Faster roads,2455,28642.0,99.0
+2025-05-01,Wales,20 and 30 mph roads,135,1511.0,79.8
+2025-05-01,Wales,Faster roads,152,1523.0,104.4
+2025-06-01,England,20 and 30 mph roads,5735,65616.0,96.4
+2025-06-01,England,Faster roads,2415,28516.0,98.6
+2025-06-01,Wales,20 and 30 mph roads,118,1466.0,77.4
+2025-06-01,Wales,Faster roads,114,1496.0,102.5
+2025-07-01,England,20 and 30 mph roads,5591,65847.0,96.8
+2025-07-01,England,Faster roads,2537,28546.0,98.7
+2025-07-01,Wales,20 and 30 mph roads,133,1468.0,77.5
+2025-07-01,Wales,Faster roads,149,1495.0,102.5
+2025-08-01,England,20 and 30 mph roads,5103,65971.0,96.9
+2025-08-01,England,Faster roads,2582,28563.0,98.8
+2025-08-01,Wales,20 and 30 mph roads,113,1450.0,76.6
+2025-08-01,Wales,Faster roads,151,1499.0,102.7
+2025-09-01,England,20 and 30 mph roads,5692,65869.0,96.8
+2025-09-01,England,Faster roads,2286,28419.0,98.3
+2025-09-01,Wales,20 and 30 mph roads,109,1456.0,76.9
+2025-09-01,Wales,Faster roads,125,1491.0,102.2
+2025-10-01,England,20 and 30 mph roads,5542,65411.0,96.1
+2025-10-01,England,Faster roads,2513,28415.0,98.3
+2025-10-01,Wales,20 and 30 mph roads,127,1464.0,77.3
+2025-10-01,Wales,Faster roads,120,1487.0,101.9
+2025-11-01,England,20 and 30 mph roads,6019,65580.0,96.4
+2025-11-01,England,Faster roads,2554,28472.0,98.5
+2025-11-01,Wales,20 and 30 mph roads,137,1473.0,77.8
+2025-11-01,Wales,Faster roads,134,1518.0,104.0
+2025-12-01,England,20 and 30 mph roads,5602,65931.0,96.9
+2025-12-01,England,Faster roads,2249,28487.0,98.5
+2025-12-01,Wales,20 and 30 mph roads,133,1486.0,78.5
+2025-12-01,Wales,Faster roads,104,1515.0,103.8

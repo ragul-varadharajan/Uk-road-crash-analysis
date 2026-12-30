@@ -1,0 +1,93 @@
+conditions_key,light,weather,surface
+1,"Dark, lighting unknown",Fine,Dry
+2,"Dark, lighting unknown",Fine,Snow or ice
+3,"Dark, lighting unknown",Fine,Unknown
+4,"Dark, lighting unknown",Fine,Wet
+5,"Dark, lighting unknown",Fog or mist,Dry
+6,"Dark, lighting unknown",Fog or mist,Snow or ice
+7,"Dark, lighting unknown",Fog or mist,Unknown
+8,"Dark, lighting unknown",Fog or mist,Wet
+9,"Dark, lighting unknown",Other,Dry
+10,"Dark, lighting unknown",Other,Snow or ice
+11,"Dark, lighting unknown",Other,Unknown
+12,"Dark, lighting unknown",Other,Wet
+13,"Dark, lighting unknown",Rain,Dry
+14,"Dark, lighting unknown",Rain,Snow or ice
+15,"Dark, lighting unknown",Rain,Unknown
+16,"Dark, lighting unknown",Rain,Wet
+17,"Dark, lighting unknown",Snow,Snow or ice
+18,"Dark, lighting unknown",Snow,Wet
+19,"Dark, lighting unknown",Unknown,Dry
+20,"Dark, lighting unknown",Unknown,Snow or ice
+21,"Dark, lighting unknown",Unknown,Unknown
+22,"Dark, lighting unknown",Unknown,Wet
+23,"Dark, no working lights",Fine,Dry
+24,"Dark, no working lights",Fine,Snow or ice
+25,"Dark, no working lights",Fine,Unknown
+26,"Dark, no working lights",Fine,Wet
+27,"Dark, no working lights",Fog or mist,Dry
+28,"Dark, no working lights",Fog or mist,Snow or ice
+29,"Dark, no working lights",Fog or mist,Unknown
+30,"Dark, no working lights",Fog or mist,Wet
+31,"Dark, no working lights",Other,Dry
+32,"Dark, no working lights",Other,Snow or ice
+33,"Dark, no working lights",Other,Unknown
+34,"Dark, no working lights",Other,Wet
+35,"Dark, no working lights",Rain,Dry
+36,"Dark, no working lights",Rain,Snow or ice
+37,"Dark, no working lights",Rain,Unknown
+38,"Dark, no working lights",Rain,Wet
+39,"Dark, no working lights",Snow,Snow or ice
+40,"Dark, no working lights",Snow,Wet
+41,"Dark, no working lights",Unknown,Dry
+42,"Dark, no working lights",Unknown,Snow or ice
+43,"Dark, no working lights",Unknown,Unknown
+44,"Dark, no working lights",Unknown,Wet
+45,"Dark, street lights on",Fine,Dry
+46,"Dark, street lights on",Fine,Snow or ice
+47,"Dark, street lights on",Fine,Unknown
+48,"Dark, street lights on",Fine,Wet
+49,"Dark, street lights on",Fog or mist,Dry
+50,"Dark, street lights on",Fog or mist,Snow or ice
+51,"Dark, street lights on",Fog or mist,Unknown
+52,"Dark, street lights on",Fog or mist,Wet
+53,"Dark, street lights on",Other,Dry
+54,"Dark, street lights on",Other,Snow or ice
+55,"Dark, street lights on",Other,Unknown
+56,"Dark, street lights on",Other,Wet
+57,"Dark, street lights on",Rain,Dry
+58,"Dark, street lights on",Rain,Snow or ice
+59,"Dark, street lights on",Rain,Unknown
+60,"Dark, street lights on",Rain,Wet
+61,"Dark, street lights on",Snow,Dry
+62,"Dark, street lights on",Snow,Snow or ice
+63,"Dark, street lights on",Snow,Unknown
+64,"Dark, street lights on",Snow,Wet
+65,"Dark, street lights on",Unknown,Dry
+66,"Dark, street lights on",Unknown,Snow or ice
+67,"Dark, street lights on",Unknown,Unknown
+68,"Dark, street lights on",Unknown,Wet
+69,Daylight,Fine,Dry
+70,Daylight,Fine,Snow or ice
+71,Daylight,Fine,Unknown
+72,Daylight,Fine,Wet
+73,Daylight,Fog or mist,Dry
+74,Daylight,Fog or mist,Snow or ice
+75,Daylight,Fog or mist,Unknown
+76,Daylight,Fog or mist,Wet
+77,Daylight,Other,Dry
+78,Daylight,Other,Snow or ice
+79,Daylight,Other,Unknown
+80,Daylight,Other,Wet
+81,Daylight,Rain,Dry
+82,Daylight,Rain,Snow or ice
+83,Daylight,Rain,Unknown
+84,Daylight,Rain,Wet
+85,Daylight,Snow,Dry
+86,Daylight,Snow,Snow or ice
+87,Daylight,Snow,Unknown
+88,Daylight,Snow,Wet
+89,Daylight,Unknown,Dry
+90,Daylight,Unknown,Snow or ice
+91,Daylight,Unknown,Unknown
+92,Daylight,Unknown,Wet

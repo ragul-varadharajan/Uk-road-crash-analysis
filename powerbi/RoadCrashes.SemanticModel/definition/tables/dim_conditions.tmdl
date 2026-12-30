@@ -1,0 +1,32 @@
+table dim_conditions
+
+	column conditions_key
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: conditions_key
+
+	column light
+		dataType: string
+		summarizeBy: none
+		sourceColumn: light
+
+	column weather
+		dataType: string
+		summarizeBy: none
+		sourceColumn: weather
+
+	column surface
+		dataType: string
+		summarizeBy: none
+		sourceColumn: surface
+
+	partition dim_conditions = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents("https://raw.githubusercontent.com/ragul-varadharajan/uk-road-crash-analysis/main/data/model/dim_conditions.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source),
+				    Typed = Table.TransformColumnTypes(Headers, {{"conditions_key", Int64.Type}, {"light", type text}, {"weather", type text}, {"surface", type text}}, "en-US")
+				in
+				    Typed

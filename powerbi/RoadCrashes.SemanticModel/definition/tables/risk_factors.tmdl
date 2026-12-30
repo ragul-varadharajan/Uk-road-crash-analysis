@@ -1,0 +1,60 @@
+table risk_factors
+
+	measure 'Odds compared' = AVERAGE(risk_factors[odds_ratio])
+		formatString: 0.00
+
+	measure 'Low (95%)' = AVERAGE(risk_factors[low_95])
+		formatString: 0.00
+
+	measure 'High (95%)' = AVERAGE(risk_factors[high_95])
+		formatString: 0.00
+
+	measure 'Crashes with this factor' = SUM(risk_factors[crashes])
+		formatString: #,0
+
+	measure 'Risk colour' = IF([Low (95%)] > 1, "#C8322F", IF([High (95%)] < 1, "#257DE0", "#9AA3AF"))
+
+	column factor
+		dataType: string
+		summarizeBy: none
+		sourceColumn: factor
+
+	column factor_group
+		dataType: string
+		summarizeBy: none
+		sourceColumn: factor_group
+
+	column compared_with
+		dataType: string
+		summarizeBy: none
+		sourceColumn: compared_with
+
+	column crashes
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: crashes
+
+	column odds_ratio
+		dataType: double
+		summarizeBy: none
+		sourceColumn: odds_ratio
+
+	column low_95
+		dataType: double
+		summarizeBy: none
+		sourceColumn: low_95
+
+	column high_95
+		dataType: double
+		summarizeBy: none
+		sourceColumn: high_95
+
+	partition risk_factors = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents("https://raw.githubusercontent.com/ragul-varadharajan/uk-road-crash-analysis/main/data/model/risk_factors.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source),
+				    Typed = Table.TransformColumnTypes(Headers, {{"factor", type text}, {"factor_group", type text}, {"compared_with", type text}, {"crashes", Int64.Type}, {"odds_ratio", type number}, {"low_95", type number}, {"high_95", type number}}, "en-US")
+				in
+				    Typed

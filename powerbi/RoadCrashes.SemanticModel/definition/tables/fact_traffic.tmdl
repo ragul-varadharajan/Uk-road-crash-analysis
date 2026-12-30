@@ -1,0 +1,46 @@
+table fact_traffic
+
+	measure 'Traffic (billion miles)' = SUM(fact_traffic[billion_miles])
+		formatString: #,0.0
+
+	measure 'Crashes per billion miles' = DIVIDE(SUM(fact_traffic[area_crashes]), [Traffic (billion miles)])
+		formatString: #,0
+
+	measure 'Fatal crashes per billion miles' = DIVIDE(SUM(fact_traffic[area_fatal]), [Traffic (billion miles)])
+		formatString: #,0.0
+
+	column area_code
+		dataType: string
+		summarizeBy: none
+		sourceColumn: area_code
+
+	column traffic_date
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		summarizeBy: none
+		sourceColumn: traffic_date
+
+	column billion_miles
+		dataType: double
+		summarizeBy: none
+		sourceColumn: billion_miles
+
+	column area_crashes
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: area_crashes
+
+	column area_fatal
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: area_fatal
+
+	partition fact_traffic = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents("https://raw.githubusercontent.com/ragul-varadharajan/uk-road-crash-analysis/main/data/model/fact_traffic.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source),
+				    Typed = Table.TransformColumnTypes(Headers, {{"area_code", type text}, {"traffic_date", type date}, {"billion_miles", type number}, {"area_crashes", Int64.Type}, {"area_fatal", Int64.Type}}, "en-US")
+				in
+				    Typed

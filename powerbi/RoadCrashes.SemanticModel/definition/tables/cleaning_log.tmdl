@@ -1,0 +1,68 @@
+table cleaning_log
+
+	measure 'Missing before %' = AVERAGE(cleaning_log[pct_missing_before])
+		formatString: #,0.0
+
+	measure 'Missing after %' = AVERAGE(cleaning_log[pct_missing_after])
+		formatString: #,0.0
+
+	measure 'Gaps before' = SUM(cleaning_log[missing_before])
+		formatString: #,0
+
+	measure 'Still missing' = SUM(cleaning_log[still_missing])
+		formatString: #,0
+
+	column source
+		dataType: string
+		summarizeBy: none
+		sourceColumn: source
+
+	column field
+		dataType: string
+		summarizeBy: none
+		sourceColumn: field
+
+	column total_rows
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: total_rows
+
+	column missing_before
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: missing_before
+
+	column still_missing
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: still_missing
+
+	column fixed
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: fixed
+
+	column pct_missing_before
+		dataType: double
+		summarizeBy: none
+		sourceColumn: pct_missing_before
+
+	column pct_missing_after
+		dataType: double
+		summarizeBy: none
+		sourceColumn: pct_missing_after
+
+	column method
+		dataType: string
+		summarizeBy: none
+		sourceColumn: method
+
+	partition cleaning_log = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents("https://raw.githubusercontent.com/ragul-varadharajan/uk-road-crash-analysis/main/data/model/cleaning_log.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source),
+				    Typed = Table.TransformColumnTypes(Headers, {{"source", type text}, {"field", type text}, {"total_rows", Int64.Type}, {"missing_before", Int64.Type}, {"still_missing", Int64.Type}, {"fixed", Int64.Type}, {"pct_missing_before", type number}, {"pct_missing_after", type number}, {"method", type text}}, "en-US")
+				in
+				    Typed

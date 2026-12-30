@@ -1,0 +1,33 @@
+table dim_grid
+
+	measure 'Km east' = AVERAGE(dim_grid[km_east])
+		formatString: #,0
+
+	measure 'Km north' = AVERAGE(dim_grid[km_north])
+		formatString: #,0
+
+	column grid_key
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: grid_key
+
+	column km_east
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: km_east
+
+	column km_north
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: km_north
+
+	partition dim_grid = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents("https://raw.githubusercontent.com/ragul-varadharajan/uk-road-crash-analysis/main/data/model/dim_grid.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source),
+				    Typed = Table.TransformColumnTypes(Headers, {{"grid_key", Int64.Type}, {"km_east", Int64.Type}, {"km_north", Int64.Type}}, "en-US")
+				in
+				    Typed

@@ -1,0 +1,117 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "cleaning04",
+  "position": {
+    "x": 532,
+    "y": 426,
+    "width": 380,
+    "height": 276,
+    "z": 400,
+    "tabOrder": 400
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fill_test"
+                    }
+                  },
+                  "Property": "field"
+                }
+              },
+              "queryRef": "fill_test.field",
+              "nativeQueryRef": "field",
+              "displayName": "Field"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fill_test"
+                    }
+                  },
+                  "Property": "actual"
+                }
+              },
+              "queryRef": "fill_test.actual",
+              "nativeQueryRef": "actual",
+              "displayName": "Recorded value"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fill_test"
+                    }
+                  },
+                  "Property": "Crashes tested"
+                }
+              },
+              "queryRef": "fill_test.Crashes tested",
+              "nativeQueryRef": "Crashes tested",
+              "displayName": "Tested"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fill_test"
+                    }
+                  },
+                  "Property": "Correct %"
+                }
+              },
+              "queryRef": "fill_test.Correct %",
+              "nativeQueryRef": "Correct %",
+              "displayName": "Correct %"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Testing the weather and road surface rule'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#1F2937'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,35 @@
+relationship 0b685d04-f266-5365-bff2-b06a8644f0f5
+	fromColumn: fact_collision.crash_date
+	toColumn: dim_date.date
+
+relationship f0073c1a-6ef6-5280-8038-2f1fc534fb5c
+	fromColumn: fact_collision.area_code
+	toColumn: dim_area.area_code
+
+relationship 29eb7ee1-2fe8-5aa1-9bc1-d4a18bf9325c
+	fromColumn: fact_collision.road_key
+	toColumn: dim_road.road_key
+
+relationship 392484cb-68ff-5877-b296-b055596a231b
+	fromColumn: fact_collision.conditions_key
+	toColumn: dim_conditions.conditions_key
+
+relationship 59047ad9-7bd8-55a8-a279-e110e56d1fd4
+	fromColumn: fact_collision.grid_key
+	toColumn: dim_grid.grid_key
+
+relationship 4dd061ed-a5a4-5d00-b2ca-d886d0377c0a
+	fromColumn: fact_casualty.collision_id
+	toColumn: fact_collision.collision_id
+
+relationship 26699bd5-540c-51c4-bfc0-06926917003a
+	fromColumn: fact_vehicle.collision_id
+	toColumn: fact_collision.collision_id
+
+relationship dc8ac5b0-23e2-51ff-894e-9c50847b3fed
+	fromColumn: fact_traffic.traffic_date
+	toColumn: dim_date.date
+
+relationship 21195e50-6ceb-5a42-92cd-4d8af37fe105
+	fromColumn: fact_traffic.area_code
+	toColumn: dim_area.area_code

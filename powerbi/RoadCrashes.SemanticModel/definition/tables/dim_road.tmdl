@@ -1,0 +1,42 @@
+table dim_road
+
+	column road_key
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: road_key
+
+	column speed_limit
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: speed_limit
+
+	column road_class
+		dataType: string
+		summarizeBy: none
+		sourceColumn: road_class
+
+	column road_type
+		dataType: string
+		summarizeBy: none
+		sourceColumn: road_type
+
+	column junction
+		dataType: string
+		summarizeBy: none
+		sourceColumn: junction
+
+	column urban_rural
+		dataType: string
+		summarizeBy: none
+		sourceColumn: urban_rural
+
+	partition dim_road = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents("https://raw.githubusercontent.com/ragul-varadharajan/uk-road-crash-analysis/main/data/model/dim_road.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source),
+				    Typed = Table.TransformColumnTypes(Headers, {{"road_key", Int64.Type}, {"speed_limit", Int64.Type}, {"road_class", type text}, {"road_type", type text}, {"junction", type text}, {"urban_rural", type text}}, "en-US")
+				in
+				    Typed

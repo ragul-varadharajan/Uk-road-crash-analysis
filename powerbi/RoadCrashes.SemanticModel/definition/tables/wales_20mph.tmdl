@@ -1,0 +1,51 @@
+table wales_20mph
+
+	measure 'Index, 20 and 30 mph roads' = CALCULATE(AVERAGE(wales_20mph[crash_index]), wales_20mph[roads] = "20 and 30 mph roads")
+		formatString: #,0.0
+
+	measure 'Index, faster roads' = CALCULATE(AVERAGE(wales_20mph[crash_index]), wales_20mph[roads] = "Faster roads")
+		formatString: #,0.0
+
+	measure 'Wales crashes, 20 and 30 mph roads' = CALCULATE(SUM(wales_20mph[month_crashes]), wales_20mph[roads] = "20 and 30 mph roads", wales_20mph[nation] = "Wales")
+		formatString: #,0
+
+	column month_start
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		summarizeBy: none
+		sourceColumn: month_start
+
+	column nation
+		dataType: string
+		summarizeBy: none
+		sourceColumn: nation
+
+	column roads
+		dataType: string
+		summarizeBy: none
+		sourceColumn: roads
+
+	column month_crashes
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: month_crashes
+
+	column rolling_crashes
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: rolling_crashes
+
+	column crash_index
+		dataType: double
+		summarizeBy: none
+		sourceColumn: crash_index
+
+	partition wales_20mph = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents("https://raw.githubusercontent.com/ragul-varadharajan/uk-road-crash-analysis/main/data/model/wales_20mph.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source),
+				    Typed = Table.TransformColumnTypes(Headers, {{"month_start", type date}, {"nation", type text}, {"roads", type text}, {"month_crashes", Int64.Type}, {"rolling_crashes", Int64.Type}, {"crash_index", type number}}, "en-US")
+				in
+				    Typed

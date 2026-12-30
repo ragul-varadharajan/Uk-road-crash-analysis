@@ -1,0 +1,105 @@
+table fact_collision
+
+	measure 'Total crashes' = COUNTROWS(fact_collision)
+		formatString: #,0
+
+	measure 'Fatal crashes' = CALCULATE([Total crashes], fact_collision[severity] = 1)
+		formatString: #,0
+
+	measure 'Fatal per 1,000 crashes' = DIVIDE([Fatal crashes], [Total crashes]) * 1000
+		formatString: #,0.0
+
+	measure 'Crashes last year' = CALCULATE([Total crashes], SAMEPERIODLASTYEAR(dim_date[date]))
+		formatString: #,0
+
+	measure 'Crashes change' = IF(HASONEVALUE(dim_date[year]), DIVIDE([Total crashes] - [Crashes last year], [Crashes last year]))
+		formatString: +0.0%;-0.0%;0.0%
+
+	measure 'Share of crashes' = DIVIDE([Total crashes], CALCULATE([Total crashes], ALLSELECTED(dim_road)))
+		formatString: 0.0%
+
+	measure 'Share of fatal crashes' = DIVIDE([Fatal crashes], CALCULATE([Fatal crashes], ALLSELECTED(dim_road)))
+		formatString: 0.0%
+
+	measure 'Fatal per 1,000 (2021 to 2023)' = CALCULATE([Fatal per 1,000 crashes], KEEPFILTERS(dim_date[year] <= 2023), KEEPFILTERS(dim_road[junction] <> "Unknown"))
+		formatString: #,0.0
+
+	measure 'Fatal per 1,000 (known conditions)' = CALCULATE([Fatal per 1,000 crashes], KEEPFILTERS(dim_conditions[weather] <> "Unknown"))
+		formatString: #,0.0
+
+	measure 'Fatal per 1,000 (known light)' = CALCULATE([Fatal per 1,000 crashes], KEEPFILTERS(dim_conditions[light] <> "Dark, lighting unknown"))
+		formatString: #,0.0
+
+	measure 'Heat colour' = VAR v = [Fatal per 1,000 crashes] RETURN SWITCH(TRUE(), ISBLANK(v), "#FFFFFF", v < 8, "#FBE9E7", v < 12, "#F6C9C3", v < 18, "#EFA198", v < 25, "#E3766D", v < 35, "#D04A45", "#A61C1C")
+
+	measure 'Map colour' = VAR v = [Total crashes] RETURN SWITCH(TRUE(), ISBLANK(v), "#FFFFFF", v < 20, "#C9DDF6", v < 100, "#93BDEE", v < 400, "#4F93E0", v < 1500, "#1F62B5", "#0B2F63")
+
+	column collision_id
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: collision_id
+
+	column crash_date
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		summarizeBy: none
+		sourceColumn: crash_date
+
+	column crash_hour
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: crash_hour
+
+	column area_code
+		dataType: string
+		summarizeBy: none
+		sourceColumn: area_code
+
+	column grid_key
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: grid_key
+
+	column road_key
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: road_key
+
+	column conditions_key
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: conditions_key
+
+	column severity
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: severity
+
+	column adj_serious
+		dataType: double
+		summarizeBy: none
+		sourceColumn: adj_serious
+
+	column vehicles
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: vehicles
+
+	column casualties
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: casualties
+
+	partition fact_collision = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Binary.Decompress(Web.Contents("https://raw.githubusercontent.com/ragul-varadharajan/uk-road-crash-analysis/main/data/model/fact_collision.csv.gz"), Compression.GZip), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source),
+				    Typed = Table.TransformColumnTypes(Headers, {{"collision_id", Int64.Type}, {"crash_date", type date}, {"crash_hour", Int64.Type}, {"area_code", type text}, {"grid_key", Int64.Type}, {"road_key", Int64.Type}, {"conditions_key", Int64.Type}, {"severity", Int64.Type}, {"adj_serious", type number}, {"vehicles", Int64.Type}, {"casualties", Int64.Type}}, "en-US")
+				in
+				    Typed

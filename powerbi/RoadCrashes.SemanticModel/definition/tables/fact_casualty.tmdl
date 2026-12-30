@@ -1,0 +1,79 @@
+table fact_casualty
+
+	measure 'Total casualties' = COUNTROWS(fact_casualty)
+		formatString: #,0
+
+	measure 'Deaths' = CALCULATE([Total casualties], fact_casualty[severity] = 1)
+		formatString: #,0
+
+	measure 'Seriously hurt' = SUM(fact_casualty[adj_serious])
+		formatString: #,0
+
+	measure 'Deaths per 1,000 casualties' = DIVIDE([Deaths], [Total casualties]) * 1000
+		formatString: #,0.0
+
+	measure 'Deaths change' = VAR prev = CALCULATE([Deaths], SAMEPERIODLASTYEAR(dim_date[date])) RETURN IF(HASONEVALUE(dim_date[year]), DIVIDE([Deaths] - prev, prev))
+		formatString: +0.0%;-0.0%;0.0%
+
+	measure 'Deaths in last 12 months' = VAR d = MAX(dim_date[date]) RETURN IF(d >= DATE(2021, 12, 31), CALCULATE([Deaths], DATESINPERIOD(dim_date[date], d, -12, MONTH)))
+		formatString: #,0
+
+	measure 'Share of casualties' = DIVIDE([Total casualties], CALCULATE([Total casualties], ALLSELECTED(fact_casualty[road_user])))
+		formatString: 0.0%
+
+	measure 'Share of deaths' = DIVIDE([Deaths], CALCULATE([Deaths], ALLSELECTED(fact_casualty[road_user])))
+		formatString: 0.0%
+
+	measure 'Casualties in England by home area' = CALCULATE([Total casualties], KEEPFILTERS(dim_area[nation] = "England"), KEEPFILTERS(NOT ISBLANK(fact_casualty[deprivation_decile])))
+		formatString: #,0
+
+	column collision_id
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: collision_id
+
+	column severity
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: severity
+
+	column casualty_class
+		dataType: string
+		summarizeBy: none
+		sourceColumn: casualty_class
+
+	column road_user
+		dataType: string
+		summarizeBy: none
+		sourceColumn: road_user
+
+	column sex
+		dataType: string
+		summarizeBy: none
+		sourceColumn: sex
+
+	column age_band
+		dataType: string
+		summarizeBy: none
+		sourceColumn: age_band
+
+	column deprivation_decile
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: deprivation_decile
+
+	column adj_serious
+		dataType: double
+		summarizeBy: none
+		sourceColumn: adj_serious
+
+	partition fact_casualty = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Binary.Decompress(Web.Contents("https://raw.githubusercontent.com/ragul-varadharajan/uk-road-crash-analysis/main/data/model/fact_casualty.csv.gz"), Compression.GZip), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source),
+				    Typed = Table.TransformColumnTypes(Headers, {{"collision_id", Int64.Type}, {"severity", Int64.Type}, {"casualty_class", type text}, {"road_user", type text}, {"sex", type text}, {"age_band", type text}, {"deprivation_decile", Int64.Type}, {"adj_serious", type number}}, "en-US")
+				in
+				    Typed

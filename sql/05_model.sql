@@ -43,7 +43,9 @@ JOIN dim_conditions k ON k.light = c.light AND k.weather = c.weather AND k.surfa
 LEFT JOIN dim_grid g ON g.km_east = (c.easting // 10000) * 10 + 5 AND g.km_north = (c.northing // 10000) * 10 + 5;
 
 CREATE OR REPLACE TABLE fact_casualty AS
-SELECT c.collision_id, k.severity, k.casualty_class, k.road_user, k.sex, k.age_band, k.deprivation_decile, ROUND(k.adj_serious, 4) AS adj_serious
+SELECT c.collision_id, k.severity, k.casualty_class, k.road_user,
+       CASE k.road_user WHEN 'Car or taxi occupant' THEN 'Car or taxi' WHEN 'Pedestrian' THEN 'Pedestrian' WHEN 'Motorcyclist' THEN 'Motorcycle' WHEN 'Cyclist' THEN 'Bicycle' ELSE 'Other' END AS road_group,
+       k.sex, k.age_band, k.deprivation_decile, ROUND(k.adj_serious, 4) AS adj_serious
 FROM clean_casualty k JOIN clean_collision c USING (collision_index);
 
 CREATE OR REPLACE TABLE fact_vehicle AS

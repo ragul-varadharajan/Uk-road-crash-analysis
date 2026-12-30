@@ -2,82 +2,52 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "risk03",
   "position": {
-    "x": 752,
-    "y": 84,
-    "width": 508,
-    "height": 250,
+    "x": 8,
+    "y": 208,
+    "width": 164,
+    "height": 44,
     "z": 300,
     "tabOrder": 300
   },
   "visual": {
-    "visualType": "textbox",
+    "visualType": "basicShape",
     "objects": {
       "general": [
         {
           "properties": {
-            "paragraphs": [
-              {
-                "textRuns": [
-                  {
-                    "value": "How to read this",
-                    "textStyle": {
-                      "fontSize": "12pt",
-                      "color": "#1F2937",
-                      "fontFamily": "Segoe UI",
-                      "fontWeight": "bold"
-                    }
-                  }
-                ]
-              },
-              {
-                "textRuns": [
-                  {
-                    "value": "Red raises the odds that a crash is fatal, blue lowers them, grey shows no clear difference.",
-                    "textStyle": {
-                      "fontSize": "10.5pt",
-                      "color": "#1F2937",
-                      "fontFamily": "Segoe UI"
-                    }
-                  }
-                ]
-              },
-              {
-                "textRuns": [
-                  {
-                    "value": "A crash on a 60 mph road has 3.8 times the odds of being fatal of one on a 30 mph road with the same light, weather, people and vehicles.",
-                    "textStyle": {
-                      "fontSize": "10.5pt",
-                      "color": "#1F2937",
-                      "fontFamily": "Segoe UI"
-                    }
-                  }
-                ]
-              },
-              {
-                "textRuns": [
-                  {
-                    "value": "Fog looks deadly on its own (28 per 1,000), but not once speed and road type are counted.",
-                    "textStyle": {
-                      "fontSize": "10.5pt",
-                      "color": "#1F2937",
-                      "fontFamily": "Segoe UI"
-                    }
-                  }
-                ]
-              },
-              {
-                "textRuns": [
-                  {
-                    "value": "The model compares crashes that happened. It can't say how likely a crash is to happen.",
-                    "textStyle": {
-                      "fontSize": "10.5pt",
-                      "color": "#1F2937",
-                      "fontFamily": "Segoe UI"
-                    }
-                  }
-                ]
+            "shapeType": {
+              "expr": {
+                "Literal": {
+                  "Value": "'rectangle'"
+                }
               }
-            ]
+            }
+          }
+        }
+      ],
+      "fill": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "line": [
+        {
+          "properties": {
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "100D"
+                }
+              }
+            }
           }
         }
       ]
@@ -96,44 +66,53 @@
           }
         }
       ],
-      "border": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            }
-          }
-        }
-      ],
       "background": [
         {
           "properties": {
             "show": {
               "expr": {
                 "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualLink": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
                   "Value": "true"
                 }
               }
             },
-            "color": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#FFFFFF'"
-                    }
-                  }
+            "type": {
+              "expr": {
+                "Literal": {
+                  "Value": "'PageNavigation'"
                 }
               }
             },
-            "transparency": {
+            "navigationSection": {
               "expr": {
                 "Literal": {
-                  "Value": "0D"
+                  "Value": "'where'"
                 }
               }
             }

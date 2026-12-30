@@ -2,77 +2,30 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "when06",
   "position": {
-    "x": 644,
-    "y": 386,
-    "width": 616,
-    "height": 316,
+    "x": 8,
+    "y": 364,
+    "width": 164,
+    "height": 44,
     "z": 600,
     "tabOrder": 600
   },
   "visual": {
-    "visualType": "lineChart",
-    "query": {
-      "queryState": {
-        "Category": {
-          "projections": [
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "fact_collision"
-                    }
-                  },
-                  "Property": "crash_hour"
-                }
-              },
-              "queryRef": "fact_collision.crash_hour",
-              "nativeQueryRef": "crash_hour"
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "fact_collision"
-                    }
-                  },
-                  "Property": "Fatal per 1,000 crashes"
-                }
-              },
-              "queryRef": "fact_collision.Fatal per 1,000 crashes",
-              "nativeQueryRef": "Fatal per 1,000 crashes"
-            }
-          ]
-        }
-      }
-    },
+    "visualType": "basicShape",
     "objects": {
-      "legend": [
+      "general": [
         {
           "properties": {
-            "show": {
+            "shapeType": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "position": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Top'"
+                  "Value": "'rectangle'"
                 }
               }
             }
           }
         }
       ],
-      "labels": [
+      "fill": [
         {
           "properties": {
             "show": {
@@ -85,30 +38,13 @@
           }
         }
       ],
-      "dataPoint": [
+      "line": [
         {
           "properties": {
-            "defaultColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#C8322F'"
-                    }
-                  }
-                }
-              }
-            }
-          }
-        }
-      ],
-      "categoryAxis": [
-        {
-          "properties": {
-            "axisType": {
+            "transparency": {
               "expr": {
                 "Literal": {
-                  "Value": "'Categorical'"
+                  "Value": "100D"
                 }
               }
             }
@@ -123,25 +59,60 @@
             "show": {
               "expr": {
                 "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualLink": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
                   "Value": "true"
                 }
               }
             },
-            "text": {
+            "type": {
               "expr": {
                 "Literal": {
-                  "Value": "'Fatal crashes per 1,000 crashes, by hour'"
+                  "Value": "'PageNavigation'"
                 }
               }
             },
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#1F2937'"
-                    }
-                  }
+            "navigationSection": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vehicles'"
                 }
               }
             }

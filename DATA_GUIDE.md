@@ -26,7 +26,7 @@ What's in each table in [`data/model/`](data/model). The three big ones are zipp
 |---|---|
 | severity, adj_serious | Same as above, but for the person |
 | casualty_class | Driver or rider, passenger, or pedestrian |
-| road_user | How they were travelling |
+| road_user, road_group | How they were travelling. The group version keeps the four biggest and puts the rest in Other |
 | sex, age_band | Unknown where it wasn't recorded |
 | deprivation_decile | Home area, 1 = most deprived tenth, 10 = least. Empty for about half of casualties in Wales |
 

@@ -2,117 +2,97 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "risk04",
   "position": {
-    "x": 752,
-    "y": 346,
-    "width": 508,
-    "height": 356,
+    "x": 8,
+    "y": 260,
+    "width": 164,
+    "height": 44,
     "z": 400,
     "tabOrder": 400
   },
   "visual": {
-    "visualType": "tableEx",
-    "query": {
-      "queryState": {
-        "Values": {
-          "projections": [
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "risk_factors"
-                    }
-                  },
-                  "Property": "factor"
+    "visualType": "basicShape",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "shapeType": {
+              "expr": {
+                "Literal": {
+                  "Value": "'rectangle'"
                 }
-              },
-              "queryRef": "risk_factors.factor",
-              "nativeQueryRef": "factor",
-              "displayName": "Factor"
-            },
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "risk_factors"
-                    }
-                  },
-                  "Property": "compared_with"
-                }
-              },
-              "queryRef": "risk_factors.compared_with",
-              "nativeQueryRef": "compared_with",
-              "displayName": "Compared with"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "risk_factors"
-                    }
-                  },
-                  "Property": "Odds compared"
-                }
-              },
-              "queryRef": "risk_factors.Odds compared",
-              "nativeQueryRef": "Odds compared",
-              "displayName": "Odds"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "risk_factors"
-                    }
-                  },
-                  "Property": "Low (95%)"
-                }
-              },
-              "queryRef": "risk_factors.Low (95%)",
-              "nativeQueryRef": "Low (95%)",
-              "displayName": "Low"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "risk_factors"
-                    }
-                  },
-                  "Property": "High (95%)"
-                }
-              },
-              "queryRef": "risk_factors.High (95%)",
-              "nativeQueryRef": "High (95%)",
-              "displayName": "High"
-            }
-          ]
-        }
-      },
-      "sortDefinition": {
-        "sort": [
-          {
-            "field": {
-              "Measure": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "risk_factors"
-                  }
-                },
-                "Property": "Odds compared"
               }
-            },
-            "direction": "Descending"
+            }
           }
-        ]
-      }
+        }
+      ],
+      "fill": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "line": [
+        {
+          "properties": {
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "100D"
+                }
+              }
+            }
+          }
+        }
+      ]
     },
     "visualContainerObjects": {
       "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualLink": [
         {
           "properties": {
             "show": {
@@ -122,21 +102,17 @@
                 }
               }
             },
-            "text": {
+            "type": {
               "expr": {
                 "Literal": {
-                  "Value": "'The numbers behind the chart'"
+                  "Value": "'PageNavigation'"
                 }
               }
             },
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#1F2937'"
-                    }
-                  }
+            "navigationSection": {
+              "expr": {
+                "Literal": {
+                  "Value": "'roads'"
                 }
               }
             }

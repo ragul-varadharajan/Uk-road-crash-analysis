@@ -94,7 +94,7 @@ rel = [("fact_collision.crash_date", "dim_date.date"), ("fact_collision.area_cod
        ("fact_collision.conditions_key", "dim_conditions.conditions_key"), ("fact_collision.grid_key", "dim_grid.grid_key"), ("fact_casualty.collision_id", "fact_collision.collision_id"),
        ("fact_vehicle.collision_id", "fact_collision.collision_id"), ("fact_traffic.traffic_date", "dim_date.date"), ("fact_traffic.area_code", "dim_area.area_code")]
 w(f"{m}/definition/relationships.tmdl", "\n".join(f"relationship {uuid.uuid5(uuid.NAMESPACE_URL, a + b)}\n\tfromColumn: {a}\n\ttoColumn: {b}\n" for a, b in rel))
-w(f"{m}/definition/model.tmdl", "model Model\n\tculture: en-GB\n\tdefaultPowerBIDataSourceVersion: powerBI_V3\n\n" + "".join(f"ref table {p.stem}\n" for p in sorted((root / m / "definition/tables").glob("*.tmdl"))))
+w(f"{m}/definition/model.tmdl", "model Model\n\tculture: en-GB\n\tdefaultPowerBIDataSourceVersion: powerBI_V3\n\n\tannotation __PBI_TimeIntelligenceEnabled = 0\n\n" + "".join(f"ref table {p.stem}\n" for p in sorted((root / m / "definition/tables").glob("*.tmdl"))))
 
 # ---------- theme ----------
 solid = lambda c: {"solid": {"color": c}}

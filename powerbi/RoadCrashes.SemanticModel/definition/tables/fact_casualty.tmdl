@@ -27,15 +27,15 @@ table fact_casualty
 	measure 'Casualties in England by home area' = CALCULATE([Total casualties], KEEPFILTERS(dim_area[nation] = "England"), KEEPFILTERS(NOT ISBLANK(fact_casualty[deprivation_decile])))
 		formatString: #,0
 
-	measure 'Total casualties, change' = VAR y = MAX(dim_date[year]) VAR cur = CALCULATE([Total casualties], REMOVEFILTERS(dim_date), dim_date[year] = y) VAR prev = CALCULATE([Total casualties], REMOVEFILTERS(dim_date), dim_date[year] = y - 1) RETURN IF(ISBLANK(prev), "First year of data", y & ": " & FORMAT(DIVIDE(cur - prev, prev), "+0.0%;-0.0%;0.0%") & " on " & (y - 1))
+	measure 'Total casualties, change' = VAR y = MAX(dim_date[year]) VAR cur = CALCULATE([Total casualties], REMOVEFILTERS(dim_date), dim_date[year] = y) VAR prev = CALCULATE([Total casualties], REMOVEFILTERS(dim_date), dim_date[year] = y - 1) RETURN IF(ISBLANK(prev), "First year of data", FORMAT(DIVIDE(cur - prev, prev), "+0.0%;-0.0%;0.0%") & " on " & (y - 1))
 
 	measure 'Total casualties, colour' = VAR y = MAX(dim_date[year]) VAR cur = CALCULATE([Total casualties], REMOVEFILTERS(dim_date), dim_date[year] = y) VAR prev = CALCULATE([Total casualties], REMOVEFILTERS(dim_date), dim_date[year] = y - 1) RETURN IF(ISBLANK(prev), "#9FB0D8", IF(cur > prev, "#FF8094", "#3CD3B4"))
 
-	measure 'Seriously hurt, change' = VAR y = MAX(dim_date[year]) VAR cur = CALCULATE([Seriously hurt], REMOVEFILTERS(dim_date), dim_date[year] = y) VAR prev = CALCULATE([Seriously hurt], REMOVEFILTERS(dim_date), dim_date[year] = y - 1) RETURN IF(ISBLANK(prev), "First year of data", y & ": " & FORMAT(DIVIDE(cur - prev, prev), "+0.0%;-0.0%;0.0%") & " on " & (y - 1))
+	measure 'Seriously hurt, change' = VAR y = MAX(dim_date[year]) VAR cur = CALCULATE([Seriously hurt], REMOVEFILTERS(dim_date), dim_date[year] = y) VAR prev = CALCULATE([Seriously hurt], REMOVEFILTERS(dim_date), dim_date[year] = y - 1) RETURN IF(ISBLANK(prev), "First year of data", FORMAT(DIVIDE(cur - prev, prev), "+0.0%;-0.0%;0.0%") & " on " & (y - 1))
 
 	measure 'Seriously hurt, colour' = VAR y = MAX(dim_date[year]) VAR cur = CALCULATE([Seriously hurt], REMOVEFILTERS(dim_date), dim_date[year] = y) VAR prev = CALCULATE([Seriously hurt], REMOVEFILTERS(dim_date), dim_date[year] = y - 1) RETURN IF(ISBLANK(prev), "#9FB0D8", IF(cur > prev, "#FF8094", "#3CD3B4"))
 
-	measure 'Deaths, change' = VAR y = MAX(dim_date[year]) VAR cur = CALCULATE([Deaths], REMOVEFILTERS(dim_date), dim_date[year] = y) VAR prev = CALCULATE([Deaths], REMOVEFILTERS(dim_date), dim_date[year] = y - 1) RETURN IF(ISBLANK(prev), "First year of data", y & ": " & FORMAT(DIVIDE(cur - prev, prev), "+0.0%;-0.0%;0.0%") & " on " & (y - 1))
+	measure 'Deaths, change' = VAR y = MAX(dim_date[year]) VAR cur = CALCULATE([Deaths], REMOVEFILTERS(dim_date), dim_date[year] = y) VAR prev = CALCULATE([Deaths], REMOVEFILTERS(dim_date), dim_date[year] = y - 1) RETURN IF(ISBLANK(prev), "First year of data", FORMAT(DIVIDE(cur - prev, prev), "+0.0%;-0.0%;0.0%") & " on " & (y - 1))
 
 	measure 'Deaths, colour' = VAR y = MAX(dim_date[year]) VAR cur = CALCULATE([Deaths], REMOVEFILTERS(dim_date), dim_date[year] = y) VAR prev = CALCULATE([Deaths], REMOVEFILTERS(dim_date), dim_date[year] = y - 1) RETURN IF(ISBLANK(prev), "#9FB0D8", IF(cur > prev, "#FF8094", "#3CD3B4"))
 

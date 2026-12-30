@@ -2,74 +2,52 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "vehicles13",
   "position": {
-    "x": 196,
-    "y": 92,
-    "width": 401,
-    "height": 346,
+    "x": 1228,
+    "y": 4,
+    "width": 196,
+    "height": 80,
     "z": 1300,
     "tabOrder": 1300
   },
   "visual": {
-    "visualType": "clusteredBarChart",
+    "visualType": "slicer",
     "query": {
       "queryState": {
-        "Category": {
+        "Values": {
           "projections": [
             {
               "field": {
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "fact_vehicle"
+                      "Entity": "dim_area"
                     }
                   },
-                  "Property": "vehicle_type"
+                  "Property": "region"
                 }
               },
-              "queryRef": "fact_vehicle.vehicle_type",
-              "nativeQueryRef": "vehicle_type"
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "fact_vehicle"
-                    }
-                  },
-                  "Property": "Total vehicles"
-                }
-              },
-              "queryRef": "fact_vehicle.Total vehicles",
-              "nativeQueryRef": "Total vehicles"
+              "queryRef": "dim_area.region",
+              "nativeQueryRef": "region"
             }
           ]
         }
-      },
-      "sortDefinition": {
-        "sort": [
-          {
-            "field": {
-              "Measure": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "fact_vehicle"
-                  }
-                },
-                "Property": "Total vehicles"
-              }
-            },
-            "direction": "Descending"
-          }
-        ]
       }
     },
     "objects": {
-      "legend": [
+      "data": [
+        {
+          "properties": {
+            "mode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Dropdown'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "header": [
         {
           "properties": {
             "show": {
@@ -78,28 +56,14 @@
                   "Value": "false"
                 }
               }
-            },
-            "position": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Top'"
-                }
-              }
             }
           }
         }
       ],
-      "labels": [
+      "items": [
         {
           "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "color": {
+            "fontColor": {
               "solid": {
                 "color": {
                   "expr": {
@@ -109,61 +73,22 @@
                   }
                 }
               }
-            }
-          }
-        }
-      ],
-      "dataPoint": [
-        {
-          "properties": {
-            "defaultColor": {
+            },
+            "background": {
               "solid": {
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#2F9BEA'"
+                      "Value": "'#1C2450'"
                     }
                   }
                 }
               }
-            }
-          }
-        }
-      ],
-      "categoryAxis": [
-        {
-          "properties": {
-            "maxMarginFactor": {
-              "expr": {
-                "Literal": {
-                  "Value": "45L"
-                }
-              }
             },
-            "innerPadding": {
+            "textSize": {
               "expr": {
                 "Literal": {
-                  "Value": "25L"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "valueAxis": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "gridlineShow": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
+                  "Value": "10D"
                 }
               }
             }
@@ -185,7 +110,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Vehicles in crashes'"
+                  "Value": "'Region'"
                 }
               }
             },
@@ -194,15 +119,66 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#EAF0FF'"
+                      "Value": "'#9FB0D8'"
                     }
                   }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }
           }
         }
       ]
+    },
+    "syncGroup": {
+      "groupName": "Region",
+      "fieldChanges": true,
+      "filterChanges": true
     },
     "drillFilterOtherVisuals": true
   }

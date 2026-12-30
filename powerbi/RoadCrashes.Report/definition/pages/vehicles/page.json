@@ -14,7 +14,7 @@
               "name": {
                 "expr": {
                   "Literal": {
-                    "Value": "'vehicles.jpg'"
+                    "Value": "'background.jpg'"
                   }
                 }
               },
@@ -23,7 +23,7 @@
                   "ResourcePackageItem": {
                     "PackageName": "RegisteredResources",
                     "PackageType": 1,
-                    "ItemName": "vehicles.jpg"
+                    "ItemName": "background.jpg"
                   }
                 }
               },

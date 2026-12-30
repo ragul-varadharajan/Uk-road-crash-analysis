@@ -2,107 +2,23 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "overview30",
   "position": {
-    "x": 1126,
-    "y": 216,
-    "width": 298,
-    "height": 284,
+    "x": 1188,
+    "y": 92,
+    "width": 236,
+    "height": 164,
     "z": 3000,
     "tabOrder": 3000
   },
   "visual": {
-    "visualType": "donutChart",
-    "query": {
-      "queryState": {
-        "Category": {
-          "projections": [
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "fact_casualty"
-                    }
-                  },
-                  "Property": "casualty_class"
-                }
-              },
-              "queryRef": "fact_casualty.casualty_class",
-              "nativeQueryRef": "casualty_class"
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "fact_casualty"
-                    }
-                  },
-                  "Property": "Deaths"
-                }
-              },
-              "queryRef": "fact_casualty.Deaths",
-              "nativeQueryRef": "Deaths"
-            }
-          ]
-        }
-      }
-    },
+    "visualType": "image",
     "objects": {
-      "legend": [
+      "general": [
         {
           "properties": {
-            "show": {
+            "imageUrl": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "labels": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "labelStyle": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Category, percent of total'"
-                }
-              }
-            },
-            "color": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#EAF0FF'"
-                    }
-                  }
-                }
-              }
-            }
-          }
-        }
-      ],
-      "slices": [
-        {
-          "properties": {
-            "innerRadiusRatio": {
-              "expr": {
-                "Literal": {
-                  "Value": "65L"
+                  "Value": "'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0NzIiIGhlaWdodD0iMzI4IiB2aWV3Qm94PSIwIDAgMjM2IDE2NCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzFCMjM1MCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzE0MUEzQiIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJoIj48c3RvcCBzdG9wLWNvbG9yPSIjMkY5QkVBIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNUE2REYwIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3QgeD0iLjUiIHk9Ii41IiB3aWR0aD0iMjM1IiBoZWlnaHQ9IjE2MyIgcng9IjEyIiBmaWxsPSJ1cmwoI2cpIiBzdHJva2U9IiMyQTM0NjYiLz48cmVjdCB5PSIxMiIgd2lkdGg9IjQiIGhlaWdodD0iMTQwIiByeD0iMiIgZmlsbD0iIzE4QUU5MyIvPjx0ZXh0IHg9IjE2IiB5PSIyNiIgZm9udC1mYW1pbHk9IlNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjQzZEMkYwIj5GYXRhbCBwZXIgMSwwMDA8L3RleHQ+PHJlY3QgeD0iMTkyIiB5PSIxMCIgd2lkdGg9IjM0IiBoZWlnaHQ9IjM0IiByeD0iOSIgZmlsbD0iIzE4QUU5MyIgZmlsbC1vcGFjaXR5PSIuMiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE5OS41IDE3LjUpIHNjYWxlKDAuNzkxNjY2NjY2NjY2NjY2NikiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE4QUU5MyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPgogIDxwYXRoIGQ9Ik03IDE4di02YTUgNSAwIDEgMSAxMCAwdjYiIC8+CiAgPHBhdGggZD0iTTUgMjFhMSAxIDAgMCAwIDEgMWgxMmExIDEgMCAwIDAgMS0xdi0xYTIgMiAwIDAgMC0yLTJIN2EyIDIgMCAwIDAtMiAyeiIgLz4KICA8cGF0aCBkPSJNMjEgMTJoMSIgLz4KICA8cGF0aCBkPSJNMTguNSA0LjUgMTggNSIgLz4KICA8cGF0aCBkPSJNMiAxMmgxIiAvPgogIDxwYXRoIGQ9Ik0xMiAydjEiIC8+CiAgPHBhdGggZD0ibTQuOTI5IDQuOTI5LjcwNy43MDciIC8+CiAgPHBhdGggZD0iTTEyIDEydjYiIC8+CjwvZz48L3N2Zz4='"
                 }
               }
             }
@@ -117,25 +33,80 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "false"
                 }
               }
-            },
-            "text": {
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
               "expr": {
                 "Literal": {
-                  "Value": "'Who was killed'"
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
                 }
               }
             },
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#EAF0FF'"
-                    }
-                  }
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
                 }
               }
             }

@@ -2,109 +2,45 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "roads11",
   "position": {
-    "x": 900,
-    "y": 22,
-    "width": 316,
-    "height": 48,
+    "x": 190,
+    "y": 6,
+    "width": 700,
+    "height": 78,
     "z": 1100,
     "tabOrder": 1100
   },
   "visual": {
-    "visualType": "slicer",
-    "query": {
-      "queryState": {
-        "Values": {
-          "projections": [
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "dim_date"
-                    }
-                  },
-                  "Property": "year"
-                }
-              },
-              "queryRef": "dim_date.year",
-              "nativeQueryRef": "year"
-            }
-          ]
-        }
-      }
-    },
+    "visualType": "textbox",
     "objects": {
-      "data": [
-        {
-          "properties": {
-            "mode": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Basic'"
-                }
-              }
-            }
-          }
-        }
-      ],
       "general": [
         {
           "properties": {
-            "orientation": {
-              "expr": {
-                "Literal": {
-                  "Value": "1D"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "header": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "items": [
-        {
-          "properties": {
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#EAF0FF'"
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Roads and conditions",
+                    "textStyle": {
+                      "fontSize": "20pt",
+                      "color": "#EAF0FF",
+                      "fontFamily": "Segoe UI Semibold"
                     }
                   }
-                }
-              }
-            },
-            "background": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#1C2450'"
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Fast rural roads and unlit roads are the deadliest. Crashes in rain are about as deadly as in fine weather.",
+                    "textStyle": {
+                      "fontSize": "10.5pt",
+                      "color": "#9FB0D8",
+                      "fontFamily": "Segoe UI"
                     }
                   }
-                }
+                ]
               }
-            },
-            "textSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "10D"
-                }
-              }
-            }
+            ]
           }
         }
       ]
@@ -148,12 +84,20 @@
             }
           }
         }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
       ]
-    },
-    "syncGroup": {
-      "groupName": "Year",
-      "fieldChanges": true,
-      "filterChanges": true
     },
     "drillFilterOtherVisuals": true
   }

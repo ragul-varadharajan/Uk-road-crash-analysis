@@ -2,10 +2,10 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "overview19",
   "position": {
-    "x": 696,
-    "y": 120,
-    "width": 128,
-    "height": 44,
+    "x": 450,
+    "y": 124,
+    "width": 118,
+    "height": 42,
     "z": 1900,
     "tabOrder": 1900
   },
@@ -23,11 +23,11 @@
                       "Entity": "fact_casualty"
                     }
                   },
-                  "Property": "Seriously hurt"
+                  "Property": "Total casualties"
                 }
               },
-              "queryRef": "fact_casualty.Seriously hurt",
-              "nativeQueryRef": "Seriously hurt"
+              "queryRef": "fact_casualty.Total casualties",
+              "nativeQueryRef": "Total casualties"
             }
           ]
         }
@@ -113,6 +113,53 @@
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
                 }
               }
             }

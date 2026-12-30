@@ -2,57 +2,121 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "wales17",
   "position": {
-    "x": 1023,
+    "x": 196,
     "y": 532,
-    "width": 401,
+    "width": 815,
     "height": 266,
     "z": 1700,
     "tabOrder": 1700
   },
   "visual": {
-    "visualType": "textbox",
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "wales_20mph"
+                    }
+                  },
+                  "Property": "month_start"
+                }
+              },
+              "queryRef": "wales_20mph.month_start",
+              "nativeQueryRef": "month_start"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "wales_20mph"
+                    }
+                  },
+                  "Property": "Wales crashes, 20 and 30 mph roads"
+                }
+              },
+              "queryRef": "wales_20mph.Wales crashes, 20 and 30 mph roads",
+              "nativeQueryRef": "Wales crashes, 20 and 30 mph roads"
+            }
+          ]
+        }
+      }
+    },
     "objects": {
-      "general": [
+      "legend": [
         {
           "properties": {
-            "paragraphs": [
-              {
-                "textRuns": [
-                  {
-                    "value": "How sure is this?",
-                    "textStyle": {
-                      "fontSize": "12pt",
-                      "color": "#7FD0FF",
-                      "fontFamily": "Segoe UI Semibold"
-                    }
-                  }
-                ]
-              },
-              {
-                "textRuns": [
-                  {
-                    "value": "On faster roads Wales fell 2.9% and England 2.0%, so the drop is specific to the slower roads.",
-                    "textStyle": {
-                      "fontSize": "10.5pt",
-                      "color": "#EAF0FF",
-                      "fontFamily": "Segoe UI"
-                    }
-                  }
-                ]
-              },
-              {
-                "textRuns": [
-                  {
-                    "value": "This is strong evidence but not proof. Traffic or crash reporting may have changed too.",
-                    "textStyle": {
-                      "fontSize": "10.5pt",
-                      "color": "#EAF0FF",
-                      "fontFamily": "Segoe UI"
-                    }
-                  }
-                ]
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
               }
-            ]
+            },
+            "position": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Top'"
+                }
+              }
+            },
+            "showTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "labels": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#EAF0FF'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dataPoint": [
+        {
+          "properties": {
+            "defaultColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F2506E'"
+                    }
+                  }
+                }
+              }
+            }
           }
         }
       ]
@@ -64,7 +128,25 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Wales: crashes each month on 20 and 30 mph roads'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#EAF0FF'"
+                    }
+                  }
                 }
               }
             }

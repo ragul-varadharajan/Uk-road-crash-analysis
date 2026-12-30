@@ -2,76 +2,23 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "overview22",
   "position": {
-    "x": 944,
-    "y": 120,
-    "width": 128,
-    "height": 44,
+    "x": 692,
+    "y": 92,
+    "width": 236,
+    "height": 164,
     "z": 2200,
     "tabOrder": 2200
   },
   "visual": {
-    "visualType": "card",
-    "query": {
-      "queryState": {
-        "Values": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "fact_casualty"
-                    }
-                  },
-                  "Property": "Deaths"
-                }
-              },
-              "queryRef": "fact_casualty.Deaths",
-              "nativeQueryRef": "Deaths"
-            }
-          ]
-        }
-      }
-    },
+    "visualType": "image",
     "objects": {
-      "categoryLabels": [
+      "general": [
         {
           "properties": {
-            "show": {
+            "imageUrl": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "labels": [
-        {
-          "properties": {
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "20D"
-                }
-              }
-            },
-            "color": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#EAF0FF'"
-                    }
-                  }
-                }
-              }
-            },
-            "labelDisplayUnits": {
-              "expr": {
-                "Literal": {
-                  "Value": "1D"
+                  "Value": "'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0NzIiIGhlaWdodD0iMzI4IiB2aWV3Qm94PSIwIDAgMjM2IDE2NCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzFCMjM1MCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzE0MUEzQiIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJoIj48c3RvcCBzdG9wLWNvbG9yPSIjMkY5QkVBIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNUE2REYwIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3QgeD0iLjUiIHk9Ii41IiB3aWR0aD0iMjM1IiBoZWlnaHQ9IjE2MyIgcng9IjEyIiBmaWxsPSJ1cmwoI2cpIiBzdHJva2U9IiMyQTM0NjYiLz48cmVjdCB5PSIxMiIgd2lkdGg9IjQiIGhlaWdodD0iMTQwIiByeD0iMiIgZmlsbD0iI0M5OEEwQSIvPjx0ZXh0IHg9IjE2IiB5PSIyNiIgZm9udC1mYW1pbHk9IlNlZ29lIFVJLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjQzZEMkYwIj5TZXJpb3VzbHkgaHVydDwvdGV4dD48cmVjdCB4PSIxOTIiIHk9IjEwIiB3aWR0aD0iMzQiIGhlaWdodD0iMzQiIHJ4PSI5IiBmaWxsPSIjQzk4QTBBIiBmaWxsLW9wYWNpdHk9Ii4yIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTk5LjUgMTcuNSkgc2NhbGUoMC43OTE2NjY2NjY2NjY2NjY2KSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjQzk4QTBBIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CiAgPHBhdGggZD0iTTEwIDEwSDYiIC8+CiAgPHBhdGggZD0iTTE0IDE4VjZhMiAyIDAgMCAwLTItMkg0YTIgMiAwIDAgMC0yIDJ2MTFhMSAxIDAgMCAwIDEgMWgyIiAvPgogIDxwYXRoIGQ9Ik0xOSAxOGgyYTEgMSAwIDAgMCAxLTF2LTMuMjhhMSAxIDAgMCAwLS42ODQtLjk0OGwtMS45MjMtLjY0MWExIDEgMCAwIDEtLjU3OC0uNTAybC0xLjUzOS0zLjA3NkExIDEgMCAwIDAgMTYuMzgyIDhIMTQiIC8+CiAgPHBhdGggZD0iTTggOHY0IiAvPgogIDxwYXRoIGQ9Ik05IDE4aDYiIC8+CiAgPGNpcmNsZSBjeD0iMTciIGN5PSIxOCIgcj0iMiIgLz4KICA8Y2lyY2xlIGN4PSI3IiBjeT0iMTgiIHI9IjIiIC8+CjwvZz48L3N2Zz4='"
                 }
               }
             }
@@ -113,6 +60,53 @@
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
                 }
               }
             }

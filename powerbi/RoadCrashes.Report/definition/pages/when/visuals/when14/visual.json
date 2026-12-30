@@ -3,17 +3,35 @@
   "name": "when14",
   "position": {
     "x": 196,
-    "y": 400,
-    "width": 505,
-    "height": 398,
+    "y": 92,
+    "width": 1228,
+    "height": 296,
     "z": 1400,
     "tabOrder": 1400
   },
   "visual": {
-    "visualType": "clusteredColumnChart",
+    "visualType": "pivotTable",
     "query": {
       "queryState": {
-        "Category": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_date"
+                    }
+                  },
+                  "Property": "weekday"
+                }
+              },
+              "queryRef": "dim_date.weekday",
+              "nativeQueryRef": "weekday"
+            }
+          ]
+        },
+        "Columns": {
           "projections": [
             {
               "field": {
@@ -31,7 +49,7 @@
             }
           ]
         },
-        "Y": {
+        "Values": {
           "projections": [
             {
               "field": {
@@ -41,85 +59,63 @@
                       "Entity": "fact_collision"
                     }
                   },
-                  "Property": "Total crashes"
+                  "Property": "Fatal per 1,000 crashes"
                 }
               },
-              "queryRef": "fact_collision.Total crashes",
-              "nativeQueryRef": "Total crashes"
+              "queryRef": "fact_collision.Fatal per 1,000 crashes",
+              "nativeQueryRef": "Fatal per 1,000 crashes"
             }
           ]
         }
       }
     },
     "objects": {
-      "legend": [
+      "values": [
         {
           "properties": {
-            "show": {
+            "backColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "fact_collision"
+                        }
+                      },
+                      "Property": "Heat colour"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "data": [
+              {
+                "dataViewWildcard": {
+                  "matchingOption": 1
+                }
+              }
+            ],
+            "metadata": "fact_collision.Fatal per 1,000 crashes"
+          }
+        }
+      ],
+      "subTotals": [
+        {
+          "properties": {
+            "rowSubtotals": {
               "expr": {
                 "Literal": {
                   "Value": "false"
                 }
               }
             },
-            "position": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Top'"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "labels": [
-        {
-          "properties": {
-            "show": {
+            "columnSubtotals": {
               "expr": {
                 "Literal": {
                   "Value": "false"
-                }
-              }
-            },
-            "color": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#EAF0FF'"
-                    }
-                  }
-                }
-              }
-            }
-          }
-        }
-      ],
-      "dataPoint": [
-        {
-          "properties": {
-            "defaultColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#2F9BEA'"
-                    }
-                  }
-                }
-              }
-            }
-          }
-        }
-      ],
-      "categoryAxis": [
-        {
-          "properties": {
-            "axisType": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Categorical'"
                 }
               }
             }
@@ -141,7 +137,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Number of crashes by hour'"
+                  "Value": "'Fatal crashes per 1,000 crashes, by day and hour (brighter is deadlier)'"
                 }
               }
             },

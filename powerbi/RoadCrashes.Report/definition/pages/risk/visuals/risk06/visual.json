@@ -3,7 +3,7 @@
   "name": "risk06",
   "position": {
     "x": 8,
-    "y": 364,
+    "y": 312,
     "width": 164,
     "height": 44,
     "z": 600,
@@ -92,6 +92,19 @@
           }
         }
       ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
       "visualLink": [
         {
           "properties": {
@@ -112,7 +125,7 @@
             "navigationSection": {
               "expr": {
                 "Literal": {
-                  "Value": "'vehicles'"
+                  "Value": "'people'"
                 }
               }
             }

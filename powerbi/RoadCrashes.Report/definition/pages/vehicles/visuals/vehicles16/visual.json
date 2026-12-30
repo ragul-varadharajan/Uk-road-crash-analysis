@@ -2,18 +2,18 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "vehicles16",
   "position": {
-    "x": 196,
-    "y": 450,
-    "width": 815,
-    "height": 348,
+    "x": 1023,
+    "y": 92,
+    "width": 401,
+    "height": 346,
     "z": 1600,
     "tabOrder": 1600
   },
   "visual": {
-    "visualType": "treemap",
+    "visualType": "clusteredColumnChart",
     "query": {
       "queryState": {
-        "Group": {
+        "Category": {
           "projections": [
             {
               "field": {
@@ -23,15 +23,15 @@
                       "Entity": "fact_vehicle"
                     }
                   },
-                  "Property": "manoeuvre"
+                  "Property": "driver_age_band"
                 }
               },
-              "queryRef": "fact_vehicle.manoeuvre",
-              "nativeQueryRef": "manoeuvre"
+              "queryRef": "fact_vehicle.driver_age_band",
+              "nativeQueryRef": "driver_age_band"
             }
           ]
         },
-        "Values": {
+        "Y": {
           "projections": [
             {
               "field": {
@@ -41,11 +41,11 @@
                       "Entity": "fact_vehicle"
                     }
                   },
-                  "Property": "Vehicles in fatal crashes"
+                  "Property": "Per 1,000 drivers (known age)"
                 }
               },
-              "queryRef": "fact_vehicle.Vehicles in fatal crashes",
-              "nativeQueryRef": "Vehicles in fatal crashes"
+              "queryRef": "fact_vehicle.Per 1,000 drivers (known age)",
+              "nativeQueryRef": "Per 1,000 drivers (known age)"
             }
           ]
         }
@@ -56,6 +56,20 @@
         {
           "properties": {
             "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "position": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Top'"
+                }
+              }
+            },
+            "showTitle": {
               "expr": {
                 "Literal": {
                   "Value": "false"
@@ -74,17 +88,32 @@
                   "Value": "true"
                 }
               }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#EAF0FF'"
+                    }
+                  }
+                }
+              }
             }
           }
         }
       ],
-      "categoryLabels": [
+      "dataPoint": [
         {
           "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
+            "defaultColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#C98A0A'"
+                    }
+                  }
                 }
               }
             }
@@ -106,7 +135,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'What vehicles in fatal crashes were doing'"
+                  "Value": "'In a fatal crash, per 1,000 drivers, by age'"
                 }
               }
             },

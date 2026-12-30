@@ -2,57 +2,52 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "roads13",
   "position": {
-    "x": 196,
-    "y": 92,
-    "width": 401,
-    "height": 346,
+    "x": 1228,
+    "y": 4,
+    "width": 196,
+    "height": 80,
     "z": 1300,
     "tabOrder": 1300
   },
   "visual": {
-    "visualType": "clusteredColumnChart",
+    "visualType": "slicer",
     "query": {
       "queryState": {
-        "Category": {
+        "Values": {
           "projections": [
             {
               "field": {
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "dim_road"
+                      "Entity": "dim_area"
                     }
                   },
-                  "Property": "speed_limit"
+                  "Property": "region"
                 }
               },
-              "queryRef": "dim_road.speed_limit",
-              "nativeQueryRef": "speed_limit"
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "fact_collision"
-                    }
-                  },
-                  "Property": "Fatal per 1,000 crashes"
-                }
-              },
-              "queryRef": "fact_collision.Fatal per 1,000 crashes",
-              "nativeQueryRef": "Fatal per 1,000 crashes"
+              "queryRef": "dim_area.region",
+              "nativeQueryRef": "region"
             }
           ]
         }
       }
     },
     "objects": {
-      "legend": [
+      "data": [
+        {
+          "properties": {
+            "mode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Dropdown'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "header": [
         {
           "properties": {
             "show": {
@@ -61,28 +56,14 @@
                   "Value": "false"
                 }
               }
-            },
-            "position": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Top'"
-                }
-              }
             }
           }
         }
       ],
-      "labels": [
+      "items": [
         {
           "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "color": {
+            "fontColor": {
               "solid": {
                 "color": {
                   "expr": {
@@ -92,34 +73,22 @@
                   }
                 }
               }
-            }
-          }
-        }
-      ],
-      "dataPoint": [
-        {
-          "properties": {
-            "defaultColor": {
+            },
+            "background": {
               "solid": {
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#F2506E'"
+                      "Value": "'#1C2450'"
                     }
                   }
                 }
               }
-            }
-          }
-        }
-      ],
-      "categoryAxis": [
-        {
-          "properties": {
-            "axisType": {
+            },
+            "textSize": {
               "expr": {
                 "Literal": {
-                  "Value": "'Categorical'"
+                  "Value": "10D"
                 }
               }
             }
@@ -141,7 +110,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Fatal crashes per 1,000, by speed limit'"
+                  "Value": "'Region'"
                 }
               }
             },
@@ -150,15 +119,66 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#EAF0FF'"
+                      "Value": "'#9FB0D8'"
                     }
                   }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }
           }
         }
       ]
+    },
+    "syncGroup": {
+      "groupName": "Region",
+      "fieldChanges": true,
+      "filterChanges": true
     },
     "drillFilterOtherVisuals": true
   }

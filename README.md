@@ -49,7 +49,7 @@ Open [`powerbi/RoadCrashes.pbip`](powerbi) in Power BI Desktop and press **Refre
 
 It has a star schema with three fact tables, and pages for the overview, time, place, roads and conditions, people, vehicles, Wales 20 mph, risk factors and data cleaning. Use the menu on the left to move around (hold **Ctrl** while clicking in Power BI Desktop), and the year and region filters at the top.
 
-The page backgrounds are drawn by `scripts/backgrounds.js`, with icons from [Lucide](https://lucide.dev).
+The icons are from [Lucide](https://lucide.dev).
 
 ## Run it yourself
 

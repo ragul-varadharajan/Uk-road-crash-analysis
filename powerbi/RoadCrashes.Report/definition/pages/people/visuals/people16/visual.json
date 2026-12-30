@@ -2,15 +2,15 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "people16",
   "position": {
-    "x": 196,
-    "y": 450,
-    "width": 608,
-    "height": 348,
+    "x": 1126,
+    "y": 92,
+    "width": 298,
+    "height": 346,
     "z": 1600,
     "tabOrder": 1600
   },
   "visual": {
-    "visualType": "clusteredColumnChart",
+    "visualType": "donutChart",
     "query": {
       "queryState": {
         "Category": {
@@ -23,11 +23,11 @@
                       "Entity": "fact_casualty"
                     }
                   },
-                  "Property": "deprivation_decile"
+                  "Property": "road_group"
                 }
               },
-              "queryRef": "fact_casualty.deprivation_decile",
-              "nativeQueryRef": "deprivation_decile"
+              "queryRef": "fact_casualty.road_group",
+              "nativeQueryRef": "road_group"
             }
           ]
         },
@@ -41,11 +41,11 @@
                       "Entity": "fact_casualty"
                     }
                   },
-                  "Property": "Casualties in England by home area"
+                  "Property": "Deaths"
                 }
               },
-              "queryRef": "fact_casualty.Casualties in England by home area",
-              "nativeQueryRef": "Casualties in England by home area"
+              "queryRef": "fact_casualty.Deaths",
+              "nativeQueryRef": "Deaths"
             }
           ]
         }
@@ -58,7 +58,7 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
                 }
               }
             },
@@ -66,6 +66,13 @@
               "expr": {
                 "Literal": {
                   "Value": "'Top'"
+                }
+              }
+            },
+            "showTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }
@@ -79,6 +86,13 @@
               "expr": {
                 "Literal": {
                   "Value": "true"
+                }
+              }
+            },
+            "labelStyle": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Percent of total'"
                 }
               }
             },
@@ -96,30 +110,13 @@
           }
         }
       ],
-      "dataPoint": [
+      "slices": [
         {
           "properties": {
-            "defaultColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#9A7BF5'"
-                    }
-                  }
-                }
-              }
-            }
-          }
-        }
-      ],
-      "categoryAxis": [
-        {
-          "properties": {
-            "axisType": {
+            "innerRadiusRatio": {
               "expr": {
                 "Literal": {
-                  "Value": "'Categorical'"
+                  "Value": "65L"
                 }
               }
             }
@@ -141,7 +138,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'People hurt, by home area (1 = most deprived tenth, England)'"
+                  "Value": "'Deaths, by how they were travelling'"
                 }
               }
             },

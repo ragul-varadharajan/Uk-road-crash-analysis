@@ -2,10 +2,10 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "roads12",
   "position": {
-    "x": 1228,
-    "y": 4,
-    "width": 196,
-    "height": 80,
+    "x": 900,
+    "y": 22,
+    "width": 316,
+    "height": 48,
     "z": 1200,
     "tabOrder": 1200
   },
@@ -20,14 +20,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "dim_area"
+                      "Entity": "dim_date"
                     }
                   },
-                  "Property": "region"
+                  "Property": "year"
                 }
               },
-              "queryRef": "dim_area.region",
-              "nativeQueryRef": "region"
+              "queryRef": "dim_date.year",
+              "nativeQueryRef": "year"
             }
           ]
         }
@@ -40,7 +40,20 @@
             "mode": {
               "expr": {
                 "Literal": {
-                  "Value": "'Dropdown'"
+                  "Value": "'Basic'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "orientation": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
                 }
               }
             }
@@ -103,32 +116,7 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "text": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Region'"
-                }
-              }
-            },
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#9FB0D8'"
-                    }
-                  }
-                }
-              }
-            },
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "10D"
+                  "Value": "false"
                 }
               }
             }
@@ -160,10 +148,23 @@
             }
           }
         }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
       ]
     },
     "syncGroup": {
-      "groupName": "Region",
+      "groupName": "Year",
       "fieldChanges": true,
       "filterChanges": true
     },

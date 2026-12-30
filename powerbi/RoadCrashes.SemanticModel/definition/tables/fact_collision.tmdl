@@ -34,11 +34,11 @@ table fact_collision
 
 	measure 'Map colour' = VAR v = [Total crashes] RETURN SWITCH(TRUE(), ISBLANK(v), "#151B3D", v < 20, "#27478A", v < 100, "#2F6FC0", v < 400, "#2F9BEA", v < 1500, "#7FD0FF", "#F4FBFF")
 
-	measure 'Total crashes, change' = VAR y = MAX(dim_date[year]) VAR cur = CALCULATE([Total crashes], REMOVEFILTERS(dim_date), dim_date[year] = y) VAR prev = CALCULATE([Total crashes], REMOVEFILTERS(dim_date), dim_date[year] = y - 1) RETURN IF(ISBLANK(prev), "First year of data", y & ": " & FORMAT(DIVIDE(cur - prev, prev), "+0.0%;-0.0%;0.0%") & " on " & (y - 1))
+	measure 'Total crashes, change' = VAR y = MAX(dim_date[year]) VAR cur = CALCULATE([Total crashes], REMOVEFILTERS(dim_date), dim_date[year] = y) VAR prev = CALCULATE([Total crashes], REMOVEFILTERS(dim_date), dim_date[year] = y - 1) RETURN IF(ISBLANK(prev), "First year of data", FORMAT(DIVIDE(cur - prev, prev), "+0.0%;-0.0%;0.0%") & " on " & (y - 1))
 
 	measure 'Total crashes, colour' = VAR y = MAX(dim_date[year]) VAR cur = CALCULATE([Total crashes], REMOVEFILTERS(dim_date), dim_date[year] = y) VAR prev = CALCULATE([Total crashes], REMOVEFILTERS(dim_date), dim_date[year] = y - 1) RETURN IF(ISBLANK(prev), "#9FB0D8", IF(cur > prev, "#FF8094", "#3CD3B4"))
 
-	measure 'Fatal per 1,000 crashes, change' = VAR y = MAX(dim_date[year]) VAR cur = CALCULATE([Fatal per 1,000 crashes], REMOVEFILTERS(dim_date), dim_date[year] = y) VAR prev = CALCULATE([Fatal per 1,000 crashes], REMOVEFILTERS(dim_date), dim_date[year] = y - 1) RETURN IF(ISBLANK(prev), "First year of data", y & ": " & FORMAT(DIVIDE(cur - prev, prev), "+0.0%;-0.0%;0.0%") & " on " & (y - 1))
+	measure 'Fatal per 1,000 crashes, change' = VAR y = MAX(dim_date[year]) VAR cur = CALCULATE([Fatal per 1,000 crashes], REMOVEFILTERS(dim_date), dim_date[year] = y) VAR prev = CALCULATE([Fatal per 1,000 crashes], REMOVEFILTERS(dim_date), dim_date[year] = y - 1) RETURN IF(ISBLANK(prev), "First year of data", FORMAT(DIVIDE(cur - prev, prev), "+0.0%;-0.0%;0.0%") & " on " & (y - 1))
 
 	measure 'Fatal per 1,000 crashes, colour' = VAR y = MAX(dim_date[year]) VAR cur = CALCULATE([Fatal per 1,000 crashes], REMOVEFILTERS(dim_date), dim_date[year] = y) VAR prev = CALCULATE([Fatal per 1,000 crashes], REMOVEFILTERS(dim_date), dim_date[year] = y - 1) RETURN IF(ISBLANK(prev), "#9FB0D8", IF(cur > prev, "#FF8094", "#3CD3B4"))
 

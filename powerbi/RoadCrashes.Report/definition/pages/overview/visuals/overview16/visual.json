@@ -2,10 +2,10 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "overview16",
   "position": {
-    "x": 448,
-    "y": 120,
-    "width": 128,
-    "height": 44,
+    "x": 320,
+    "y": 136,
+    "width": 106,
+    "height": 30,
     "z": 1600,
     "tabOrder": 1600
   },
@@ -20,14 +20,14 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "fact_casualty"
+                      "Entity": "fact_collision"
                     }
                   },
-                  "Property": "Total casualties"
+                  "Property": "Total crashes, change"
                 }
               },
-              "queryRef": "fact_casualty.Total casualties",
-              "nativeQueryRef": "Total casualties"
+              "queryRef": "fact_collision.Total crashes, change",
+              "nativeQueryRef": "Total crashes, change"
             }
           ]
         }
@@ -53,7 +53,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "20D"
+                  "Value": "10D"
                 }
               }
             },
@@ -61,8 +61,13 @@
               "solid": {
                 "color": {
                   "expr": {
-                    "Literal": {
-                      "Value": "'#EAF0FF'"
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "fact_collision"
+                        }
+                      },
+                      "Property": "Total crashes, colour"
                     }
                   }
                 }
@@ -113,6 +118,53 @@
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
                 }
               }
             }

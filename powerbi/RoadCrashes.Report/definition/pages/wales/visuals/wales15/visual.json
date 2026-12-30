@@ -2,7 +2,7 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "wales15",
   "position": {
-    "x": 816,
+    "x": 196,
     "y": 200,
     "width": 608,
     "height": 320,
@@ -41,11 +41,11 @@
                       "Entity": "wales_20mph"
                     }
                   },
-                  "Property": "Index, faster roads"
+                  "Property": "Index, 20 and 30 mph roads"
                 }
               },
-              "queryRef": "wales_20mph.Index, faster roads",
-              "nativeQueryRef": "Index, faster roads"
+              "queryRef": "wales_20mph.Index, 20 and 30 mph roads",
+              "nativeQueryRef": "Index, 20 and 30 mph roads"
             }
           ]
         },
@@ -84,6 +84,13 @@
               "expr": {
                 "Literal": {
                   "Value": "'Top'"
+                }
+              }
+            },
+            "showTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }
@@ -129,7 +136,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Faster roads: crashes in last 12 months (100 = before the change)'"
+                  "Value": "'20 and 30 mph roads: crashes in last 12 months (100 = before the change)'"
                 }
               }
             },

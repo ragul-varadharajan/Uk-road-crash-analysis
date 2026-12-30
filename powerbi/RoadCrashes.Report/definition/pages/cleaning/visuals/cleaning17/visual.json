@@ -3,9 +3,9 @@
   "name": "cleaning17",
   "position": {
     "x": 713,
-    "y": 522,
-    "width": 401,
-    "height": 276,
+    "y": 200,
+    "width": 711,
+    "height": 310,
     "z": 1700,
     "tabOrder": 1700
   },
@@ -20,63 +20,80 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "fill_test"
+                      "Entity": "cleaning_log"
                     }
                   },
                   "Property": "field"
                 }
               },
-              "queryRef": "fill_test.field",
+              "queryRef": "cleaning_log.field",
               "nativeQueryRef": "field",
               "displayName": "Field"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "cleaning_log"
+                    }
+                  },
+                  "Property": "Gaps before"
+                }
+              },
+              "queryRef": "cleaning_log.Gaps before",
+              "nativeQueryRef": "Gaps before",
+              "displayName": "Missing before"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "cleaning_log"
+                    }
+                  },
+                  "Property": "Still missing"
+                }
+              },
+              "queryRef": "cleaning_log.Still missing",
+              "nativeQueryRef": "Still missing",
+              "displayName": "Still missing"
             },
             {
               "field": {
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "fill_test"
+                      "Entity": "cleaning_log"
                     }
                   },
-                  "Property": "actual"
+                  "Property": "method"
                 }
               },
-              "queryRef": "fill_test.actual",
-              "nativeQueryRef": "actual",
-              "displayName": "Recorded value"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "fill_test"
-                    }
-                  },
-                  "Property": "Crashes tested"
-                }
-              },
-              "queryRef": "fill_test.Crashes tested",
-              "nativeQueryRef": "Crashes tested",
-              "displayName": "Tested"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "fill_test"
-                    }
-                  },
-                  "Property": "Correct %"
-                }
-              },
-              "queryRef": "fill_test.Correct %",
-              "nativeQueryRef": "Correct %",
-              "displayName": "Correct %"
+              "queryRef": "cleaning_log.method",
+              "nativeQueryRef": "method",
+              "displayName": "How it was handled"
             }
           ]
         }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "cleaning_log"
+                  }
+                },
+                "Property": "Gaps before"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
       }
     },
     "objects": {},
@@ -94,7 +111,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Testing the weather and road surface rule'"
+                  "Value": "'What was done to each field'"
                 }
               }
             },

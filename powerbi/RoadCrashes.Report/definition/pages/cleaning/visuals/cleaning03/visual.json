@@ -3,7 +3,7 @@
   "name": "cleaning03",
   "position": {
     "x": 8,
-    "y": 208,
+    "y": 156,
     "width": 164,
     "height": 44,
     "z": 300,
@@ -92,6 +92,19 @@
           }
         }
       ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
       "visualLink": [
         {
           "properties": {
@@ -112,7 +125,7 @@
             "navigationSection": {
               "expr": {
                 "Literal": {
-                  "Value": "'where'"
+                  "Value": "'when'"
                 }
               }
             }

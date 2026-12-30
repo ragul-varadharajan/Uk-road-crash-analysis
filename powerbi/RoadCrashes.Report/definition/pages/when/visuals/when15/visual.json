@@ -2,15 +2,15 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "when15",
   "position": {
-    "x": 713,
+    "x": 196,
     "y": 400,
-    "width": 401,
+    "width": 505,
     "height": 398,
     "z": 1500,
     "tabOrder": 1500
   },
   "visual": {
-    "visualType": "areaChart",
+    "visualType": "clusteredColumnChart",
     "query": {
       "queryState": {
         "Category": {
@@ -41,11 +41,11 @@
                       "Entity": "fact_collision"
                     }
                   },
-                  "Property": "Fatal per 1,000 crashes"
+                  "Property": "Total crashes"
                 }
               },
-              "queryRef": "fact_collision.Fatal per 1,000 crashes",
-              "nativeQueryRef": "Fatal per 1,000 crashes"
+              "queryRef": "fact_collision.Total crashes",
+              "nativeQueryRef": "Total crashes"
             }
           ]
         }
@@ -66,6 +66,13 @@
               "expr": {
                 "Literal": {
                   "Value": "'Top'"
+                }
+              }
+            },
+            "showTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }
@@ -104,7 +111,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#F2506E'"
+                      "Value": "'#2F9BEA'"
                     }
                   }
                 }
@@ -141,7 +148,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Fatal crashes per 1,000, by hour'"
+                  "Value": "'Number of crashes by hour'"
                 }
               }
             },

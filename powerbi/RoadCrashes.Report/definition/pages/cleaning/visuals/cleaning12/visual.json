@@ -2,7 +2,7 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "cleaning12",
   "position": {
-    "x": 506,
+    "x": 196,
     "y": 92,
     "width": 298,
     "height": 96,
@@ -19,10 +19,10 @@
               {
                 "textRuns": [
                   {
-                    "value": "92%",
+                    "value": "11,075",
                     "textStyle": {
                       "fontSize": "24pt",
-                      "color": "#18AE93",
+                      "color": "#2F9BEA",
                       "fontFamily": "Segoe UI Semibold"
                     }
                   }
@@ -31,7 +31,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "of weather right when tested",
+                    "value": "weather and road surface gaps filled",
                     "textStyle": {
                       "fontSize": "10.5pt",
                       "color": "#EAF0FF",

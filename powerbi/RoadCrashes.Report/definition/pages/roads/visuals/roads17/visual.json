@@ -2,15 +2,15 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "roads17",
   "position": {
-    "x": 196,
-    "y": 450,
-    "width": 401,
-    "height": 348,
+    "x": 1126,
+    "y": 92,
+    "width": 298,
+    "height": 346,
     "z": 1700,
     "tabOrder": 1700
   },
   "visual": {
-    "visualType": "clusteredBarChart",
+    "visualType": "donutChart",
     "query": {
       "queryState": {
         "Category": {
@@ -41,31 +41,14 @@
                       "Entity": "fact_collision"
                     }
                   },
-                  "Property": "Fatal per 1,000 (known light)"
+                  "Property": "Fatal crashes"
                 }
               },
-              "queryRef": "fact_collision.Fatal per 1,000 (known light)",
-              "nativeQueryRef": "Fatal per 1,000 (known light)"
+              "queryRef": "fact_collision.Fatal crashes",
+              "nativeQueryRef": "Fatal crashes"
             }
           ]
         }
-      },
-      "sortDefinition": {
-        "sort": [
-          {
-            "field": {
-              "Measure": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "fact_collision"
-                  }
-                },
-                "Property": "Fatal per 1,000 (known light)"
-              }
-            },
-            "direction": "Descending"
-          }
-        ]
       }
     },
     "objects": {
@@ -75,7 +58,7 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
                 }
               }
             },
@@ -83,6 +66,13 @@
               "expr": {
                 "Literal": {
                   "Value": "'Top'"
+                }
+              }
+            },
+            "showTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }
@@ -96,6 +86,13 @@
               "expr": {
                 "Literal": {
                   "Value": "true"
+                }
+              }
+            },
+            "labelStyle": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Percent of total'"
                 }
               }
             },
@@ -113,57 +110,13 @@
           }
         }
       ],
-      "dataPoint": [
+      "slices": [
         {
           "properties": {
-            "defaultColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#C98A0A'"
-                    }
-                  }
-                }
-              }
-            }
-          }
-        }
-      ],
-      "categoryAxis": [
-        {
-          "properties": {
-            "maxMarginFactor": {
+            "innerRadiusRatio": {
               "expr": {
                 "Literal": {
-                  "Value": "45L"
-                }
-              }
-            },
-            "innerPadding": {
-              "expr": {
-                "Literal": {
-                  "Value": "25L"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "valueAxis": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "gridlineShow": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
+                  "Value": "65L"
                 }
               }
             }
@@ -185,7 +138,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Fatal per 1,000 crashes, by light'"
+                  "Value": "'Fatal crashes, by light'"
                 }
               }
             },

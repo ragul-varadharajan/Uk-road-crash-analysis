@@ -2,10 +2,10 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "overview20",
   "position": {
-    "x": 696,
-    "y": 164,
-    "width": 144,
-    "height": 32,
+    "x": 568,
+    "y": 136,
+    "width": 106,
+    "height": 30,
     "z": 2000,
     "tabOrder": 2000
   },
@@ -23,11 +23,11 @@
                       "Entity": "fact_casualty"
                     }
                   },
-                  "Property": "Seriously hurt, change"
+                  "Property": "Total casualties, change"
                 }
               },
-              "queryRef": "fact_casualty.Seriously hurt, change",
-              "nativeQueryRef": "Seriously hurt, change"
+              "queryRef": "fact_casualty.Total casualties, change",
+              "nativeQueryRef": "Total casualties, change"
             }
           ]
         }
@@ -67,7 +67,7 @@
                           "Entity": "fact_casualty"
                         }
                       },
-                      "Property": "Seriously hurt, colour"
+                      "Property": "Total casualties, colour"
                     }
                   }
                 }
@@ -118,6 +118,53 @@
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
                 }
               }
             }

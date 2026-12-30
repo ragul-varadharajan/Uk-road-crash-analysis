@@ -3,7 +3,7 @@
   "name": "risk04",
   "position": {
     "x": 8,
-    "y": 260,
+    "y": 208,
     "width": 164,
     "height": 44,
     "z": 400,
@@ -92,6 +92,19 @@
           }
         }
       ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
       "visualLink": [
         {
           "properties": {
@@ -112,7 +125,7 @@
             "navigationSection": {
               "expr": {
                 "Literal": {
-                  "Value": "'roads'"
+                  "Value": "'where'"
                 }
               }
             }

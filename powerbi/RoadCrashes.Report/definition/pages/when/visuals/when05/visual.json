@@ -3,7 +3,7 @@
   "name": "when05",
   "position": {
     "x": 8,
-    "y": 312,
+    "y": 260,
     "width": 164,
     "height": 44,
     "z": 500,
@@ -92,6 +92,19 @@
           }
         }
       ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
       "visualLink": [
         {
           "properties": {
@@ -112,7 +125,7 @@
             "navigationSection": {
               "expr": {
                 "Literal": {
-                  "Value": "'people'"
+                  "Value": "'roads'"
                 }
               }
             }

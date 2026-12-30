@@ -35,48 +35,8 @@
           "type": "CustomTheme"
         },
         {
-          "name": "overview.jpg",
-          "path": "overview.jpg",
-          "type": "Image"
-        },
-        {
-          "name": "when.jpg",
-          "path": "when.jpg",
-          "type": "Image"
-        },
-        {
-          "name": "where.jpg",
-          "path": "where.jpg",
-          "type": "Image"
-        },
-        {
-          "name": "roads.jpg",
-          "path": "roads.jpg",
-          "type": "Image"
-        },
-        {
-          "name": "people.jpg",
-          "path": "people.jpg",
-          "type": "Image"
-        },
-        {
-          "name": "vehicles.jpg",
-          "path": "vehicles.jpg",
-          "type": "Image"
-        },
-        {
-          "name": "wales.jpg",
-          "path": "wales.jpg",
-          "type": "Image"
-        },
-        {
-          "name": "risk.jpg",
-          "path": "risk.jpg",
-          "type": "Image"
-        },
-        {
-          "name": "cleaning.jpg",
-          "path": "cleaning.jpg",
+          "name": "background.jpg",
+          "path": "background.jpg",
           "type": "Image"
         }
       ]

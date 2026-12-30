@@ -3,17 +3,35 @@
   "name": "roads15",
   "position": {
     "x": 609,
-    "y": 254,
+    "y": 92,
     "width": 505,
-    "height": 184,
+    "height": 150,
     "z": 1500,
     "tabOrder": 1500
   },
   "visual": {
-    "visualType": "hundredPercentStackedColumnChart",
+    "visualType": "pivotTable",
     "query": {
       "queryState": {
-        "Category": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_road"
+                    }
+                  },
+                  "Property": "urban_rural"
+                }
+              },
+              "queryRef": "dim_road.urban_rural",
+              "nativeQueryRef": "urban_rural"
+            }
+          ]
+        },
+        "Columns": {
           "projections": [
             {
               "field": {
@@ -31,7 +49,7 @@
             }
           ]
         },
-        "Y": {
+        "Values": {
           "projections": [
             {
               "field": {
@@ -41,86 +59,63 @@
                       "Entity": "fact_collision"
                     }
                   },
-                  "Property": "Fatal crashes"
+                  "Property": "Fatal per 1,000 crashes"
                 }
               },
-              "queryRef": "fact_collision.Fatal crashes",
-              "nativeQueryRef": "Fatal crashes"
-            }
-          ]
-        },
-        "Series": {
-          "projections": [
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "dim_road"
-                    }
-                  },
-                  "Property": "urban_rural"
-                }
-              },
-              "queryRef": "dim_road.urban_rural",
-              "nativeQueryRef": "urban_rural"
+              "queryRef": "fact_collision.Fatal per 1,000 crashes",
+              "nativeQueryRef": "Fatal per 1,000 crashes"
             }
           ]
         }
       }
     },
     "objects": {
-      "legend": [
+      "values": [
         {
           "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "position": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Top'"
+            "backColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "fact_collision"
+                        }
+                      },
+                      "Property": "Heat colour"
+                    }
+                  }
                 }
               }
             }
+          },
+          "selector": {
+            "data": [
+              {
+                "dataViewWildcard": {
+                  "matchingOption": 1
+                }
+              }
+            ],
+            "metadata": "fact_collision.Fatal per 1,000 crashes"
           }
         }
       ],
-      "labels": [
+      "subTotals": [
         {
           "properties": {
-            "show": {
+            "rowSubtotals": {
               "expr": {
                 "Literal": {
                   "Value": "false"
                 }
               }
             },
-            "color": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#EAF0FF'"
-                    }
-                  }
-                }
-              }
-            }
-          }
-        }
-      ],
-      "categoryAxis": [
-        {
-          "properties": {
-            "axisType": {
+            "columnSubtotals": {
               "expr": {
                 "Literal": {
-                  "Value": "'Categorical'"
+                  "Value": "false"
                 }
               }
             }
@@ -142,7 +137,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Fatal crashes: rural and urban, by speed limit'"
+                  "Value": "'Fatal per 1,000 crashes: speed limit and area'"
                 }
               }
             },

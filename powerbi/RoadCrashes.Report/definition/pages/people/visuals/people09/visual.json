@@ -3,7 +3,7 @@
   "name": "people09",
   "position": {
     "x": 8,
-    "y": 520,
+    "y": 468,
     "width": 164,
     "height": 44,
     "z": 900,
@@ -92,6 +92,19 @@
           }
         }
       ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
       "visualLink": [
         {
           "properties": {
@@ -112,7 +125,7 @@
             "navigationSection": {
               "expr": {
                 "Literal": {
-                  "Value": "'cleaning'"
+                  "Value": "'risk'"
                 }
               }
             }

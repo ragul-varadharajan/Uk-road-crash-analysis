@@ -2,15 +2,15 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "roads16",
   "position": {
-    "x": 1126,
-    "y": 92,
-    "width": 298,
-    "height": 346,
+    "x": 609,
+    "y": 254,
+    "width": 505,
+    "height": 184,
     "z": 1600,
     "tabOrder": 1600
   },
   "visual": {
-    "visualType": "donutChart",
+    "visualType": "hundredPercentStackedColumnChart",
     "query": {
       "queryState": {
         "Category": {
@@ -20,14 +20,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "dim_conditions"
+                      "Entity": "dim_road"
                     }
                   },
-                  "Property": "light"
+                  "Property": "speed_limit"
                 }
               },
-              "queryRef": "dim_conditions.light",
-              "nativeQueryRef": "light"
+              "queryRef": "dim_road.speed_limit",
+              "nativeQueryRef": "speed_limit"
             }
           ]
         },
@@ -48,6 +48,24 @@
               "nativeQueryRef": "Fatal crashes"
             }
           ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_road"
+                    }
+                  },
+                  "Property": "urban_rural"
+                }
+              },
+              "queryRef": "dim_road.urban_rural",
+              "nativeQueryRef": "urban_rural"
+            }
+          ]
         }
       }
     },
@@ -56,6 +74,20 @@
         {
           "properties": {
             "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "position": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Top'"
+                }
+              }
+            },
+            "showTitle": {
               "expr": {
                 "Literal": {
                   "Value": "false"
@@ -71,14 +103,7 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "labelStyle": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Category, percent of total'"
+                  "Value": "false"
                 }
               }
             },
@@ -96,13 +121,13 @@
           }
         }
       ],
-      "slices": [
+      "categoryAxis": [
         {
           "properties": {
-            "innerRadiusRatio": {
+            "axisType": {
               "expr": {
                 "Literal": {
-                  "Value": "65L"
+                  "Value": "'Categorical'"
                 }
               }
             }
@@ -124,7 +149,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Fatal crashes, by light'"
+                  "Value": "'Fatal crashes: rural and urban, by speed limit'"
                 }
               }
             },

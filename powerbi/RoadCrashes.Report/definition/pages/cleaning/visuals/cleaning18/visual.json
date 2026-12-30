@@ -2,61 +2,84 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "cleaning18",
   "position": {
-    "x": 1126,
+    "x": 713,
     "y": 522,
-    "width": 298,
+    "width": 401,
     "height": 276,
     "z": 1800,
     "tabOrder": 1800
   },
   "visual": {
-    "visualType": "textbox",
-    "objects": {
-      "general": [
-        {
-          "properties": {
-            "paragraphs": [
-              {
-                "textRuns": [
-                  {
-                    "value": "How good is it?",
-                    "textStyle": {
-                      "fontSize": "12pt",
-                      "color": "#7FD0FF",
-                      "fontFamily": "Segoe UI Semibold"
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fill_test"
                     }
-                  }
-                ]
+                  },
+                  "Property": "field"
+                }
               },
-              {
-                "textRuns": [
-                  {
-                    "value": "The rule was tested on crashes where the answer was already known.",
-                    "textStyle": {
-                      "fontSize": "10.5pt",
-                      "color": "#EAF0FF",
-                      "fontFamily": "Segoe UI"
+              "queryRef": "fill_test.field",
+              "nativeQueryRef": "field",
+              "displayName": "Field"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fill_test"
                     }
-                  }
-                ]
+                  },
+                  "Property": "actual"
+                }
               },
-              {
-                "textRuns": [
-                  {
-                    "value": "Most days are fine and dry, so part of that is easy. It almost never spots fog.",
-                    "textStyle": {
-                      "fontSize": "10.5pt",
-                      "color": "#EAF0FF",
-                      "fontFamily": "Segoe UI"
+              "queryRef": "fill_test.actual",
+              "nativeQueryRef": "actual",
+              "displayName": "Recorded value"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fill_test"
                     }
-                  }
-                ]
-              }
-            ]
-          }
+                  },
+                  "Property": "Crashes tested"
+                }
+              },
+              "queryRef": "fill_test.Crashes tested",
+              "nativeQueryRef": "Crashes tested",
+              "displayName": "Tested"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fill_test"
+                    }
+                  },
+                  "Property": "Correct %"
+                }
+              },
+              "queryRef": "fill_test.Correct %",
+              "nativeQueryRef": "Correct %",
+              "displayName": "Correct %"
+            }
+          ]
         }
-      ]
+      }
     },
+    "objects": {},
     "visualContainerObjects": {
       "title": [
         {
@@ -64,7 +87,25 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Testing the weather and road surface rule'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#EAF0FF'"
+                    }
+                  }
                 }
               }
             }

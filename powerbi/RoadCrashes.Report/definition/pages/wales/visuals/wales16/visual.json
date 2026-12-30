@@ -2,15 +2,15 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "wales16",
   "position": {
-    "x": 196,
-    "y": 532,
-    "width": 815,
-    "height": 266,
+    "x": 816,
+    "y": 200,
+    "width": 608,
+    "height": 320,
     "z": 1600,
     "tabOrder": 1600
   },
   "visual": {
-    "visualType": "clusteredColumnChart",
+    "visualType": "lineChart",
     "query": {
       "queryState": {
         "Category": {
@@ -41,11 +41,29 @@
                       "Entity": "wales_20mph"
                     }
                   },
-                  "Property": "Wales crashes, 20 and 30 mph roads"
+                  "Property": "Index, faster roads"
                 }
               },
-              "queryRef": "wales_20mph.Wales crashes, 20 and 30 mph roads",
-              "nativeQueryRef": "Wales crashes, 20 and 30 mph roads"
+              "queryRef": "wales_20mph.Index, faster roads",
+              "nativeQueryRef": "Index, faster roads"
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "wales_20mph"
+                    }
+                  },
+                  "Property": "nation"
+                }
+              },
+              "queryRef": "wales_20mph.nation",
+              "nativeQueryRef": "nation"
             }
           ]
         }
@@ -58,7 +76,7 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
                 }
               }
             },
@@ -66,6 +84,13 @@
               "expr": {
                 "Literal": {
                   "Value": "'Top'"
+                }
+              }
+            },
+            "showTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }
@@ -95,23 +120,6 @@
             }
           }
         }
-      ],
-      "dataPoint": [
-        {
-          "properties": {
-            "defaultColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#F2506E'"
-                    }
-                  }
-                }
-              }
-            }
-          }
-        }
       ]
     },
     "visualContainerObjects": {
@@ -128,7 +136,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Wales: crashes each month on 20 and 30 mph roads'"
+                  "Value": "'Faster roads: crashes in last 12 months (100 = before the change)'"
                 }
               }
             },

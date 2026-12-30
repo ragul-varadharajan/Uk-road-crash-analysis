@@ -2,18 +2,18 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "vehicles17",
   "position": {
-    "x": 1023,
+    "x": 196,
     "y": 450,
-    "width": 401,
+    "width": 815,
     "height": 348,
     "z": 1700,
     "tabOrder": 1700
   },
   "visual": {
-    "visualType": "clusteredBarChart",
+    "visualType": "treemap",
     "query": {
       "queryState": {
-        "Category": {
+        "Group": {
           "projections": [
             {
               "field": {
@@ -23,15 +23,15 @@
                       "Entity": "fact_vehicle"
                     }
                   },
-                  "Property": "vehicle_age_band"
+                  "Property": "manoeuvre"
                 }
               },
-              "queryRef": "fact_vehicle.vehicle_age_band",
-              "nativeQueryRef": "vehicle_age_band"
+              "queryRef": "fact_vehicle.manoeuvre",
+              "nativeQueryRef": "manoeuvre"
             }
           ]
         },
-        "Y": {
+        "Values": {
           "projections": [
             {
               "field": {
@@ -41,31 +41,14 @@
                       "Entity": "fact_vehicle"
                     }
                   },
-                  "Property": "Per 1,000 (known vehicle age)"
+                  "Property": "Vehicles in fatal crashes"
                 }
               },
-              "queryRef": "fact_vehicle.Per 1,000 (known vehicle age)",
-              "nativeQueryRef": "Per 1,000 (known vehicle age)"
+              "queryRef": "fact_vehicle.Vehicles in fatal crashes",
+              "nativeQueryRef": "Vehicles in fatal crashes"
             }
           ]
         }
-      },
-      "sortDefinition": {
-        "sort": [
-          {
-            "field": {
-              "Column": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "fact_vehicle"
-                  }
-                },
-                "Property": "vehicle_age_band"
-              }
-            },
-            "direction": "Ascending"
-          }
-        ]
       }
     },
     "objects": {
@@ -76,13 +59,6 @@
               "expr": {
                 "Literal": {
                   "Value": "false"
-                }
-              }
-            },
-            "position": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Top'"
                 }
               }
             }
@@ -98,72 +74,17 @@
                   "Value": "true"
                 }
               }
-            },
-            "color": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#EAF0FF'"
-                    }
-                  }
-                }
-              }
             }
           }
         }
       ],
-      "dataPoint": [
-        {
-          "properties": {
-            "defaultColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#18AE93'"
-                    }
-                  }
-                }
-              }
-            }
-          }
-        }
-      ],
-      "categoryAxis": [
-        {
-          "properties": {
-            "maxMarginFactor": {
-              "expr": {
-                "Literal": {
-                  "Value": "45L"
-                }
-              }
-            },
-            "innerPadding": {
-              "expr": {
-                "Literal": {
-                  "Value": "25L"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "valueAxis": [
+      "categoryLabels": [
         {
           "properties": {
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "gridlineShow": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
+                  "Value": "true"
                 }
               }
             }
@@ -185,7 +106,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'In a fatal crash, per 1,000, by vehicle age'"
+                  "Value": "'What vehicles in fatal crashes were doing'"
                 }
               }
             },

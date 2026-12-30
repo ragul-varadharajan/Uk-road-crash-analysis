@@ -3,7 +3,7 @@
   "name": "when08",
   "position": {
     "x": 8,
-    "y": 468,
+    "y": 416,
     "width": 164,
     "height": 44,
     "z": 800,
@@ -92,6 +92,19 @@
           }
         }
       ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
       "visualLink": [
         {
           "properties": {
@@ -112,7 +125,7 @@
             "navigationSection": {
               "expr": {
                 "Literal": {
-                  "Value": "'risk'"
+                  "Value": "'wales'"
                 }
               }
             }

@@ -2,7 +2,7 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "people17",
   "position": {
-    "x": 816,
+    "x": 196,
     "y": 450,
     "width": 608,
     "height": 348,
@@ -10,7 +10,7 @@
     "tabOrder": 1700
   },
   "visual": {
-    "visualType": "areaChart",
+    "visualType": "clusteredColumnChart",
     "query": {
       "queryState": {
         "Category": {
@@ -23,11 +23,11 @@
                       "Entity": "fact_casualty"
                     }
                   },
-                  "Property": "age_band"
+                  "Property": "deprivation_decile"
                 }
               },
-              "queryRef": "fact_casualty.age_band",
-              "nativeQueryRef": "age_band"
+              "queryRef": "fact_casualty.deprivation_decile",
+              "nativeQueryRef": "deprivation_decile"
             }
           ]
         },
@@ -41,11 +41,11 @@
                       "Entity": "fact_casualty"
                     }
                   },
-                  "Property": "Deaths per 1,000 casualties"
+                  "Property": "Casualties in England by home area"
                 }
               },
-              "queryRef": "fact_casualty.Deaths per 1,000 casualties",
-              "nativeQueryRef": "Deaths per 1,000 casualties"
+              "queryRef": "fact_casualty.Casualties in England by home area",
+              "nativeQueryRef": "Casualties in England by home area"
             }
           ]
         }
@@ -66,6 +66,13 @@
               "expr": {
                 "Literal": {
                   "Value": "'Top'"
+                }
+              }
+            },
+            "showTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }
@@ -104,9 +111,22 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#F2506E'"
+                      "Value": "'#9A7BF5'"
                     }
                   }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "categoryAxis": [
+        {
+          "properties": {
+            "axisType": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Categorical'"
                 }
               }
             }
@@ -128,7 +148,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Deaths per 1,000 people hurt, by age'"
+                  "Value": "'People hurt, by home area (1 = most deprived tenth, England)'"
                 }
               }
             },

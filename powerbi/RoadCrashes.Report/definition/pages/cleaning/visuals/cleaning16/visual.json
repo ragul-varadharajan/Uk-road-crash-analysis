@@ -2,18 +2,18 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "cleaning16",
   "position": {
-    "x": 713,
+    "x": 196,
     "y": 200,
-    "width": 711,
-    "height": 310,
+    "width": 505,
+    "height": 598,
     "z": 1600,
     "tabOrder": 1600
   },
   "visual": {
-    "visualType": "tableEx",
+    "visualType": "clusteredBarChart",
     "query": {
       "queryState": {
-        "Values": {
+        "Category": {
           "projections": [
             {
               "field": {
@@ -27,8 +27,26 @@
                 }
               },
               "queryRef": "cleaning_log.field",
-              "nativeQueryRef": "field",
-              "displayName": "Field"
+              "nativeQueryRef": "field"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "cleaning_log"
+                    }
+                  },
+                  "Property": "Missing before %"
+                }
+              },
+              "queryRef": "cleaning_log.Missing before %",
+              "nativeQueryRef": "Missing before %",
+              "displayName": "Before"
             },
             {
               "field": {
@@ -38,42 +56,12 @@
                       "Entity": "cleaning_log"
                     }
                   },
-                  "Property": "Gaps before"
+                  "Property": "Missing after %"
                 }
               },
-              "queryRef": "cleaning_log.Gaps before",
-              "nativeQueryRef": "Gaps before",
-              "displayName": "Missing before"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "cleaning_log"
-                    }
-                  },
-                  "Property": "Still missing"
-                }
-              },
-              "queryRef": "cleaning_log.Still missing",
-              "nativeQueryRef": "Still missing",
-              "displayName": "Still missing"
-            },
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "cleaning_log"
-                    }
-                  },
-                  "Property": "method"
-                }
-              },
-              "queryRef": "cleaning_log.method",
-              "nativeQueryRef": "method",
-              "displayName": "How it was handled"
+              "queryRef": "cleaning_log.Missing after %",
+              "nativeQueryRef": "Missing after %",
+              "displayName": "After"
             }
           ]
         }
@@ -88,7 +76,7 @@
                     "Entity": "cleaning_log"
                   }
                 },
-                "Property": "Gaps before"
+                "Property": "Missing before %"
               }
             },
             "direction": "Descending"
@@ -96,7 +84,106 @@
         ]
       }
     },
-    "objects": {},
+    "objects": {
+      "legend": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "position": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Top'"
+                }
+              }
+            },
+            "showTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "labels": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#EAF0FF'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "categoryAxis": [
+        {
+          "properties": {
+            "maxMarginFactor": {
+              "expr": {
+                "Literal": {
+                  "Value": "45L"
+                }
+              }
+            },
+            "innerPadding": {
+              "expr": {
+                "Literal": {
+                  "Value": "25L"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "valueAxis": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "gridlineShow": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
     "visualContainerObjects": {
       "title": [
         {
@@ -111,7 +198,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'What was done to each field'"
+                  "Value": "'Missing values before and after cleaning (% of rows)'"
                 }
               }
             },

@@ -2,120 +2,93 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "when13",
   "position": {
-    "x": 196,
-    "y": 92,
-    "width": 1228,
-    "height": 296,
+    "x": 1228,
+    "y": 4,
+    "width": 196,
+    "height": 80,
     "z": 1300,
     "tabOrder": 1300
   },
   "visual": {
-    "visualType": "pivotTable",
+    "visualType": "slicer",
     "query": {
       "queryState": {
-        "Rows": {
-          "projections": [
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "dim_date"
-                    }
-                  },
-                  "Property": "weekday"
-                }
-              },
-              "queryRef": "dim_date.weekday",
-              "nativeQueryRef": "weekday"
-            }
-          ]
-        },
-        "Columns": {
-          "projections": [
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "fact_collision"
-                    }
-                  },
-                  "Property": "crash_hour"
-                }
-              },
-              "queryRef": "fact_collision.crash_hour",
-              "nativeQueryRef": "crash_hour"
-            }
-          ]
-        },
         "Values": {
           "projections": [
             {
               "field": {
-                "Measure": {
+                "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "fact_collision"
+                      "Entity": "dim_area"
                     }
                   },
-                  "Property": "Fatal per 1,000 crashes"
+                  "Property": "region"
                 }
               },
-              "queryRef": "fact_collision.Fatal per 1,000 crashes",
-              "nativeQueryRef": "Fatal per 1,000 crashes"
+              "queryRef": "dim_area.region",
+              "nativeQueryRef": "region"
             }
           ]
         }
       }
     },
     "objects": {
-      "values": [
+      "data": [
         {
           "properties": {
-            "backColor": {
+            "mode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Dropdown'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "header": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "items": [
+        {
+          "properties": {
+            "fontColor": {
               "solid": {
                 "color": {
                   "expr": {
-                    "Measure": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "fact_collision"
-                        }
-                      },
-                      "Property": "Heat colour"
+                    "Literal": {
+                      "Value": "'#EAF0FF'"
                     }
                   }
                 }
               }
-            }
-          },
-          "selector": {
-            "data": [
-              {
-                "dataViewWildcard": {
-                  "matchingOption": 1
-                }
-              }
-            ],
-            "metadata": "fact_collision.Fatal per 1,000 crashes"
-          }
-        }
-      ],
-      "subTotals": [
-        {
-          "properties": {
-            "rowSubtotals": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
+            },
+            "background": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#1C2450'"
+                    }
+                  }
                 }
               }
             },
-            "columnSubtotals": {
+            "textSize": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "10D"
                 }
               }
             }
@@ -137,7 +110,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Fatal crashes per 1,000 crashes, by day and hour (brighter is deadlier)'"
+                  "Value": "'Region'"
                 }
               }
             },
@@ -146,15 +119,66 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#EAF0FF'"
+                      "Value": "'#9FB0D8'"
                     }
                   }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }
           }
         }
       ]
+    },
+    "syncGroup": {
+      "groupName": "Region",
+      "fieldChanges": true,
+      "filterChanges": true
     },
     "drillFilterOtherVisuals": true
   }

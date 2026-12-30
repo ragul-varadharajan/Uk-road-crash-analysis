@@ -1,5 +1,7 @@
-"""Writes the Power BI project: a star schema with DAX measures, a dark theme and nine report pages. Run backgrounds.js first."""
-import json, pathlib, shutil, uuid
+"""Writes the Power BI project: a star schema with DAX measures, a dark theme and nine report pages."""
+import base64, json, pathlib, re, shutil, uuid
+import numpy as np
+from PIL import Image
 top = pathlib.Path(__file__).resolve().parents[1]; root = top / "powerbi"; N = "RoadCrashes"
 RAW = "https://raw.githubusercontent.com/ragul-varadharajan/uk-road-crash-analysis/main/data/model/"
 S = "https://developer.microsoft.com/json-schemas/fabric/"
@@ -36,7 +38,7 @@ def versus(measure, up_is_bad=True):
     """Text and colour for the change between the latest year picked and the year before it."""
     v = (f"VAR y = MAX(dim_date[year]) VAR cur = CALCULATE([{measure}], REMOVEFILTERS(dim_date), dim_date[year] = y) "
          f"VAR prev = CALCULATE([{measure}], REMOVEFILTERS(dim_date), dim_date[year] = y - 1) RETURN ")
-    return [(f"{measure}, change", v + 'IF(ISBLANK(prev), "First year of data", y & ": " & FORMAT(DIVIDE(cur - prev, prev), "+0.0%;-0.0%;0.0%") & " on " & (y - 1))', None),
+    return [(f"{measure}, change", v + 'IF(ISBLANK(prev), "First year of data", FORMAT(DIVIDE(cur - prev, prev), "+0.0%;-0.0%;0.0%") & " on " & (y - 1))', None),
             (f"{measure}, colour", v + 'IF(ISBLANK(prev), "#9FB0D8", IF(cur > prev, "#FF8094", "#3CD3B4"))', None)]
 int_, one, pct = "#,0", "#,0.0", "0.0%"
 table("dim_date", "date:d year:i month_number:i month_name:s month_start:d weekday_number:i weekday:s", sort={"month_name": "month_number", "weekday": "weekday_number"}, key="date")
@@ -116,14 +118,21 @@ PAGES = ["overview", "when", "where", "roads", "people", "vehicles", "wales", "r
 base = json.loads((top / "scripts/base_theme.json").read_text()); res = root / r / "StaticResources/RegisteredResources"
 w(f"{r}/StaticResources/SharedResources/BaseThemes/CY24SU10.json", base)
 w(f"{r}/StaticResources/RegisteredResources/RoadCrashesDark.json", theme)
-for p in PAGES: shutil.copy(top / f"images/backgrounds/{p}.jpg", res / f"{p}.jpg")
+# Background: a dark gradient with two soft glows and a strip for the menu
+yy, xx = np.mgrid[0:810, 0:1440]; rgb = lambda h: np.array([int(h[i:i+2], 16) for i in (1, 3, 5)], float)
+mix = lambda a, b, t: a * (1 - t[..., None]) + b * t[..., None]
+bg = mix(rgb("#0B1030") + np.zeros((810, 1440, 3)), rgb("#10163A"), (xx / 1440 + yy / 810) / 2)
+for cx, cy, rx, ry, c in ((1325, -40, 620, 430, "#3A2468"), (650, 890, 720, 520, "#123A63")):
+    bg = mix(bg, rgb(c), np.clip(1 - np.hypot((xx - cx) / rx, (yy - cy) / ry), 0, 1))
+bg[:, :180] = mix(np.broadcast_to(rgb("#1A2152"), (810, 180, 3)), rgb("#11173C"), yy[:, :180] / 810); bg[:, 179:181] = rgb(EDGE)
+Image.fromarray(bg.astype("uint8")).save(res / "background.jpg", quality=95)
 w(f"{r}/definition.pbir", {"$schema": S+"item/report/definitionProperties/2.0.0/schema.json", "version": "4.0", "datasetReference": {"byPath": {"path": f"../{m}"}}})
 w(f"{r}/definition/version.json", {"$schema": S+"item/report/definition/versionMetadata/1.0.0/schema.json", "version": "2.0.0"})
 w(f"{r}/definition/report.json", {"$schema": S+"item/report/definition/report/1.3.0/schema.json", "layoutOptimization": "None",
   "themeCollection": {"baseTheme": {"name": "CY24SU10", "reportVersionAtImport": "5.61", "type": "SharedResources"}, "customTheme": {"name": "RoadCrashesDark.json", "reportVersionAtImport": "5.61", "type": "RegisteredResources"}},
   "resourcePackages": [{"name": "SharedResources", "type": "SharedResources", "items": [{"name": "CY24SU10", "path": "BaseThemes/CY24SU10.json", "type": "BaseTheme"}]},
                        {"name": "RegisteredResources", "type": "RegisteredResources", "items": [{"name": "RoadCrashesDark.json", "path": "RoadCrashesDark.json", "type": "CustomTheme"}]
-                        + [{"name": f"{p}.jpg", "path": f"{p}.jpg", "type": "Image"} for p in PAGES]}]})
+                        + [{"name": "background.jpg", "path": "background.jpg", "type": "Image"}]}]})
 
 # ---------- pages: 1440 x 810, a 180 wide menu, then a 12 column grid ----------
 def lit(v): return {"expr": {"Literal": {"Value": v}}}
@@ -133,7 +142,8 @@ def fx(spec):
     e, p = spec.split("!"); return {"solid": {"color": {"expr": {"Measure": {"Expression": {"SourceRef": {"Entity": e}}, "Property": p}}}}}
 ON, OFF = lit("true"), lit("false")
 HIDE = [{"properties": {"show": OFF}}]
-CLEAR = {"title": HIDE, "background": HIDE, "border": HIDE}
+NOPAD = [{"properties": {k: lit("0D") for k in ("top", "bottom", "left", "right")}}]
+CLEAR = {"title": HIDE, "background": HIDE, "border": HIDE, "visualHeader": HIDE}
 EVERY = {"data": [{"dataViewWildcard": {"matchingOption": 1}}]}
 def at(col, span): return round(196 + col * 1240 / 12), round(span * 1240 / 12 - 12)
 def field(spec):  # "table.column" or "table!Measure"
@@ -151,6 +161,21 @@ def container(x, y, wd, ht, visual):
 def text(x, y, wd, ht, runs, clear=False):
     paras = [{"textRuns": [{"value": v, "textStyle": {"fontSize": s, "color": c, "fontFamily": semi if b else "Segoe UI"}}]} for v, s, c, b in runs]
     container(x, y, wd, ht, {"visualType": "textbox", "objects": {"general": [{"properties": {"paragraphs": paras}}]}, "visualContainerObjects": CLEAR if clear else {"title": HIDE}})
+MENU = dict(zip(PAGES, [("Overview", "layout-dashboard"), ("When", "clock"), ("Where", "map-pin"), ("Roads", "route"), ("People", "users"), ("Vehicles", "car"), ("Wales 20 mph", "gauge"), ("Risk factors", "triangle-alert"), ("Data cleaning", "sparkles")]))
+def icon(name, x, y, size, color):  # icons are from Lucide (ISC licence)
+    body = re.search(r"<svg.*?>(.*)</svg>", (top / f"scripts/icons/{name}.svg").read_text(), re.S)[1]
+    return f'<g transform="translate({x} {y}) scale({size / 24})" fill="none" stroke="{color}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">{body}</g>'
+def label(x, y, size, color, t, weight=400): return f'<text x="{x}" y="{y}" font-family="Segoe UI, sans-serif" font-size="{size}" font-weight="{weight}" fill="{color}">{t}</text>'
+def grad(a, b, d='x2="1" y2="1"'): return f'<defs><linearGradient id="g" x1="0" y1="0" {d}><stop stop-color="{a}"/><stop offset="1" stop-color="{b}"/></linearGradient><linearGradient id="h"><stop stop-color="#2F9BEA"/><stop offset="1" stop-color="#5A6DF0"/></linearGradient></defs>'
+def picture(x, y, wd, ht, body):
+    svg = f'<svg xmlns="http://www.w3.org/2000/svg" width="{wd * 2}" height="{ht * 2}" viewBox="0 0 {wd} {ht}">{body}</svg>'
+    container(x, y, wd, ht, {"visualType": "image", "objects": {"general": [{"properties": {"imageUrl": txt("data:image/svg+xml;base64," + base64.b64encode(svg.encode()).decode())}}]}, "visualContainerObjects": CLEAR | {"padding": NOPAD}})
+def menu(active):
+    out = grad(RED, VIOLET) + '<rect x="18" y="22" width="40" height="40" rx="12" fill="url(#g)"/>' + icon("car-front", 26, 30, 24, "#FFFFFF") + label(68, 39, 15, INK, "Road", 700) + label(68, 56, 15, INK, "crashes", 700)
+    for i, (p, (t, ic)) in enumerate(MENU.items()):
+        y, on = 104 + i * 52, p == active
+        out += (f'<rect x="8" y="{y}" width="164" height="44" rx="10" fill="url(#h)"/>' if on else "") + icon(ic, 20, y + 12, 19, "#FFFFFF" if on else "#8FA3D6") + label(50, y + 27, 14, "#FFFFFF" if on else "#B9C6E8", t, 600 if on else 400)
+    return out + "".join(label(18, 756 + i * 16, 10.5, MUTED, t) for i, t in enumerate(("Great Britain", "2021 to 2025", "Data: DfT, OGL v3.0")))
 def note(c, s, y, ht, head, *lines): x, wd = at(c, s); text(x, y, wd, ht, [(head, "12pt", "#7FD0FF", True)] + [(l, "10.5pt", INK, False) for l in lines])
 def stat(c, s, y, ht, big, small, color): x, wd = at(c, s); text(x, y, wd, ht, [(big, "24pt", color, True), (small, "10.5pt", INK, False)])
 def query(roles, sort=None):
@@ -165,8 +190,9 @@ def new_page(name, title, line, slicers=True):
     global page, count
     page, count = name, 0
     w(f"{r}/definition/pages/{name}/page.json", {"$schema": S+"item/report/definition/page/1.4.0/schema.json", "name": name, "displayName": title, "displayOption": "FitToPage", "width": 1440, "height": 810,
-      "objects": {"background": [{"properties": {"image": {"image": {"name": txt(f"{name}.jpg"), "url": {"expr": {"ResourcePackageItem": {"PackageName": "RegisteredResources", "PackageType": 1, "ItemName": f"{name}.jpg"}}}, "scaling": txt("Fit")}}, "transparency": lit("0D")}}]}})
-    for i, p in enumerate(PAGES):  # see-through buttons over the menu drawn in the background
+      "objects": {"background": [{"properties": {"image": {"image": {"name": txt("background.jpg"), "url": {"expr": {"ResourcePackageItem": {"PackageName": "RegisteredResources", "PackageType": 1, "ItemName": "background.jpg"}}}, "scaling": txt("Fit")}}, "transparency": lit("0D")}}]}})
+    picture(0, 0, 180, 810, menu(name))
+    for i, p in enumerate(PAGES):  # see-through buttons over the menu picture
         container(8, 104 + i * 52, 164, 44, {"visualType": "basicShape", "objects": {"general": [{"properties": {"shapeType": txt("rectangle")}}], "fill": [{"properties": {"show": OFF}}], "line": [{"properties": {"transparency": lit("100D")}}]},
           "visualContainerObjects": CLEAR | {"visualLink": [{"properties": {"show": ON, "type": txt("PageNavigation"), "navigationSection": txt(p)}}]}})
     text(190, 6, 700 if slicers else 1230, 78, [(title, "20pt", INK, True), (line, "10.5pt", MUTED, False)], clear=True)
@@ -176,18 +202,20 @@ def new_page(name, title, line, slicers=True):
             extra={"syncGroup": {"groupName": "Year", "fieldChanges": True, "filterChanges": True}})
         raw("slicer", 1228, 4, 196, 80, {"Values": ["dim_area.region"]}, {"data": [{"properties": {"mode": txt("Dropdown")}}], "header": HIDE, "items": items},
             CLEAR | {"title": [{"properties": {"show": ON, "text": txt("Region"), "fontColor": hexc(MUTED), "fontSize": lit("10D")}}]}, extra={"syncGroup": {"groupName": "Region", "fieldChanges": True, "filterChanges": True}})
-def kpis(items):  # the panels, icons and labels are in the background image
-    for i, (measure, color) in enumerate(items):
-        x = 196 + i * 248; e = measure.split("!")[0]
+def kpis(items):
+    for i, (measure, color, name, ic) in enumerate(items):
+        x = 196 + i * 248
+        picture(x, 92, 236, 164, grad("#1B2350", "#141A3B") + f'<rect x=".5" y=".5" width="235" height="163" rx="12" fill="url(#g)" stroke="{EDGE}"/><rect y="12" width="4" height="140" rx="2" fill="{color}"/>'
+                + label(16, 26, 13, "#C6D2F0", name) + f'<rect x="192" y="10" width="34" height="34" rx="9" fill="{color}" fill-opacity=".2"/>' + icon(ic, 199.5, 17.5, 19, color))
         big = lambda size, col: {"categoryLabels": HIDE, "labels": [{"properties": {"fontSize": lit(f"{size}D"), "color": col, "labelDisplayUnits": lit("1D")}}]}
-        raw("card", x + 4, 120, 128, 44, {"Values": [measure]}, big(20, hexc(INK)))
-        raw("card", x + 4, 164, 144, 32, {"Values": [measure + ", change"]}, big(10, fx(measure + ", colour")))
-        raw("lineChart", x + 150, 140, 80, 58, {"Category": ["dim_date.month_start"], "Y": [measure]}, {"categoryAxis": [{"properties": {"show": OFF}}], "valueAxis": [{"properties": {"show": OFF, "gridlineShow": OFF}}],
-            "legend": HIDE, "labels": HIDE, "dataPoint": [{"properties": {"defaultColor": hexc(color)}}]})
+        raw("card", x + 6, 124, 118, 42, {"Values": [measure]}, big(20, hexc(INK)), CLEAR | {"padding": NOPAD})
+        raw("card", x + 124, 136, 106, 30, {"Values": [measure + ", change"]}, big(10, fx(measure + ", colour")), CLEAR | {"padding": NOPAD})
+        raw("lineChart", x + 8, 168, 222, 84, {"Category": ["dim_date.month_start"], "Y": [measure]}, {"categoryAxis": [{"properties": {"show": OFF}}], "valueAxis": [{"properties": {"show": OFF, "gridlineShow": OFF}}],
+            "legend": HIDE, "labels": HIDE, "dataPoint": [{"properties": {"defaultColor": hexc(color)}}], "lineStyles": [{"properties": {"strokeWidth": lit("2L")}}]}, CLEAR | {"padding": NOPAD})
 def chart(kind, c, s, y, ht, title, cat, vals, sort=None, color=BLUE, legend=None, labels=True, categorical=False, colors=None):
     vals = [vals] if isinstance(vals, (str, tuple)) else vals
     roles = {"Category": [cat], "Y": vals} | ({"Series": [legend]} if legend else {})
-    ob = {"legend": [{"properties": {"show": ON if legend or len(vals) > 1 else OFF, "position": txt("Top")}}], "labels": [{"properties": {"show": ON if labels else OFF, "color": hexc(INK)}}]}
+    ob = {"legend": [{"properties": {"show": ON if legend or len(vals) > 1 else OFF, "position": txt("Top"), "showTitle": OFF}}], "labels": [{"properties": {"show": ON if labels else OFF, "color": hexc(INK)} | ({"fontSize": lit("8D")} if len(vals) > 1 else {})}]}
     if color and not legend and len(vals) == 1: ob["dataPoint"] = [{"properties": {"defaultColor": hexc(color)}}]
     if colors: ob["dataPoint"] = [{"properties": {"fill": colors}, "selector": EVERY}]
     ax = ({"axisType": txt("Categorical")} if categorical else {}) | ({"maxMarginFactor": lit("45L"), "innerPadding": lit("25L")} if "Bar" in kind else {})
@@ -195,7 +223,7 @@ def chart(kind, c, s, y, ht, title, cat, vals, sort=None, color=BLUE, legend=Non
     if kind == BAR and labels: ob["valueAxis"] = [{"properties": {"show": OFF, "gridlineShow": OFF}}]
     put(kind, c, s, y, ht, title, roles, sort, ob)
 def donut(c, s, y, ht, title, cat, val):
-    put("donutChart", c, s, y, ht, title, {"Category": [cat], "Y": [val]}, None, {"legend": HIDE, "labels": [{"properties": {"show": ON, "labelStyle": txt("Category, percent of total"), "color": hexc(INK)}}], "slices": [{"properties": {"innerRadiusRatio": lit("65L")}}]})
+    put("donutChart", c, s, y, ht, title, {"Category": [cat], "Y": [val]}, None, {"legend": [{"properties": {"show": ON, "position": txt("Top"), "showTitle": OFF}}], "labels": [{"properties": {"show": ON, "labelStyle": txt("Percent of total"), "color": hexc(INK)}}], "slices": [{"properties": {"innerRadiusRatio": lit("65L")}}]})
 def heat(c, s, y, ht, title, rows, cols, value, colour):
     put("pivotTable", c, s, y, ht, title, {"Rows": [rows], "Columns": [cols], "Values": [value]}, objects={
         "values": [{"properties": {"backColor": fx(colour)}, "selector": EVERY | {"metadata": value.replace("!", ".")}}], "subTotals": [{"properties": {"rowSubtotals": OFF, "columnSubtotals": OFF}}]})
@@ -204,13 +232,13 @@ BAR, COL, LINE, AREA = "clusteredBarChart", "clusteredColumnChart", "lineChart",
 FATAL = f"{C}!Fatal per 1,000 crashes"
 
 new_page("overview", "What makes road crashes deadly?", "Every injury crash reported to police in Great Britain, 2021 to 2025. Source: Department for Transport.")
-kpis([(f"{C}!Total crashes", BLUE), (f"{K}!Total casualties", VIOLET), (f"{K}!Seriously hurt", AMBER), (f"{K}!Deaths", RED), (FATAL, TEAL)])
-chart(LINE, 0, 5, 216, 284, "Deaths in the last 12 months", "dim_date.month_start", f"{K}!Deaths in last 12 months", color=RED, labels=False)
-chart("ribbonChart", 5, 4, 216, 284, "Deaths each year, by how people were travelling", "dim_date.year", f"{K}!Deaths", legend=f"{K}.road_group", labels=False, categorical=True)
-donut(9, 3, 216, 284, "Who was killed", f"{K}.casualty_class", f"{K}!Deaths")
-chart(BAR, 0, 5, 512, 286, "Share of people hurt and share of deaths", f"{K}.road_user", [(f"{K}!Share of casualties", "Share of people hurt"), f"{K}!Share of deaths"], f"-{K}!Share of deaths")
-put("tableEx", 5, 4, 512, 286, "Year by year", {"Values": [("dim_date.year", "Year"), (f"{C}!Total crashes", "Crashes"), (f"{C}!Crashes change", "Change"), (f"{K}!Deaths", "Deaths"), (f"{K}!Deaths change", "Change in deaths")]})
-note(9, 3, 512, 286, "What stands out", "Pedestrians and motorcyclists are 27% of people hurt but 45% of deaths.", "Rural 60 mph roads have 12% of crashes and 31% of fatal crashes.", "Deaths rose to 1,711 in 2022 and were 1,538 in 2025, about the same as 2021.", "This box covers all years and areas.")
+kpis([(f"{C}!Total crashes", BLUE, "Crashes", "car-front"), (f"{K}!Total casualties", VIOLET, "People hurt", "users"), (f"{K}!Seriously hurt", AMBER, "Seriously hurt", "ambulance"), (f"{K}!Deaths", RED, "Deaths", "heart-crack"), (FATAL, TEAL, "Fatal per 1,000", "siren")])
+chart(LINE, 0, 5, 268, 258, "Deaths in the last 12 months", "dim_date.month_start", f"{K}!Deaths in last 12 months", color=RED, labels=False)
+chart("ribbonChart", 5, 4, 268, 258, "Deaths each year, by how people were travelling", "dim_date.year", f"{K}!Deaths", legend=f"{K}.road_group", labels=False, categorical=True)
+donut(9, 3, 268, 258, "Who was killed", f"{K}.casualty_class", f"{K}!Deaths")
+chart(BAR, 0, 5, 538, 260, "Share of people hurt and share of deaths", f"{K}.road_user", [(f"{K}!Share of casualties", "Share of people hurt"), f"{K}!Share of deaths"], f"-{K}!Share of deaths")
+put("tableEx", 5, 4, 538, 260, "Year by year", {"Values": [("dim_date.year", "Year"), (f"{C}!Total crashes", "Crashes"), (f"{C}!Crashes change", "Change"), (f"{K}!Deaths", "Deaths"), (f"{K}!Deaths change", "Change in deaths")]})
+note(9, 3, 538, 260, "What stands out", "Pedestrians and motorcyclists are 27% of people hurt but 45% of deaths.", "Rural 60 mph roads have 12% of crashes and 31% of fatal crashes.", "Deaths rose to 1,711 in 2022 and were 1,538 in 2025, about the same as 2021.", "This box covers all years and areas.")
 
 new_page("when", "When crashes happen and when they kill", "Late afternoon is the busiest time. The hours after midnight are the deadliest.")
 heat(0, 12, 92, 296, "Fatal crashes per 1,000 crashes, by day and hour (brighter is deadlier)", "dim_date.weekday", f"{C}.crash_hour", FATAL, f"{C}!Heat colour")

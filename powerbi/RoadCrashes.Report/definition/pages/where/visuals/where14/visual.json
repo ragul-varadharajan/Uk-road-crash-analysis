@@ -2,15 +2,15 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "where14",
   "position": {
-    "x": 609,
+    "x": 196,
     "y": 92,
     "width": 401,
-    "height": 330,
+    "height": 706,
     "z": 1400,
     "tabOrder": 1400
   },
   "visual": {
-    "visualType": "clusteredBarChart",
+    "visualType": "scatterChart",
     "query": {
       "queryState": {
         "Category": {
@@ -20,14 +20,32 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "dim_area"
+                      "Entity": "dim_grid"
                     }
                   },
-                  "Property": "region"
+                  "Property": "grid_key"
                 }
               },
-              "queryRef": "dim_area.region",
-              "nativeQueryRef": "region"
+              "queryRef": "dim_grid.grid_key",
+              "nativeQueryRef": "grid_key"
+            }
+          ]
+        },
+        "X": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_grid"
+                    }
+                  },
+                  "Property": "Km east"
+                }
+              },
+              "queryRef": "dim_grid.Km east",
+              "nativeQueryRef": "Km east"
             }
           ]
         },
@@ -38,38 +56,52 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "fact_traffic"
+                      "Entity": "dim_grid"
                     }
                   },
-                  "Property": "Crashes per billion miles"
+                  "Property": "Km north"
                 }
               },
-              "queryRef": "fact_traffic.Crashes per billion miles",
-              "nativeQueryRef": "Crashes per billion miles"
+              "queryRef": "dim_grid.Km north",
+              "nativeQueryRef": "Km north"
             }
           ]
         }
-      },
-      "sortDefinition": {
-        "sort": [
-          {
-            "field": {
-              "Measure": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "fact_traffic"
-                  }
-                },
-                "Property": "Crashes per billion miles"
-              }
-            },
-            "direction": "Descending"
-          }
-        ]
       }
     },
     "objects": {
-      "legend": [
+      "dataPoint": [
+        {
+          "properties": {
+            "fill": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "fact_collision"
+                        }
+                      },
+                      "Property": "Map colour"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "data": [
+              {
+                "dataViewWildcard": {
+                  "matchingOption": 1
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "categoryAxis": [
         {
           "properties": {
             "show": {
@@ -79,71 +111,24 @@
                 }
               }
             },
-            "position": {
+            "start": {
               "expr": {
                 "Literal": {
-                  "Value": "'Top'"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "labels": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
+                  "Value": "40D"
                 }
               }
             },
-            "color": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#EAF0FF'"
-                    }
-                  }
-                }
-              }
-            }
-          }
-        }
-      ],
-      "dataPoint": [
-        {
-          "properties": {
-            "defaultColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#2F9BEA'"
-                    }
-                  }
-                }
-              }
-            }
-          }
-        }
-      ],
-      "categoryAxis": [
-        {
-          "properties": {
-            "maxMarginFactor": {
+            "end": {
               "expr": {
                 "Literal": {
-                  "Value": "45L"
+                  "Value": "680D"
                 }
               }
             },
-            "innerPadding": {
+            "gridlineShow": {
               "expr": {
                 "Literal": {
-                  "Value": "25L"
+                  "Value": "false"
                 }
               }
             }
@@ -160,7 +145,47 @@
                 }
               }
             },
+            "start": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "end": {
+              "expr": {
+                "Literal": {
+                  "Value": "1220D"
+                }
+              }
+            },
             "gridlineShow": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "bubbles": [
+        {
+          "properties": {
+            "bubbleSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "-22L"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "legend": [
+        {
+          "properties": {
+            "show": {
               "expr": {
                 "Literal": {
                   "Value": "false"
@@ -185,7 +210,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Crashes per billion vehicle miles'"
+                  "Value": "'Crashes in each 10 km square (brighter is more)'"
                 }
               }
             },

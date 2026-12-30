@@ -2,15 +2,15 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "when16",
   "position": {
-    "x": 1126,
+    "x": 713,
     "y": 400,
-    "width": 298,
+    "width": 401,
     "height": 398,
     "z": 1600,
     "tabOrder": 1600
   },
   "visual": {
-    "visualType": "clusteredBarChart",
+    "visualType": "areaChart",
     "query": {
       "queryState": {
         "Category": {
@@ -20,14 +20,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "dim_date"
+                      "Entity": "fact_collision"
                     }
                   },
-                  "Property": "month_name"
+                  "Property": "crash_hour"
                 }
               },
-              "queryRef": "dim_date.month_name",
-              "nativeQueryRef": "month_name"
+              "queryRef": "fact_collision.crash_hour",
+              "nativeQueryRef": "crash_hour"
             }
           ]
         },
@@ -41,31 +41,14 @@
                       "Entity": "fact_collision"
                     }
                   },
-                  "Property": "Total crashes"
+                  "Property": "Fatal per 1,000 crashes"
                 }
               },
-              "queryRef": "fact_collision.Total crashes",
-              "nativeQueryRef": "Total crashes"
+              "queryRef": "fact_collision.Fatal per 1,000 crashes",
+              "nativeQueryRef": "Fatal per 1,000 crashes"
             }
           ]
         }
-      },
-      "sortDefinition": {
-        "sort": [
-          {
-            "field": {
-              "Column": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "dim_date"
-                  }
-                },
-                "Property": "month_name"
-              }
-            },
-            "direction": "Ascending"
-          }
-        ]
       }
     },
     "objects": {
@@ -85,6 +68,13 @@
                   "Value": "'Top'"
                 }
               }
+            },
+            "showTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
             }
           }
         }
@@ -95,7 +85,7 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "false"
                 }
               }
             },
@@ -121,7 +111,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#9A7BF5'"
+                      "Value": "'#F2506E'"
                     }
                   }
                 }
@@ -133,37 +123,10 @@
       "categoryAxis": [
         {
           "properties": {
-            "maxMarginFactor": {
+            "axisType": {
               "expr": {
                 "Literal": {
-                  "Value": "45L"
-                }
-              }
-            },
-            "innerPadding": {
-              "expr": {
-                "Literal": {
-                  "Value": "25L"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "valueAxis": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "gridlineShow": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
+                  "Value": "'Categorical'"
                 }
               }
             }
@@ -185,7 +148,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Crashes by month'"
+                  "Value": "'Fatal crashes per 1,000, by hour'"
                 }
               }
             },

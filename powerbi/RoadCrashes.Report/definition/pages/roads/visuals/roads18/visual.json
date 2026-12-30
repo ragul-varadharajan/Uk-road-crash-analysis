@@ -2,7 +2,7 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "roads18",
   "position": {
-    "x": 609,
+    "x": 196,
     "y": 450,
     "width": 401,
     "height": 348,
@@ -23,11 +23,11 @@
                       "Entity": "dim_conditions"
                     }
                   },
-                  "Property": "weather"
+                  "Property": "light"
                 }
               },
-              "queryRef": "dim_conditions.weather",
-              "nativeQueryRef": "weather"
+              "queryRef": "dim_conditions.light",
+              "nativeQueryRef": "light"
             }
           ]
         },
@@ -41,11 +41,11 @@
                       "Entity": "fact_collision"
                     }
                   },
-                  "Property": "Fatal per 1,000 (known conditions)"
+                  "Property": "Fatal per 1,000 (known light)"
                 }
               },
-              "queryRef": "fact_collision.Fatal per 1,000 (known conditions)",
-              "nativeQueryRef": "Fatal per 1,000 (known conditions)"
+              "queryRef": "fact_collision.Fatal per 1,000 (known light)",
+              "nativeQueryRef": "Fatal per 1,000 (known light)"
             }
           ]
         }
@@ -60,7 +60,7 @@
                     "Entity": "fact_collision"
                   }
                 },
-                "Property": "Fatal per 1,000 (known conditions)"
+                "Property": "Fatal per 1,000 (known light)"
               }
             },
             "direction": "Descending"
@@ -83,6 +83,13 @@
               "expr": {
                 "Literal": {
                   "Value": "'Top'"
+                }
+              }
+            },
+            "showTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }
@@ -121,7 +128,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#18AE93'"
+                      "Value": "'#C98A0A'"
                     }
                   }
                 }
@@ -185,7 +192,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Fatal per 1,000 crashes, by weather'"
+                  "Value": "'Fatal per 1,000 crashes, by light'"
                 }
               }
             },

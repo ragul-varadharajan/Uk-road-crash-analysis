@@ -2,77 +2,30 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "wales05",
   "position": {
-    "x": 832,
-    "y": 396,
-    "width": 428,
-    "height": 306,
+    "x": 8,
+    "y": 312,
+    "width": 164,
+    "height": 44,
     "z": 500,
     "tabOrder": 500
   },
   "visual": {
-    "visualType": "clusteredColumnChart",
-    "query": {
-      "queryState": {
-        "Category": {
-          "projections": [
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "wales_20mph"
-                    }
-                  },
-                  "Property": "month_start"
-                }
-              },
-              "queryRef": "wales_20mph.month_start",
-              "nativeQueryRef": "month_start"
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "wales_20mph"
-                    }
-                  },
-                  "Property": "Wales crashes, 20 and 30 mph roads"
-                }
-              },
-              "queryRef": "wales_20mph.Wales crashes, 20 and 30 mph roads",
-              "nativeQueryRef": "Wales crashes, 20 and 30 mph roads"
-            }
-          ]
-        }
-      }
-    },
+    "visualType": "basicShape",
     "objects": {
-      "legend": [
+      "general": [
         {
           "properties": {
-            "show": {
+            "shapeType": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "position": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Top'"
+                  "Value": "'rectangle'"
                 }
               }
             }
           }
         }
       ],
-      "labels": [
+      "fill": [
         {
           "properties": {
             "show": {
@@ -85,17 +38,13 @@
           }
         }
       ],
-      "dataPoint": [
+      "line": [
         {
           "properties": {
-            "defaultColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#257DE0'"
-                    }
-                  }
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "100D"
                 }
               }
             }
@@ -110,25 +59,60 @@
             "show": {
               "expr": {
                 "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualLink": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
                   "Value": "true"
                 }
               }
             },
-            "text": {
+            "type": {
               "expr": {
                 "Literal": {
-                  "Value": "'Wales: crashes each month on 20 and 30 mph roads'"
+                  "Value": "'PageNavigation'"
                 }
               }
             },
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#1F2937'"
-                    }
-                  }
+            "navigationSection": {
+              "expr": {
+                "Literal": {
+                  "Value": "'people'"
                 }
               }
             }

@@ -2,39 +2,30 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "overview05",
   "position": {
-    "x": 270,
-    "y": 84,
-    "width": 238,
-    "height": 88,
+    "x": 8,
+    "y": 312,
+    "width": 164,
+    "height": 44,
     "z": 500,
     "tabOrder": 500
   },
   "visual": {
-    "visualType": "card",
-    "query": {
-      "queryState": {
-        "Values": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "fact_casualty"
-                    }
-                  },
-                  "Property": "Total casualties"
-                }
-              },
-              "queryRef": "fact_casualty.Total casualties",
-              "nativeQueryRef": "Total casualties"
-            }
-          ]
-        }
-      }
-    },
+    "visualType": "basicShape",
     "objects": {
-      "categoryLabels": [
+      "general": [
+        {
+          "properties": {
+            "shapeType": {
+              "expr": {
+                "Literal": {
+                  "Value": "'rectangle'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "fill": [
         {
           "properties": {
             "show": {
@@ -47,31 +38,13 @@
           }
         }
       ],
-      "labels": [
+      "line": [
         {
           "properties": {
-            "fontSize": {
+            "transparency": {
               "expr": {
                 "Literal": {
-                  "Value": "24D"
-                }
-              }
-            },
-            "color": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#1F2937'"
-                    }
-                  }
-                }
-              }
-            },
-            "labelDisplayUnits": {
-              "expr": {
-                "Literal": {
-                  "Value": "1D"
+                  "Value": "100D"
                 }
               }
             }
@@ -86,25 +59,60 @@
             "show": {
               "expr": {
                 "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualLink": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
                   "Value": "true"
                 }
               }
             },
-            "text": {
+            "type": {
               "expr": {
                 "Literal": {
-                  "Value": "'People hurt'"
+                  "Value": "'PageNavigation'"
                 }
               }
             },
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#1F2937'"
-                    }
-                  }
+            "navigationSection": {
+              "expr": {
+                "Literal": {
+                  "Value": "'people'"
                 }
               }
             }

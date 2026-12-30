@@ -2,57 +2,30 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "people06",
   "position": {
-    "x": 964,
-    "y": 84,
-    "width": 296,
-    "height": 300,
+    "x": 8,
+    "y": 364,
+    "width": 164,
+    "height": 44,
     "z": 600,
     "tabOrder": 600
   },
   "visual": {
-    "visualType": "donutChart",
-    "query": {
-      "queryState": {
-        "Category": {
-          "projections": [
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "fact_casualty"
-                    }
-                  },
-                  "Property": "casualty_class"
-                }
-              },
-              "queryRef": "fact_casualty.casualty_class",
-              "nativeQueryRef": "casualty_class"
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "fact_casualty"
-                    }
-                  },
-                  "Property": "Deaths"
-                }
-              },
-              "queryRef": "fact_casualty.Deaths",
-              "nativeQueryRef": "Deaths"
-            }
-          ]
-        }
-      }
-    },
+    "visualType": "basicShape",
     "objects": {
-      "legend": [
+      "general": [
+        {
+          "properties": {
+            "shapeType": {
+              "expr": {
+                "Literal": {
+                  "Value": "'rectangle'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "fill": [
         {
           "properties": {
             "show": {
@@ -61,24 +34,17 @@
                   "Value": "false"
                 }
               }
-            },
-            "position": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Top'"
-                }
-              }
             }
           }
         }
       ],
-      "labels": [
+      "line": [
         {
           "properties": {
-            "show": {
+            "transparency": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "100D"
                 }
               }
             }
@@ -93,25 +59,60 @@
             "show": {
               "expr": {
                 "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualLink": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
                   "Value": "true"
                 }
               }
             },
-            "text": {
+            "type": {
               "expr": {
                 "Literal": {
-                  "Value": "'Deaths: driver, passenger or pedestrian'"
+                  "Value": "'PageNavigation'"
                 }
               }
             },
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#1F2937'"
-                    }
-                  }
+            "navigationSection": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vehicles'"
                 }
               }
             }

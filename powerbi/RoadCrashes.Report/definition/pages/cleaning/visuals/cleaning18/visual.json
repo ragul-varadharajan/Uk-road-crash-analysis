@@ -1,0 +1,77 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "cleaning18",
+  "position": {
+    "x": 1126,
+    "y": 522,
+    "width": 298,
+    "height": 276,
+    "z": 1800,
+    "tabOrder": 1800
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "How good is it?",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#7FD0FF",
+                      "fontFamily": "Segoe UI Semibold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "The rule was tested on crashes where the answer was already known.",
+                    "textStyle": {
+                      "fontSize": "10.5pt",
+                      "color": "#EAF0FF",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Most days are fine and dry, so part of that is easy. It almost never spots fog.",
+                    "textStyle": {
+                      "fontSize": "10.5pt",
+                      "color": "#EAF0FF",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

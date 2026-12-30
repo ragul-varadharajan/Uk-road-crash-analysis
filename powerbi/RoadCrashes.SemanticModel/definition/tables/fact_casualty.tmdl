@@ -27,6 +27,18 @@ table fact_casualty
 	measure 'Casualties in England by home area' = CALCULATE([Total casualties], KEEPFILTERS(dim_area[nation] = "England"), KEEPFILTERS(NOT ISBLANK(fact_casualty[deprivation_decile])))
 		formatString: #,0
 
+	measure 'Total casualties, change' = VAR y = MAX(dim_date[year]) VAR cur = CALCULATE([Total casualties], REMOVEFILTERS(dim_date), dim_date[year] = y) VAR prev = CALCULATE([Total casualties], REMOVEFILTERS(dim_date), dim_date[year] = y - 1) RETURN IF(ISBLANK(prev), "First year of data", y & ": " & FORMAT(DIVIDE(cur - prev, prev), "+0.0%;-0.0%;0.0%") & " on " & (y - 1))
+
+	measure 'Total casualties, colour' = VAR y = MAX(dim_date[year]) VAR cur = CALCULATE([Total casualties], REMOVEFILTERS(dim_date), dim_date[year] = y) VAR prev = CALCULATE([Total casualties], REMOVEFILTERS(dim_date), dim_date[year] = y - 1) RETURN IF(ISBLANK(prev), "#9FB0D8", IF(cur > prev, "#FF8094", "#3CD3B4"))
+
+	measure 'Seriously hurt, change' = VAR y = MAX(dim_date[year]) VAR cur = CALCULATE([Seriously hurt], REMOVEFILTERS(dim_date), dim_date[year] = y) VAR prev = CALCULATE([Seriously hurt], REMOVEFILTERS(dim_date), dim_date[year] = y - 1) RETURN IF(ISBLANK(prev), "First year of data", y & ": " & FORMAT(DIVIDE(cur - prev, prev), "+0.0%;-0.0%;0.0%") & " on " & (y - 1))
+
+	measure 'Seriously hurt, colour' = VAR y = MAX(dim_date[year]) VAR cur = CALCULATE([Seriously hurt], REMOVEFILTERS(dim_date), dim_date[year] = y) VAR prev = CALCULATE([Seriously hurt], REMOVEFILTERS(dim_date), dim_date[year] = y - 1) RETURN IF(ISBLANK(prev), "#9FB0D8", IF(cur > prev, "#FF8094", "#3CD3B4"))
+
+	measure 'Deaths, change' = VAR y = MAX(dim_date[year]) VAR cur = CALCULATE([Deaths], REMOVEFILTERS(dim_date), dim_date[year] = y) VAR prev = CALCULATE([Deaths], REMOVEFILTERS(dim_date), dim_date[year] = y - 1) RETURN IF(ISBLANK(prev), "First year of data", y & ": " & FORMAT(DIVIDE(cur - prev, prev), "+0.0%;-0.0%;0.0%") & " on " & (y - 1))
+
+	measure 'Deaths, colour' = VAR y = MAX(dim_date[year]) VAR cur = CALCULATE([Deaths], REMOVEFILTERS(dim_date), dim_date[year] = y) VAR prev = CALCULATE([Deaths], REMOVEFILTERS(dim_date), dim_date[year] = y - 1) RETURN IF(ISBLANK(prev), "#9FB0D8", IF(cur > prev, "#FF8094", "#3CD3B4"))
+
 	column collision_id
 		dataType: int64
 		isHidden
@@ -47,6 +59,11 @@ table fact_casualty
 		dataType: string
 		summarizeBy: none
 		sourceColumn: road_user
+
+	column road_group
+		dataType: string
+		summarizeBy: none
+		sourceColumn: road_group
 
 	column sex
 		dataType: string
@@ -74,6 +91,6 @@ table fact_casualty
 				let
 				    Source = Csv.Document(Binary.Decompress(Web.Contents("https://raw.githubusercontent.com/ragul-varadharajan/uk-road-crash-analysis/main/data/model/fact_casualty.csv.gz"), Compression.GZip), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
 				    Headers = Table.PromoteHeaders(Source),
-				    Typed = Table.TransformColumnTypes(Headers, {{"collision_id", Int64.Type}, {"severity", Int64.Type}, {"casualty_class", type text}, {"road_user", type text}, {"sex", type text}, {"age_band", type text}, {"deprivation_decile", Int64.Type}, {"adj_serious", type number}}, "en-US")
+				    Typed = Table.TransformColumnTypes(Headers, {{"collision_id", Int64.Type}, {"severity", Int64.Type}, {"casualty_class", type text}, {"road_user", type text}, {"road_group", type text}, {"sex", type text}, {"age_band", type text}, {"deprivation_decile", Int64.Type}, {"adj_serious", type number}}, "en-US")
 				in
 				    Typed

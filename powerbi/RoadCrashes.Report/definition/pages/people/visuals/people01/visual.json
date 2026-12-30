@@ -2,52 +2,71 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "people01",
   "position": {
-    "x": 0,
-    "y": 0,
-    "width": 1280,
-    "height": 74,
+    "x": 8,
+    "y": 104,
+    "width": 164,
+    "height": 44,
     "z": 100,
     "tabOrder": 100
   },
   "visual": {
-    "visualType": "textbox",
+    "visualType": "basicShape",
     "objects": {
       "general": [
         {
           "properties": {
-            "paragraphs": [
-              {
-                "textRuns": [
-                  {
-                    "value": "Who gets hurt and who dies",
-                    "textStyle": {
-                      "fontSize": "20pt",
-                      "color": "#FFFFFF",
-                      "fontFamily": "Segoe UI",
-                      "fontWeight": "bold"
-                    }
-                  }
-                ]
-              },
-              {
-                "textRuns": [
-                  {
-                    "value": "Older people, motorcyclists and pedestrians are far more likely to die once they are in a crash.",
-                    "textStyle": {
-                      "fontSize": "11pt",
-                      "color": "#D6DEEC",
-                      "fontFamily": "Segoe UI"
-                    }
-                  }
-                ]
+            "shapeType": {
+              "expr": {
+                "Literal": {
+                  "Value": "'rectangle'"
+                }
               }
-            ]
+            }
+          }
+        }
+      ],
+      "fill": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "line": [
+        {
+          "properties": {
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "100D"
+                }
+              }
+            }
           }
         }
       ]
     },
     "visualContainerObjects": {
       "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
         {
           "properties": {
             "show": {
@@ -73,7 +92,7 @@
           }
         }
       ],
-      "background": [
+      "visualLink": [
         {
           "properties": {
             "show": {
@@ -83,21 +102,17 @@
                 }
               }
             },
-            "color": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#14213D'"
-                    }
-                  }
+            "type": {
+              "expr": {
+                "Literal": {
+                  "Value": "'PageNavigation'"
                 }
               }
             },
-            "transparency": {
+            "navigationSection": {
               "expr": {
                 "Literal": {
-                  "Value": "0D"
+                  "Value": "'overview'"
                 }
               }
             }

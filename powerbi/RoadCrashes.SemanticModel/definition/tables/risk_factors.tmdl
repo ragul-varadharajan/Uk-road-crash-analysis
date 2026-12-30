@@ -12,7 +12,7 @@ table risk_factors
 	measure 'Crashes with this factor' = SUM(risk_factors[crashes])
 		formatString: #,0
 
-	measure 'Risk colour' = IF([Low (95%)] > 1, "#C8322F", IF([High (95%)] < 1, "#257DE0", "#9AA3AF"))
+	measure 'Risk colour' = IF([Low (95%)] > 1, "#F2506E", IF([High (95%)] < 1, "#2F9BEA", "#9AA3AF"))
 
 	column factor
 		dataType: string

@@ -1,0 +1,150 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "risk13",
+  "position": {
+    "x": 919,
+    "y": 366,
+    "width": 505,
+    "height": 432,
+    "z": 1300,
+    "tabOrder": 1300
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "risk_factors"
+                    }
+                  },
+                  "Property": "factor"
+                }
+              },
+              "queryRef": "risk_factors.factor",
+              "nativeQueryRef": "factor",
+              "displayName": "Factor"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "risk_factors"
+                    }
+                  },
+                  "Property": "compared_with"
+                }
+              },
+              "queryRef": "risk_factors.compared_with",
+              "nativeQueryRef": "compared_with",
+              "displayName": "Compared with"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "risk_factors"
+                    }
+                  },
+                  "Property": "Odds compared"
+                }
+              },
+              "queryRef": "risk_factors.Odds compared",
+              "nativeQueryRef": "Odds compared",
+              "displayName": "Odds"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "risk_factors"
+                    }
+                  },
+                  "Property": "Low (95%)"
+                }
+              },
+              "queryRef": "risk_factors.Low (95%)",
+              "nativeQueryRef": "Low (95%)",
+              "displayName": "Low"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "risk_factors"
+                    }
+                  },
+                  "Property": "High (95%)"
+                }
+              },
+              "queryRef": "risk_factors.High (95%)",
+              "nativeQueryRef": "High (95%)",
+              "displayName": "High"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "risk_factors"
+                  }
+                },
+                "Property": "Odds compared"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "objects": {},
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'The numbers behind the chart'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#EAF0FF'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

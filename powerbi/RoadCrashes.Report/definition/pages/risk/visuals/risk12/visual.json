@@ -1,0 +1,101 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "risk12",
+  "position": {
+    "x": 919,
+    "y": 92,
+    "width": 505,
+    "height": 262,
+    "z": 1200,
+    "tabOrder": 1200
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "How to read this",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#7FD0FF",
+                      "fontFamily": "Segoe UI Semibold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Red raises the odds that a crash is fatal, blue lowers them, grey shows no clear difference.",
+                    "textStyle": {
+                      "fontSize": "10.5pt",
+                      "color": "#EAF0FF",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "A crash on a 60 mph road has 3.8 times the odds of being fatal of one on a 30 mph road with the same light, weather, people and vehicles.",
+                    "textStyle": {
+                      "fontSize": "10.5pt",
+                      "color": "#EAF0FF",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Fog looks deadly on its own (28 per 1,000), but not once speed and road type are counted.",
+                    "textStyle": {
+                      "fontSize": "10.5pt",
+                      "color": "#EAF0FF",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "The model can't say how likely a crash is to happen.",
+                    "textStyle": {
+                      "fontSize": "10.5pt",
+                      "color": "#EAF0FF",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

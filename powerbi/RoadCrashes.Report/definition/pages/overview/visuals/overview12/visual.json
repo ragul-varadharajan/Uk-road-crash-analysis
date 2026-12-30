@@ -2,77 +2,52 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "overview12",
   "position": {
-    "x": 532,
-    "y": 446,
-    "width": 360,
-    "height": 256,
+    "x": 1228,
+    "y": 4,
+    "width": 196,
+    "height": 80,
     "z": 1200,
     "tabOrder": 1200
   },
   "visual": {
-    "visualType": "clusteredColumnChart",
+    "visualType": "slicer",
     "query": {
       "queryState": {
-        "Category": {
+        "Values": {
           "projections": [
             {
               "field": {
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "dim_date"
+                      "Entity": "dim_area"
                     }
                   },
-                  "Property": "month_name"
+                  "Property": "region"
                 }
               },
-              "queryRef": "dim_date.month_name",
-              "nativeQueryRef": "month_name"
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "fact_collision"
-                    }
-                  },
-                  "Property": "Total crashes"
-                }
-              },
-              "queryRef": "fact_collision.Total crashes",
-              "nativeQueryRef": "Total crashes"
+              "queryRef": "dim_area.region",
+              "nativeQueryRef": "region"
             }
           ]
         }
       }
     },
     "objects": {
-      "legend": [
+      "data": [
         {
           "properties": {
-            "show": {
+            "mode": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "position": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Top'"
+                  "Value": "'Dropdown'"
                 }
               }
             }
           }
         }
       ],
-      "labels": [
+      "header": [
         {
           "properties": {
             "show": {
@@ -85,17 +60,35 @@
           }
         }
       ],
-      "dataPoint": [
+      "items": [
         {
           "properties": {
-            "defaultColor": {
+            "fontColor": {
               "solid": {
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#257DE0'"
+                      "Value": "'#EAF0FF'"
                     }
                   }
+                }
+              }
+            },
+            "background": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#1C2450'"
+                    }
+                  }
+                }
+              }
+            },
+            "textSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
                 }
               }
             }
@@ -117,7 +110,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Crashes by month of the year'"
+                  "Value": "'Region'"
                 }
               }
             },
@@ -126,15 +119,53 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#1F2937'"
+                      "Value": "'#9FB0D8'"
                     }
                   }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }
           }
         }
       ]
+    },
+    "syncGroup": {
+      "groupName": "Region",
+      "fieldChanges": true,
+      "filterChanges": true
     },
     "drillFilterOtherVisuals": true
   }

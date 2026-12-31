@@ -1,6 +1,6 @@
 # What makes road crashes deadly in Great Britain?
 
-I looked at every injury crash reported to police in England, Scotland and Wales from 2021 to 2025: **513,801 crashes, 937,265 vehicles and 652,821 people hurt, 8,033 of whom died**. The data was cleaned and modelled in SQL, and there is a nine-page Power BI dashboard on top.
+This project looks at every injury crash reported to police in England, Scotland and Wales from 2021 to 2025, to find out what makes some of them deadly. It covers **513,801 crashes, 937,265 vehicles and 652,821 people hurt, 8,033 of whom died**. I cleaned and modelled the data in SQL, then built a nine-page Power BI dashboard.
 
 ![Dashboard overview](images/dashboard_overview.png)
 

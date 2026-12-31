@@ -77,6 +77,8 @@ python scripts/make_powerbi.py
 
 The build stops if any of ten checks fails, for example if a crash is lost or the number of deaths differs from the raw file.
 
+Found a mistake or have an idea? See [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## Limits
 
 - Only crashes reported to police are here. Many minor ones never are.
